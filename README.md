@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 3,331 repos  2026-11-13..2026-11-27  stars>=40 · baseline 4,328 repos  2026-09-14..2026-11-12  stars>=150 · generated 2026-11-27 16:42 UTC_
+_recent 2,895 repos  2026-11-14..2026-11-28  stars>=40 · baseline 4,707 repos  2026-09-15..2026-11-13  stars>=150 · generated 2026-11-28 15:35 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **victory** (+dxil, shader-recompiler) | 25 | 23 | 27.9k | 10.0k/d | 6.4k/d | ▁▁▁▁▁▁▁▁▁▁▆█▅▅ | 2026-11-21 | [Marvisak/VIctory](https://github.com/Marvisak/VIctory) |
-| 2 | **gdk** (+xbox-series, xcl) | 5 | 5 | 10.0k | 1.6k/d | 1.6k/d | ▁▁▁▁▁▁▁▁▁▁█▆▂▃ | 2026-11-20 | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
-| 3 | **riemann** (+alp, hypothesis) | 10 | 10 | 4.0k | 1.0k/d | 618/d | ▁▁▁▁▁▁▁▆▄▄▃▃█▆ | 2026-11-20 | [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) |
-| 4 | **prebuilt** (+portable, windows-tool, x64, abuse, dota, 4 more) | 38 | 38 | 2.5k | 996/d | 783/d | ▁▁▁▁▁▁▁▁▁▁▁▄█▂ | 2026-11-23 | [Locorreia1992/native-instruments-reaktor-6](https://github.com/Locorreia1992/native-instruments-reaktor-6) |
-| 5 | **shape** (+modder, save-editor) | 23 | 23 | 3.5k | 950/d | 536/d | ▁▁▁▁█▁▂▁▁▁▁▂▄▅ | 2026-11-15 | [avciomer1155/izotope-tonal-balance-control](https://github.com/avciomer1155/izotope-tonal-balance-control) |
-| 6 | **video-converter** | 6 | 6 | 2.7k | 725/d | 812/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▂ | 2026-11-15 | [kai415-debug/ffmpeg-video-audio-converter](https://github.com/kai415-debug/ffmpeg-video-audio-converter) |
-| 7 | **agy** (+antigravity-plugin) | 13 | 12 | 5.5k | 615/d | 954/d | ▂▁▁▂▁▂▂▃▃▅▄▇██ | 2026-11-13 | [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) |
-| 8 | **mastering** | 8 | 8 | 2.0k | 464/d | 303/d | ▁▁▁▁█▁▁▁▅▁▁▅▄▅ | 2026-11-15 | [Msen4/easeus-partition-master](https://github.com/Msen4/easeus-partition-master) |
-| 9 | **adobe** | 10 | 10 | 2.2k | 455/d | 203/d | ▁▁▁▁▄▁▂▁█▂▁▂▂▄ | 2026-11-15 | [Ifeanyimorozov/substance-3d-stager](https://github.com/Ifeanyimorozov/substance-3d-stager) |
-| 10 | **architectural** | 7 | 7 | 1.6k | 451/d | 353/d | ▁▁▁▁▄▁▂▁▂▁▁▆▅█ | 2026-11-15 | [james-plus-96/octane-render](https://github.com/james-plus-96/octane-render) |
+| 1 | **desktop-application** | 7 | 7 | 8.2k | 7.0k/d | 1.8k/d | ▁▁▁▁▁▁▁▁▁▁▂▁▁█ | 2026-11-23 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) |
+| 2 | **utility** (+customizer, organizer, pubg) | 49 | 49 | 11.2k | 5.1k/d | 1.4k/d | ▁▁▁▁▁▂▁▁▁▁▅▁▁█ | 2026-11-15 | [Umbra9179/clipboard-history-manager-windows](https://github.com/Umbra9179/clipboard-history-manager-windows) |
+| 3 | **streamlined** | 14 | 14 | 2.4k | 1.6k/d | 390/d | ▁▁▁▁▁▂▁▁▁▁▁▁▁█ | 2026-11-17 | [ahmed-bd-noor/monerooceanminer-utility](https://github.com/ahmed-bd-noor/monerooceanminer-utility) |
+| 4 | **gta6** (+gta, gta-vi, leonida, gta-6, gtavi, 2 more) | 23 | 22 | 4.5k | 1.1k/d | 730/d | ▁▁▁▁▂▂▂▂▃▅▆▅█▆ | 2026-11-14 | [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) |
+| 5 | **video-converter** | 5 | 5 | 3.9k | 938/d | 436/d | ▁▁▁▁▁▁▁▁▁▁█▁▁▅ | 2026-11-23 | [umbradev315/ffmpeg-video-audio-converter](https://github.com/umbradev315/ffmpeg-video-audio-converter) |
+| 6 | **community-built** | 6 | 6 | 1.3k | 841/d | 209/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-26 | [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) |
+| 7 | **riemann** (+alp, hypothesis) | 10 | 10 | 4.3k | 835/d | 679/d | ▁▁▁▁▁▁▆▄▄▃▃█▆▅ | 2026-11-20 | [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) |
+| 8 | **macro** | 8 | 8 | 1.6k | 755/d | 246/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-14 | [gwlf81/dragonwilds-build-blueprints-mod](https://github.com/gwlf81/dragonwilds-build-blueprints-mod) |
+| 9 | **modders** | 5 | 5 | 1.1k | 630/d | 175/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-26 | [avijieetturjo/bhop-browser-game](https://github.com/avijieetturjo/bhop-browser-game) |
+| 10 | **cat** | 7 | 6 | 3.5k | 607/d | 638/d | ▁▁▁▁▁▁▁▁▄▅▆▇█▅ | 2026-11-21 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **software-engineering** (+windows-app, utilities, letting, windows-10, utility, 195 more) | 549 | 549 | 180.6k | 50.7k/d | 34.8k/d | ▁▁▁▁▂▁▁▁█▂▁▇▆▇ | 2026-11-13 | [zephyr4123/snug](https://github.com/zephyr4123/snug) | near-duplicate, same-day, flat-stars |
-| 2 | **prebuilt-clones** (+windows-tool, rotation, portable, x64, utility, 45 more) | 283 | 241 | 16.2k | 5.4k/d | 4.6k/d | ▁▁▁▁▁▁▁▁▁▁▃█▅▁ | 2026-11-23 | [SodovaFo7/claude-code-unlimited](https://github.com/SodovaFo7/claude-code-unlimited) | near-duplicate, same-day, flat-stars |
-| 3 | **gemeni** (+manus, typescript-sdk, ai--manus, function-calling, general-purpose, 39 more) | 318 | 265 | 59.9k | 4.4k/d | 1/d | ██▄▁▁▁▁▁▁▁▁▁▁▁ | 2026-11-13 | [YellowLaborerMarket/Gemini-Config-Checker-](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) | near-duplicate, same-day, flat-stars |
-| 4 | **activated** (+latest) | 23 | 23 | 6.5k | 2.1k/d | 1.6k/d | ▂▂▁▁▂▁▁▁▁▁▁█▇█ | 2026-11-14 | [ByteNetQuiet2/basecamp](https://github.com/ByteNetQuiet2/basecamp) | same-day, flat-stars |
-| 5 | **xtreamcode** (+ip-tv, iptv-channels, iptv-m3u8, iptv-player, iptv-player-application, 26 more) | 173 | 172 | 29.0k | 2.1k/d | 1/d | ▆█▁▁▁▁▁▁▁▁▁▁▁▁ | 2026-11-13 | [trackersnailgrip/GitHub-Copilot-app](https://github.com/trackersnailgrip/GitHub-Copilot-app) | near-duplicate, same-day, flat-stars |
-| 6 | **desktop-ai** (+desktop-apps, serum, desktop-client, desktop-files, desktop-hyper, 17 more) | 14 | 14 | 5.0k | 1.7k/d | 1.4k/d | ▁▁▁▁▁▁▁▁▁▁▁█▇█ | 2026-11-24 | [hudaflo8391/tradingview-desktop](https://github.com/hudaflo8391/tradingview-desktop) | same-day |
-| 7 | **clips** (+video-games, video-ai, video-api, video-game) | 16 | 16 | 6.5k | 1.5k/d | 1.1k/d | ▁▁▁▁▁▁▅▅▄▃▂█▆▇ | 2026-11-17 | [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) | same-day |
-| 8 | **directx-11** (+multithreading, performance-tuning, directx-12, cmake, win32-api, 8 more) | 24 | 24 | 1.7k | 1.3k/d | 251/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-25 | [ahmaddyeager-coder/fisch-script-macro-defaron](https://github.com/ahmaddyeager-coder/fisch-script-macro-defaron) | same-day |
-| 9 | **coregold** (+vcc, usdt, applepay, ustd, avs, 16 more) | 94 | 84 | 8.3k | 1.2k/d | 1.3k/d | ▂▁▁▂▂▂▃▃▁▃▇▆█▅ | 2026-11-13 | [TabethaBult399205/virtual-card-usdt-indie-hacker-ai-mvp-saas-applepay](https://github.com/TabethaBult399205/virtual-card-usdt-indie-hacker-ai-mvp-saas-applepay) | near-duplicate, flat-stars |
-| 10 | **hack** (+wardogs) | 26 | 26 | 4.3k | 1.1k/d | 525/d | ▁▁▁▁█▁▁▁▁▁▁▂▂▃ | 2026-11-15 | [Glebbennett597/image-line-harmor](https://github.com/Glebbennett597/image-line-harmor) | flat-stars |
+| 1 | **patcher** (+windows-10, portable, setup, windows-11, suite, 10 more) | 237 | 234 | 47.8k | 47.6k/d | 15.8k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-17 | [lindawu10389/stable-cascade-stage-a-pro-patcher-installer](https://github.com/lindawu10389/stable-cascade-stage-a-pro-patcher-installer) | same-day, flat-stars |
+| 2 | **cheats** (+trainer, cheat, menu, mod, rob, 5 more) | 164 | 162 | 33.3k | 32.3k/d | 10.7k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-23 | [gigarectorpulse/Universal-Gaming-Hub](https://github.com/gigarectorpulse/Universal-Gaming-Hub) | same-day, flat-stars |
+| 3 | **roblox-script** (+farm, roblox, scr, auto, scri, 4 more) | 149 | 143 | 29.8k | 29.8k/d | 9.9k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-27 | [tylerk9406/forsaken-roblox-script](https://github.com/tylerk9406/forsaken-roblox-script) | near-duplicate, same-day, flat-stars |
+| 4 | **roblox-executor** (+executor, luau, roblox) | 30 | 30 | 5.9k | 5.9k/d | 2.0k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-27 | [ewabennett38892/xeno-luau-ide](https://github.com/ewabennett38892/xeno-luau-ide) | near-duplicate, same-day |
+| 5 | **community-driven** | 27 | 27 | 5.7k | 3.4k/d | 948/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-26 | [shravanxx/signal-ai-chatbot](https://github.com/shravanxx/signal-ai-chatbot) | same-day, flat-stars |
+| 6 | **enhancement** (+frame-generation, dlss5) | 16 | 16 | 6.4k | 2.8k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▁▁▂▂▂█ | 2026-11-15 | [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | same-day |
+| 7 | **hack** | 16 | 16 | 3.2k | 1.9k/d | 542/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-25 | [sinra77/among-us-offline-source-code](https://github.com/sinra77/among-us-offline-source-code) | same-day |
+| 8 | **shape** | 17 | 17 | 3.1k | 1.6k/d | 522/d | ▁▁▁▁▁▂▁▁▁▁▁▁▁█ | 2026-11-18 | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | same-day |
+| 9 | **modular** | 13 | 13 | 2.3k | 1.3k/d | 376/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-15 | [kurabachewkebede12-eng/mgu-apps-store](https://github.com/kurabachewkebede12-eng/mgu-apps-store) | same-day |
+| 10 | **coregold** (+vcc, usdt, applepay, visa, avs, 17 more) | 96 | 88 | 8.5k | 1.3k/d | 1.3k/d | ▁▁▂▁▂▃▃▁▂▆▅█▆▅ | 2026-11-14 | [ivangorbov55-web/virtual-card-usdt-qwen4-max-ernie55-hybrid-router-vcc](https://github.com/ivangorbov55-web/virtual-card-usdt-qwen4-max-ernie55-hybrid-router-vcc) | near-duplicate, flat-stars |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>victory</b>: 25 repos, 27.9k stars</summary>
+<details><summary><b>desktop-application</b>: 7 repos, 8.2k stars</summary>
 
-- [Marvisak/VIctory](https://github.com/Marvisak/VIctory) 13.7k★ An attempt at running GTA VI on PC
-- [Belobug/VIctory-Belobug-AMD](https://github.com/Belobug/VIctory-Belobug-AMD) 4.1k★ 
-- [fxceless/victory-fork](https://github.com/fxceless/victory-fork) 3.3k★ Work-in-progress fork of VIctory: getting an Xbox Series title to render and ru…
-- [avatarmanz/VIctory-7900XTX](https://github.com/avatarmanz/VIctory-7900XTX) 1.9k★ Goal: an Xbox Series title (your own dump) on PC as the Series X version at 4K …
-- [trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) 1.1k★ VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X …
-
-</details>
-
-<details><summary><b>gdk</b>: 5 repos, 10.0k stars</summary>
-
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) 8.7k★ Xbox Series compatibility layer for Windows - runs console game code natively, …
-- [zortos293/XSEmu](https://github.com/zortos293/XSEmu) 859★ Experimental Xbox Series X\|S (GDK) title runner for Windows, built on the XCL t…
-- [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) 185★ A modern Windows launcher that automatically sets up, updates, builds, and laun…
-- [PastiiJay/klbf-lab](https://github.com/PastiiJay/klbf-lab) 177★ Xbox Series X\|S (Scarlett) GDK compatibility layer for Windows: runs the Xbox S…
-- [jadeowaowa/scarlett-layer](https://github.com/jadeowaowa/scarlett-layer) 46★ Experimental Windows x64 / D3D12 compatibility layer for unpacked, unencrypted …
+- [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) 1.4k★ Fast, free Windows image viewer with photo browsing, editing, folder management…
+- [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) 1.4k★ Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and …
+- [peak85-sketch/stardew-valley-mod-manager](https://github.com/peak85-sketch/stardew-valley-mod-manager) 1.4k★ Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod…
+- [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) 1.3k★ Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, …
+- [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) 1.3k★ Free open-source Windows laptop fan control software with custom cooling profil…
 
 </details>
 
-<details><summary><b>riemann</b>: 10 repos, 4.0k stars</summary>
+<details><summary><b>utility</b>: 49 repos, 11.2k stars</summary>
 
-- [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) 1.5k★ Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned…
-- [lsernau/grh-lean](https://github.com/lsernau/grh-lean) 1.0k★ A short Lean 4 proof of the Generalized Riemann Hypothesis
-- [CocoSgt/riemann-hypothesis-lean](https://github.com/CocoSgt/riemann-hypothesis-lean) 589★ Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). A…
-- [yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis](https://github.com/yuiyuiui/Natural-Language-Proof-Generalized-Riemann-Hypothesis) 252★ 
-- [jimjamzola/RH-Alpoge-Reconstruction](https://github.com/jimjamzola/RH-Alpoge-Reconstruction) 196★ An attempt to make the proof of the Riemann hypothesis human readable
-
-</details>
-
-<details><summary><b>prebuilt</b>: 38 repos, 2.5k stars</summary>
-
-- [Locorreia1992/native-instruments-reaktor-6](https://github.com/Locorreia1992/native-instruments-reaktor-6) 360★ Native Instruments Reaktor 6 for Windows 10/11. Builds custom synths, samplers …
-- [DugihaJede29/rob-run-heist-timer](https://github.com/DugihaJede29/rob-run-heist-timer) 66★ Heist timers for ROB RUN — never miss a payout window.
-- [MoqisaGolo94/youtube-mp3-converter](https://github.com/MoqisaGolo94/youtube-mp3-converter) 66★ YouTube to MP3 with covers and tags — desktop, instant.
-- [MoxaheZil50/nitro-code-tool](https://github.com/MoxaheZil50/nitro-code-tool) 66★ Nitro gift code generator with a concurrent checker. Fast, silent, proxy-ready.…
-- [PabloZhu42/pet-sim-helper](https://github.com/PabloZhu42/pet-sim-helper) 66★ Pet Simulator 99 farm kit: coins, auto-hatch, rare tracking. \| pet-sim-99 roblo…
+- [Umbra9179/clipboard-history-manager-windows](https://github.com/Umbra9179/clipboard-history-manager-windows) 1.3k★ Free open-source Windows clipboard manager with searchable history, image previ…
+- [solv4626/steam-achievement-manager-windows](https://github.com/solv4626/steam-achievement-manager-windows) 1.2k★ Free open-source Steam Achievement Manager for Windows to manage game achieveme…
+- [umbra0688/windows-clipboard-manager-sync](https://github.com/umbra0688/windows-clipboard-manager-sync) 214★ Free open-source Windows clipboard manager with searchable history, smart colle…
+- [sumitganiger757-web/genesis-miner](https://github.com/sumitganiger757-web/genesis-miner) 212★ Genesis Miner: Pre-Configured Secure Desktop Utility Deployment Environment
+- [Bola123456/fortnite-skin-changer](https://github.com/Bola123456/fortnite-skin-changer) 211★ Fortnite Skin Changer: Customize and Preview Rare Skins Locally
 
 </details>
 
-<details><summary><b>shape</b>: 23 repos, 3.5k stars</summary>
+<details><summary><b>streamlined</b>: 14 repos, 2.4k stars</summary>
 
-- [avciomer1155/izotope-tonal-balance-control](https://github.com/avciomer1155/izotope-tonal-balance-control) 359★ Izotope Tonal Balance Control for Windows 10/11. Analyzes your mix against genr…
-- [Mgupta495/fabfilter-pro-r](https://github.com/Mgupta495/fabfilter-pro-r) 358★ Fabfilter Pro R for Windows 10/11. Sculpts reverb spaces on vocals, drums and f…
-- [HoangMinh-sikula/rob-run-mod-trainer](https://github.com/HoangMinh-sikula/rob-run-mod-trainer) 335★ Rob Run Mod Trainer: Shape Your Run, Bend the Rules, Build the Mod
-- [A188-ux/warframe-solvian](https://github.com/A188-ux/warframe-solvian) 193★ Shape the Origin System your way - a modder's toolkit for Warframe.
-- [Rijalox/guild-wars-2-varvalia](https://github.com/Rijalox/guild-wars-2-varvalia) 192★ Shape Tyria your way — a modder's toolkit for Guild Wars 2 Varvalia.
+- [ahmed-bd-noor/monerooceanminer-utility](https://github.com/ahmed-bd-noor/monerooceanminer-utility) 212★ MoneroOceanMiner Utility: Streamlined Node Configuration Performance Tuning
+- [RYukiii/appointease-appointment-system](https://github.com/RYukiii/appointease-appointment-system) 211★ Appointease Appointment System: Streamlined Booking Platform with Admin Dashboa…
+- [mmrdaveloper-ui/aion-2-prompt-engineering](https://github.com/mmrdaveloper-ui/aion-2-prompt-engineering) 211★ Aion 2 Prompt Engineering automation script for streamlined setup and prompt wo…
+- [nharif0010-debug/tiktok-reporting-bot](https://github.com/nharif0010-debug/tiktok-reporting-bot) 211★ Community-friendly TikTok Reporting Bot for streamlined appeals and violation r…
+- [i40396379-dotcom/whalefeed-utility](https://github.com/i40396379-dotcom/whalefeed-utility) 210★ Whalefeed Utility: Cross-Platform Desktop Toolkit for Streamlined Workflow Auto…
+
+</details>
+
+<details><summary><b>gta6</b>: 23 repos, 4.5k stars</summary>
+
+- [Ahmet-Dedeler/awesome-gta6-reverse-engineering](https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering) 858★ Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / …
+- [LooperSalty/AnyXboxX](https://github.com/LooperSalty/AnyXboxX) 550★ AnyXboxX — prototype d'émulateur Xbox Series X (HLE du GDK sur Unicorn)
+- [HSgod/ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6) 513★ Unlock FPS on Grand Theft Auto VI for jailbroken PS5 [.elf]
+- [vuyp/gta6-pc-race](https://github.com/vuyp/gta6-pc-race) 392★ Automatically maintained tracking site for PC ports of the GTA VI Xbox Build. T…
+- [pragyaangaur/VIctory-macOS](https://github.com/pragyaangaur/VIctory-macOS) 336★ Attempting to run GTA VI on macOS.
+
+</details>
+
+<details><summary><b>video-converter</b>: 5 repos, 3.9k stars</summary>
+
+- [umbradev315/ffmpeg-video-audio-converter](https://github.com/umbradev315/ffmpeg-video-audio-converter) 1.3k★ Free open-source FFmpeg GUI for Windows to convert video and audio, batch proce…
+- [kai415-debug/ffmpeg-video-audio-converter](https://github.com/kai415-debug/ffmpeg-video-audio-converter) 1.1k★ Free Windows FFmpeg GUI for video and audio conversion, batch transcoding, and …
+- [Nebula4207/av1-video-encoder-gui](https://github.com/Nebula4207/av1-video-encoder-gui) 1.1k★ Free Windows AV1 video encoder GUI for aomenc, rav1e, SVT-AV1, NVENC, Quick Syn…
+- [ArcheonX/youtube-downloader](https://github.com/ArcheonX/youtube-downloader) 207★ YouTube Downloader: Visual Media Workflow for Creators
+- [Ehopatoo/capcut-pro-banorin-video-editor](https://github.com/Ehopatoo/capcut-pro-banorin-video-editor) 81★ Capcut Pro Banorin Video Editor provides a video editing workspace for timeline…
 
 </details>
 <!-- starwave:end -->
