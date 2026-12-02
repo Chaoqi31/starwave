@@ -48,85 +48,83 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,338 repos  2026-11-16..2026-11-30  stars>=40 · baseline 4,421 repos  2026-09-17..2026-11-15  stars>=150 · generated 2026-11-30 19:18 UTC_
+_recent 3,662 repos  2026-11-18..2026-12-02  stars>=40 · baseline 4,419 repos  2026-09-19..2026-11-17  stars>=150 · generated 2026-12-02 02:40 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **desktop-application** (+windows-application) | 9 | 9 | 8.4k | 4.0k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▁▁█▄▃ | 2026-11-26 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) |
-| 2 | **scripting** | 11 | 11 | 3.4k | 2.6k/d | 645/d | ▁▁▁▁▁▁▁▁▁▁▁▂▃█ | 2026-11-25 | [Kite725/doom-engine-windows](https://github.com/Kite725/doom-engine-windows) |
-| 3 | **game-tools** | 6 | 6 | 3.2k | 2.6k/d | 643/d | ▁▁▁▁▁▁▁▁▁▁▁▃▃█ | 2026-11-27 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) |
-| 4 | **c-plus-plus** | 5 | 5 | 3.7k | 2.5k/d | 863/d | ▁▁▁▁▁▁▁▁▁▁▁▇▅█ | 2026-11-27 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) |
-| 5 | **holdem** (+poker, texas, texas-holdem) | 5 | 5 | 1.3k | 935/d | 177/d | ▁▁▁▁▁▁▂▂▂▁▂▂▂█ | 2026-11-20 | [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) |
-| 6 | **shape** (+modder) | 19 | 19 | 3.5k | 897/d | 863/d | ▁▁▁▂▁▁▁▁▁▁▁█▇▁ | 2026-11-18 | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) |
-| 7 | **inspect** | 8 | 5 | 1.6k | 652/d | 179/d | ▁▁▁▃▅▃▃▃▄▃▆▅▄█ | 2026-11-18 | [hoangsvit/google-ai](https://github.com/hoangsvit/google-ai) |
-| 8 | **riemann** (+alp, hypothesis) | 10 | 10 | 4.6k | 621/d | 299/d | ▁▁▁▁▆▄▄▃▃█▆▅▃▂ | 2026-11-20 | [leanprover-community/riemann-hypothesis](https://github.com/leanprover-community/riemann-hypothesis) |
-| 9 | **streamlined** | 11 | 11 | 1.8k | 475/d | 495/d | ▁▁▁▂▁▁▁▁▁▁▁██▁ | 2026-11-17 | [nharif0010-debug/tiktok-reporting-bot](https://github.com/nharif0010-debug/tiktok-reporting-bot) |
-| 10 | **macro** (+loot-filter) | 10 | 10 | 1.6k | 443/d | 391/d | ▁▁▁▁▁▁▁▁▁▁▁██▁ | 2026-11-18 | [Maurel1902/fxdeck-fivem-controls](https://github.com/Maurel1902/fxdeck-fivem-controls) |
+| 1 | **victory** | 23 | 21 | 4.0k | 816/d | 630/d | ▁▁▁▁▁▁▁▃▃▇█▅▅█ | 2026-11-24 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
+| 2 | **holdem** (+poker, texas, texas-holdem, poker-tools) | 8 | 8 | 1.9k | 495/d | 503/d | ▁▁▁▁▁▁▁▁▁▁▃█▆▁ | 2026-11-20 | [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) |
+| 3 | **modular** | 17 | 17 | 2.7k | 460/d | 273/d | ▁▁▁▁▁▁▁▁▁▇█▃▄▂ | 2026-11-22 | [pandeychloe/arturia-synthi-v](https://github.com/pandeychloe/arturia-synthi-v) |
+| 4 | **macro** (+loot-filter) | 10 | 10 | 1.4k | 243/d | 128/d | ▁▁▁▁▁▁▁▁▂▇█▁▆▁ | 2026-11-18 | [cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar](https://github.com/cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar) |
+| 5 | **streamlined** | 8 | 8 | 1.1k | 181/d | 0/d | ▁▂▁▁▁▁▁▁▁▇█▁▁▁ | 2026-11-18 | [siceloheaven-bit/mintmousse-console](https://github.com/siceloheaven-bit/mintmousse-console) |
+| 6 | **modders** | 6 | 6 | 1.1k | 179/d | 78/d | ▁▁▁▁▁▁▁▁▁▇█▂▂▂ | 2026-11-25 | [patelnoor8615/unreal-editor-fortnite](https://github.com/patelnoor8615/unreal-editor-fortnite) |
+| 7 | **tesla** | 7 | 7 | 812 | 108/d | 78/d | ▁▁▂▅▂█▆▄▃▃▄▃▇▄ | 2026-11-19 | [nbald/volta-forever](https://github.com/nbald/volta-forever) |
+| 8 | **whatsapp-web** | 5 | 5 | 407 | 46/d | 16/d | ▁▂▂▅▂▂█▆▆▆▇▃▂▃ | 2026-11-19 | [Shirtep/WA-audio-stickers](https://github.com/Shirtep/WA-audio-stickers) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **roblox-script** (+autofarm, pastebin, script-gui, roblox-scripts, keyless, 21 more) | 326 | 326 | 74.4k | 73.7k/d | 24.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-26 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | near-duplicate, same-day, flat-stars |
-| 2 | **activator** (+crack, x64, portable, patch, setup, 31 more) | 331 | 331 | 76.0k | 71.7k/d | 22.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-17 | [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | same-day, flat-stars |
-| 3 | **mod-menu** (+aimbot, external-cheat, wallhack, trainer, cheats, 18 more) | 205 | 205 | 44.4k | 41.4k/d | 14.4k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-17 | [tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | flat-stars |
-| 4 | **windows-x64** (+fp8, webui, installer, cuda, stable-diffusion) | 70 | 70 | 17.3k | 17.3k/d | 5.4k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-29 | [Graysons504/liveportrait-webui](https://github.com/Graysons504/liveportrait-webui) | near-duplicate, same-day, flat-stars |
-| 5 | **mev** (+crypto-bot, copy-trading, mev-bot, sniper-bot, sniper, 13 more) | 53 | 53 | 13.3k | 12.2k/d | 4.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-17 | [egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | same-day, flat-stars |
-| 6 | **game-mods** (+mod-manager, modding, cplusplus, mods, game-development, 2 more) | 14 | 14 | 7.7k | 6.3k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▂▁▁▃▂█ | 2026-11-23 | [peak85-sketch/stardew-valley-mod-manager](https://github.com/peak85-sketch/stardew-valley-mod-manager) | same-day |
-| 7 | **utility** (+desktop-utility, serum, desktop-package, keyshot, hyper, 23 more) | 86 | 86 | 17.5k | 5.0k/d | 3.9k/d | ▁▁▁▁▁▁▁▁▄▁▁██▅ | 2026-11-17 | [Umbra9179/clipboard-history-manager-windows](https://github.com/Umbra9179/clipboard-history-manager-windows) | flat-stars |
-| 8 | **software-engineering** (+utilities, windows-10, windows-app, windows-11, compressor, 12 more) | 66 | 66 | 10.1k | 2.1k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▄█ | 2026-11-18 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | same-day, flat-stars |
-| 9 | **coregold** (+vcc, usdt, applepay, visa, googlepay, 18 more) | 115 | 100 | 10.1k | 1.4k/d | 944/d | ▁▁▁▃▃▁▂▆▅█▇▆▅▄ | 2026-11-16 | [ivangorbov55-web/virtual-card-usdt-qwen4-max-ernie55-hybrid-router-vcc](https://github.com/ivangorbov55-web/virtual-card-usdt-qwen4-max-ernie55-hybrid-router-vcc) | near-duplicate, flat-stars |
-| 10 | **community-driven** | 24 | 24 | 4.9k | 1.3k/d | 1.6k/d | ▁▁▁▁▁▁▁▁▁▁▁██▁ | 2026-11-26 | [Agenord/crypto-ai-trading-bot](https://github.com/Agenord/crypto-ai-trading-bot) | same-day, flat-stars |
+| 1 | **portable** (+solana-trading-bot, x64, portable-app, sniper, windows-x64, 54 more) | 579 | 577 | 118.9k | 55.7k/d | 38.9k/d | ▁▁▁▁▁▁▁▁▁▁▁█▃▁ | 2026-11-23 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | near-duplicate, flat-stars, same-day |
+| 2 | **roblox-script** (+roblox-scripts, autofarm, pastebin, scripthub, keyless, 21 more) | 297 | 297 | 57.4k | 27.8k/d | 19.0k/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-11-26 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | same-day, flat-stars |
+| 3 | **aimbot** (+wallhack, mod-menu, external-cheat, hack, cheats, 30 more) | 348 | 348 | 63.6k | 26.1k/d | 19.8k/d | ▁▁▁▁▁▁▁▁▁▁▁█▂▁ | 2026-11-18 | [tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | near-duplicate, same-day, flat-stars |
+| 4 | **software-engineering** (+setup, download, windows-10, windows-app, installer, 113 more) | 305 | 304 | 77.3k | 17.4k/d | 22.1k/d | ▁▁▁▁▁▁▁▁▁▁▄▇█▆ | 2026-11-18 | [wesmar/wsa-next](https://github.com/wesmar/wsa-next) | near-duplicate, same-day, flat-stars |
+| 5 | **luau-executor** (+roblox-executor, executor, script-executor, solara) | 53 | 53 | 10.8k | 5.2k/d | 3.6k/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-11-29 | [rickhayashi296/codex-executor-luau](https://github.com/rickhayashi296/codex-executor-luau) | same-day, flat-stars |
+| 6 | **letting** (+shapes, producers, audiokit, encrypts, alliance, 16 more) | 66 | 65 | 17.1k | 4.2k/d | 5.0k/d | ▁▁▁▁▁▁▁▁▁▁▄██▆ | 2026-11-25 | [raymondsantoso77/atlas-vpn-premium](https://github.com/raymondsantoso77/atlas-vpn-premium) | same-day, flat-stars |
+| 7 | **utility** (+desktop-utility, desktop-package, lag, keyshot, desktop-etcher, 8 more) | 74 | 74 | 10.7k | 1.8k/d | 1.2k/d | ▁▂▁▁▁▁▁▁▁▇█▅▄▂ | 2026-11-18 | [sergio-fisher/tana-desktop](https://github.com/sergio-fisher/tana-desktop) | flat-stars |
+| 8 | **coregold** (+vcc, usdt, applepay, googlepay, billing, 15 more) | 110 | 102 | 9.5k | 1.2k/d | 880/d | ▁▂▂▁▂▅▅█▇▇▆▅▇▄ | 2026-11-18 | [bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide](https://github.com/bensafifatima57-svg/coregold-usdt-vcc-okx-binance-fiat-crypto-guide) | near-duplicate, flat-stars |
+| 9 | **community-driven** | 24 | 24 | 3.8k | 653/d | 15/d | ▁▁▁▁▁▁▁▁▁▇█▁▁▁ | 2026-11-26 | [Agenord/crypto-ai-trading-bot](https://github.com/Agenord/crypto-ai-trading-bot) | same-day, flat-stars |
+| 10 | **shape** (+modder) | 21 | 21 | 3.3k | 552/d | 310/d | ▁▂▁▁▁▁▁▁▁██▁▇▁ | 2026-11-18 | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) | flat-stars |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>desktop-application</b>: 9 repos, 8.4k stars</summary>
+<details><summary><b>victory</b>: 23 repos, 4.0k stars</summary>
 
-- [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) 1.8k★ Fast, free Windows image viewer with photo browsing, editing, folder management…
-- [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) 1.6k★ Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, …
-- [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) 1.5k★ Free open-source Windows laptop fan control software with custom cooling profil…
-- [Ash793318/windows-hardware-monitor](https://github.com/Ash793318/windows-hardware-monitor) 1.4k★ Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD tempera…
-- [zephyr-85/windows-dlss-fsr-xess-manager](https://github.com/zephyr-85/windows-dlss-fsr-xess-manager) 481★ Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel …
-
-</details>
-
-<details><summary><b>scripting</b>: 11 repos, 3.4k stars</summary>
-
-- [Kite725/doom-engine-windows](https://github.com/Kite725/doom-engine-windows) 495★ Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, ad…
-- [Wispbyte8777/unreal-engine-lua-modding-toolkit](https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit) 488★ Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generat…
-- [Ivory-73/cyberpunk-2077-modding-framework](https://github.com/Ivory-73/cyberpunk-2077-modding-framework) 471★ Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer…
-- [ghost075364/luau-windows-runtime](https://github.com/ghost075364/luau-windows-runtime) 469★ Free standalone Luau runtime for Windows with async APIs, scripting tools, file…
-- [Dev0518-eng/bee-swarm-macro-windows](https://github.com/Dev0518-eng/bee-swarm-macro-windows) 456★ Free open-source Bee Swarm Simulator macro for Windows with automated farming, …
+- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) 974★ 
+- [Keel62155/VIctoryUnified](https://github.com/Keel62155/VIctoryUnified) 498★ An enhanced fork of VIctory, combining performance optimizations, improved NVID…
+- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 412★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
+- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 384★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
+- [Slaktarn700/SlaktarnVI](https://github.com/Slaktarn700/SlaktarnVI) 283★ Linux + AMD Radeon only. Valhalla, by Slaktarn: an Xbox Series compatibility la…
 
 </details>
 
-<details><summary><b>game-tools</b>: 6 repos, 3.2k stars</summary>
+<details><summary><b>holdem</b>: 8 repos, 1.9k stars</summary>
 
-- [dazacode/vilauncher](https://github.com/dazacode/vilauncher) 867★ VILauncher by the VIPortLive team: install, update and play community game proj…
-- [loop474/league-of-legends-client-toolkit](https://github.com/loop474/league-of-legends-client-toolkit) 476★ Free open-source League of Legends client manager, LCU API toolkit, automation …
-- [Ivory153/path-of-exile-build-planner](https://github.com/Ivory153/path-of-exile-build-planner) 469★ Free offline Path of Exile build planner for skill trees, character stats, DPS …
-- [pixel-1396/oldschool-runescape-client](https://github.com/pixel-1396/oldschool-runescape-client) 465★ Free open-source Old School RuneScape client for Windows with plugins, game enh…
-- [willow58-lab/path-of-exile-price-checker](https://github.com/willow58-lab/path-of-exile-price-checker) 465★ Free open-source Path of Exile trade tool for instant item price checking, mark…
-
-</details>
-
-<details><summary><b>c-plus-plus</b>: 5 repos, 3.7k stars</summary>
-
-- [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) 1.8k★ Free open-source KVM software to share one keyboard and mouse across multiple W…
-- [elkar84/openxcom-windows-strategy-game](https://github.com/elkar84/openxcom-windows-strategy-game) 511★ Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-ba…
-- [Moth34342/openjk-star-wars-jedi-engine](https://github.com/Moth34342/openjk-star-wars-jedi-engine) 480★ Open-source Star Wars Jedi Academy and Jedi Outcast game engine for Windows, Li…
-- [pixel273594/dungeon-keeper-open-source-rts](https://github.com/pixel273594/dungeon-keeper-open-source-rts) 469★ Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay…
-- [Dusk4906/heroes3-open-source-game-engine](https://github.com/Dusk4906/heroes3-open-source-game-engine) 454★ Free open-source Heroes of Might and Magic III game engine for Windows, Linux, …
+- [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) 349★ Velvet Hold'em — Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GT…
+- [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) 277★ Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position…
+- [CyanMillerSaw/poker-pushfold](https://github.com/CyanMillerSaw/poker-pushfold) 271★ Free push/fold calculator for tournaments: pick your position, stack in big bli…
+- [PierSocialAwaken/poker-rangedrill](https://github.com/PierSocialAwaken/poker-rangedrill) 257★ Free preflop trainer: quiz spots from opens to 3-bets, answer shove fold or cal…
+- [Clasponpierce/pokerwise-ai-trainer](https://github.com/Clasponpierce/pokerwise-ai-trainer) 229★ AI poker coach that reads your hand histories: why you lose from the small blin…
 
 </details>
 
-<details><summary><b>holdem</b>: 5 repos, 1.3k stars</summary>
+<details><summary><b>modular</b>: 17 repos, 2.7k stars</summary>
 
-- [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) 320★ Velvet Hold'em — Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GT…
-- [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) 273★ Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position…
-- [CyanMillerSaw/poker-pushfold](https://github.com/CyanMillerSaw/poker-pushfold) 266★ Free push/fold calculator for tournaments: pick your position, stack in big bli…
-- [PierSocialAwaken/poker-rangedrill](https://github.com/PierSocialAwaken/poker-rangedrill) 247★ Free preflop trainer: quiz spots from opens to 3-bets, answer shove fold or cal…
-- [Clasponpierce/pokerwise-ai-trainer](https://github.com/Clasponpierce/pokerwise-ai-trainer) 233★ AI poker coach that reads your hand histories: why you lose from the small blin…
+- [pandeychloe/arturia-synthi-v](https://github.com/pandeychloe/arturia-synthi-v) 263★ Arturia Synthi V: modular EMS synth emulation plugin for Windows 10/11, with pi…
+- [Querydesign/native-instruments-reaktor-6-blocks](https://github.com/Querydesign/native-instruments-reaktor-6-blocks) 250★ Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Win…
+- [ryslavy/matcher](https://github.com/ryslavy/matcher) 182★ Liquid Glass Android TV / Google TV launcher, 8 localized modular add-ons, seas…
+- [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) 175★ Build modular motion design workflows in After Effects with structured node-bas…
+- [kurabachewkebede12-eng/mgu-apps-store](https://github.com/kurabachewkebede12-eng/mgu-apps-store) 168★ MGU Apps Store: Modular Desktop Application Manager with Integrated Package Cat…
+
+</details>
+
+<details><summary><b>macro</b>: 10 repos, 1.4k stars</summary>
+
+- [cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar](https://github.com/cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar) 177★ Auto flask and dodge roll support for Path of Exile 2 combat.
+- [kuangyu064-cmyk/path-of-exile-2-map-reveal-zoom-out-kadalor](https://github.com/kuangyu064-cmyk/path-of-exile-2-map-reveal-zoom-out-kadalor) 174★ Track reveals and zoom out further in Path Of Exile 2 with Kadalor.
+- [Maurel1902/fxdeck-fivem-controls](https://github.com/Maurel1902/fxdeck-fivem-controls) 164★ FxDeck FiveM Controls - Your Pocket for FiveM and RedM
+- [choclito007/omniclicker](https://github.com/choclito007/omniclicker) 164★ OmniClicker: X11 and Wayland autoclicker for Linux, native input synthesis
+- [iharsh01/anime-adventures-helper](https://github.com/iharsh01/anime-adventures-helper) 163★ Anime Adventures Helper: Auto Farm, Banner Sniper, ESP and More for Windows
+
+</details>
+
+<details><summary><b>streamlined</b>: 8 repos, 1.1k stars</summary>
+
+- [siceloheaven-bit/mintmousse-console](https://github.com/siceloheaven-bit/mintmousse-console) 165★ MintMousse Console: A polished web console for streamlined project contribution.
+- [nharif0010-debug/tiktok-reporting-bot](https://github.com/nharif0010-debug/tiktok-reporting-bot) 164★ Community-friendly TikTok Reporting Bot for streamlined appeals and violation r…
+- [starxz-commit/easywinget-web-gui](https://github.com/starxz-commit/easywinget-web-gui) 164★ EasyWinget Web GUI: Streamlined Software Management for Windows Package Manager
+- [RYukiii/appointease-appointment-system](https://github.com/RYukiii/appointease-appointment-system) 162★ Appointease Appointment System: Streamlined Booking Platform with Admin Dashboa…
+- [kamalnandana/viruagent-automation-cli](https://github.com/kamalnandana/viruagent-automation-cli) 162★ ViruAgent Automation CLI: AI agent-powered command-line system for streamlined …
 
 </details>
 <!-- starwave:end -->
