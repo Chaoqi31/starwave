@@ -48,85 +48,82 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,270 repos  2026-11-19..2026-12-03  stars>=40 · baseline 4,435 repos  2026-09-20..2026-11-18  stars>=150 · generated 2026-12-03 07:29 UTC_
+_recent 2,310 repos  2026-11-20..2026-12-04  stars>=40 · baseline 4,463 repos  2026-09-21..2026-11-19  stars>=150 · generated 2026-12-04 14:54 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **gdk** (+xbox-series, d3d12, rdna2) | 11 | 11 | 15.6k | 1.6k/d | 1.4k/d | ▁▁▁▁█▆▂▃▂▂▂▄▃▃ | 2026-11-20 | [xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
-| 2 | **shape** (+save-editor) | 19 | 19 | 3.5k | 594/d | 450/d | ▁▁▁▁▁▁▁▁▇█▂█▃▂ | 2026-11-19 | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) |
-| 3 | **modular** | 13 | 13 | 2.2k | 504/d | 239/d | ▁▁▁▁▁▁▁▁▇█▃▄▂▄ | 2026-11-22 | [Querydesign/native-instruments-reaktor-6-blocks](https://github.com/Querydesign/native-instruments-reaktor-6-blocks) |
-| 4 | **holdem** (+poker, texas, texas-holdem, poker-tools) | 8 | 8 | 1.9k | 384/d | 224/d | ▁▁▁▁▁▁▁▁▁▃█▆▁▁ | 2026-11-20 | [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) |
-| 5 | **rob** | 10 | 10 | 797 | 276/d | 176/d | ▁▁▄▁▅▁▂▁▁▁▁██▄ | 2026-11-21 | [Jaikrishna-2309/rob-run-aim](https://github.com/Jaikrishna-2309/rob-run-aim) |
-| 6 | **cam** | 8 | 8 | 1.6k | 268/d | 393/d | ▁▁▁▁▁▁▁▁▁▂▃█▃▂ | 2026-11-22 | [simsek-linda/powermill-autodesk](https://github.com/simsek-linda/powermill-autodesk) |
-| 7 | **executor** | 9 | 9 | 1.1k | 227/d | 100/d | ▁▁▁▁▁▁▁▁▃▅█▄▂▂ | 2026-11-24 | [Blackfrost-AI/Ablagent](https://github.com/Blackfrost-AI/Ablagent) |
-| 8 | **acp** | 8 | 8 | 1.3k | 219/d | 79/d | ▁▁█▆▄▃▄▂▄▅▃▂▃▅ | 2026-11-19 | [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) |
-| 9 | **dsp** | 5 | 5 | 1.2k | 202/d | 217/d | ▁▁▁▁▁▁▁▁▃▆███▅ | 2026-11-24 | [rain-loud-1985/izotope-iris-2](https://github.com/rain-loud-1985/izotope-iris-2) |
-| 10 | **macro** | 9 | 9 | 1.2k | 173/d | 77/d | ▁▁▁▁▁▁▁▁▇█▁▄▁▂ | 2026-11-20 | [cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar](https://github.com/cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar) |
+| 1 | **portable** (+x64, keyless) | 37 | 37 | 7.6k | 3.6k/d | 1.6k/d | ▁▁▁▁▁▁▁▁▁▃▄▃▅█ | 2026-11-23 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
+| 2 | **utility** (+related) | 18 | 18 | 2.4k | 530/d | 246/d | ▁▁▁▁▁▁▁▄▅▂█▂▆▂ | 2026-11-24 | [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) |
+| 3 | **hack** (+cheat, readouts) | 19 | 19 | 2.5k | 529/d | 316/d | ▁▁▁▁▁▁▁▁▁▁█▂▄▂ | 2026-11-20 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) |
+| 4 | **cat** | 7 | 6 | 4.9k | 422/d | 213/d | ▁▁▄▆▆▇█▅▅▅▅▄▃▃ | 2026-11-21 | [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) |
+| 5 | **shape** | 7 | 7 | 1.5k | 236/d | 84/d | ▁▁▁▁▁▁▁▃▂▁█▂▂▁ | 2026-11-21 | [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) |
+| 6 | **holdem** (+poker, texas, texas-holdem, poker-tools) | 6 | 6 | 1.5k | 227/d | 14/d | ▁▁▁▂▂▁▂▁▃█▆▁▁▁ | 2026-11-20 | [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) |
+| 7 | **modular** | 8 | 8 | 1.3k | 161/d | 85/d | ▁▁▂▁▁▁▁▆▆▅█▄▃▂ | 2026-11-22 | [Querydesign/native-instruments-reaktor-6-blocks](https://github.com/Querydesign/native-instruments-reaktor-6-blocks) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **activator** (+crack, setup, download, portable, x64, 50 more) | 331 | 329 | 50.5k | 11.9k/d | 8.8k/d | ▁▁▁▁▁▁▁▁▁▂█▆▄▃ | 2026-11-20 | [syncproxybyte/crystaldiskinfo-pro](https://github.com/syncproxybyte/crystaldiskinfo-pro) | flat-stars |
-| 2 | **software-engineering** (+windows-app, windows-10, installer, utilities, windows-11, 24 more) | 140 | 139 | 44.7k | 7.9k/d | 9.8k/d | ▁▁▁▁▁▁▁▁▁▄▇██▅ | 2026-11-23 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | near-duplicate, flat-stars |
-| 3 | **aimbot** (+wallhack, hack, cheat, cheats, trainer, 25 more) | 198 | 198 | 17.1k | 4.6k/d | 1.2k/d | ▁▁▁▁▁▁▁▁▂▂█▃▁▂ | 2026-11-20 | [IslamShahin1996/marvel-rivals-cheat-download](https://github.com/IslamShahin1996/marvel-rivals-cheat-download) | near-duplicate, flat-stars |
-| 4 | **letting** (+mixes, shapes, producers, vocals, audiokit, 25 more) | 67 | 66 | 21.9k | 4.3k/d | 4.8k/d | ▁▁▁▁▁▁▁▁▁▄███▅ | 2026-11-25 | [rogersgalih80/plugin-boutique-carbon-electra](https://github.com/rogersgalih80/plugin-boutique-carbon-electra) | same-day, flat-stars |
-| 5 | **autofarm** (+roblox-script, pastebin, roblox-scripts, keyless, scripthub, 9 more) | 124 | 124 | 9.4k | 3.0k/d | 74/d | ▁▁▁▁▁▁▁▁▁▁█▁▁▁ | 2026-11-20 | [Nishasree123/rbxsig-php-library](https://github.com/Nishasree123/rbxsig-php-library) | same-day, flat-stars |
-| 6 | **rpocket** (+streamline, telegrambot, rpg, fling, boost, 1 more) | 124 | 124 | 5.2k | 2.5k/d | 1.7k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-11-20 | [RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN](https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN) | near-duplicate, same-day, flat-stars |
-| 7 | **utility** (+desktop-utility, desktop-package, windows-tools, deadlock, related, 1 more) | 67 | 67 | 9.0k | 2.0k/d | 736/d | ▁▁▁▁▁▁▁▁▇█▄▃▂▄ | 2026-11-19 | [WestNode99/pentax-digital-camera-utility-5](https://github.com/WestNode99/pentax-digital-camera-utility-5) | flat-stars |
-| 8 | **performance-tuning** (+directx-11, multithreading, configuration, directx-12, cmake, 7 more) | 35 | 35 | 4.7k | 1.9k/d | 1.5k/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▄ | 2026-11-27 | [1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron](https://github.com/1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron) | near-duplicate, same-day, flat-stars |
-| 9 | **coregold** (+vcc, usdt, applepay, november, googlepay, 15 more) | 112 | 104 | 10.9k | 1.3k/d | 1.1k/d | ▂▂▁▂▅▅█▇▇█▆█▇▆ | 2026-11-19 | [Henriettepedersen30/Stablecoin-Payment-Gateway](https://github.com/Henriettepedersen30/Stablecoin-Payment-Gateway) | near-duplicate, flat-stars |
-| 10 | **desktop-ai** (+hyper, desktop-apps, serum, desktop-files, desktop-hyper, 13 more) | 20 | 20 | 6.3k | 1.1k/d | 1.4k/d | ▁▁▁▁▁▁▁▁▁▄███▅ | 2026-11-25 | [script-lab-true-35/bruno-desktop-pro](https://github.com/script-lab-true-35/bruno-desktop-pro) | same-day, flat-stars |
+| 1 | **software-engineering** (+windows-app, windows-10, setup, download, installer, 184 more) | 348 | 346 | 106.9k | 16.1k/d | 13.9k/d | ▁▁▁▁▁▁▁▁▄▇█▇▅▁ | 2026-11-20 | [wesmar/wsa-next](https://github.com/wesmar/wsa-next) | near-duplicate, same-day, flat-stars |
+| 2 | **letting** (+shapes, producers, audiokit, encrypts, drums, 20 more) | 65 | 64 | 21.2k | 3.5k/d | 2.8k/d | ▁▁▁▁▁▁▁▁▄███▅▁ | 2026-11-25 | [rogersgalih80/plugin-boutique-carbon-electra](https://github.com/rogersgalih80/plugin-boutique-carbon-electra) | same-day, flat-stars |
+| 3 | **roblox-executor** (+executor, keyless, windows-x64, script-executor, script-hub, 21 more) | 30 | 22 | 2.8k | 2.2k/d | 806/d | ▁▁▁▁▁▁▁▁▁▁▂▁▂█ | 2026-11-27 | [funklean2023-byte/bloxstrap-roblox-fflags-2026](https://github.com/funklean2023-byte/bloxstrap-roblox-fflags-2026) | near-duplicate, same-day, flat-stars |
+| 4 | **rpocket** (+booster, fling, recoil, ammo, smoother, 13 more) | 121 | 121 | 5.1k | 1.3k/d | 1.7k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-11-20 | [RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN](https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN) | same-day, flat-stars |
+| 5 | **coregold** (+vcc, usdt, applepay, visa, googlepay, 21 more) | 98 | 68 | 9.2k | 1.2k/d | 884/d | ▂▁▂▅▅█▆▅▆▄▇█▆▆ | 2026-11-20 | [Henriettepedersen30/Stablecoin-Payment-Gateway](https://github.com/Henriettepedersen30/Stablecoin-Payment-Gateway) | near-duplicate, flat-stars |
+| 6 | **cheat** (+hack, trainer) | 16 | 16 | 985 | 938/d | 328/d | ▁▁▁▁▁▁▁▁▁▁▁▁▂█ | 2026-12-02 | [ArcherEsteem/Desktop-Wallet-Heroes-Windows-Trainer](https://github.com/ArcherEsteem/Desktop-Wallet-Heroes-Windows-Trainer) | near-duplicate, same-day |
+| 7 | **respocket** (+aio, yet, soft, injector, raiders) | 41 | 41 | 1.8k | 507/d | 590/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-11-20 | [UnderTrial43561/Apex-Respocket-AIO-Soft](https://github.com/UnderTrial43561/Apex-Respocket-AIO-Soft) | flat-stars |
+| 8 | **grand-theft-auto-6** (+graphics-optimization, gta6-download, gta6-leonida, gta6-pc, gta6-pc-port, 16 more) | 13 | 11 | 671 | 504/d | 112/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▄ | 2026-12-02 | [ArcherEsteem/GTA6-Vice-City-PC-Port](https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port) | near-duplicate, same-day |
+| 9 | **resp** | 24 | 24 | 1.1k | 479/d | 365/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-11-20 | [Abeaesolar/Albion-Accountant-Client-resp](https://github.com/Abeaesolar/Albion-Accountant-Client-resp) | same-day, flat-stars |
+| 10 | **resocket** (+n8n) | 18 | 18 | 910 | 404/d | 303/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-11-20 | [CosmoswynWind/Deadlock-skinmod-resocket](https://github.com/CosmoswynWind/Deadlock-skinmod-resocket) | same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>gdk</b>: 11 repos, 15.6k stars</summary>
+<details><summary><b>portable</b>: 37 repos, 7.6k stars</summary>
 
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) 9.1k★ Xbox Series compatibility layer for Windows - runs console game code natively, …
-- [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) 3.3k★ A compatibility layer that runs Xbox Series (GDK) executables on Windows: conso…
-- [zortos293/XSEmu](https://github.com/zortos293/XSEmu) 1.6k★ Experimental Xbox Series X\|S (GDK) title runner for Windows, built on the XCL t…
-- [isaac-btw/AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) 861★ A modern Windows launcher that automatically sets up, updates, builds, and laun…
-- [PlutonusDev/OpenEra](https://github.com/PlutonusDev/OpenEra) 235★ An open-source compatibility layer and runtime environment for running Xbox One…
-
-</details>
-
-<details><summary><b>shape</b>: 19 repos, 3.5k stars</summary>
-
-- [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) 332★ An offline sound studio for coding agents. Shape a single keypress or layer a c…
-- [Sazheng70/izotope-tonal-balance](https://github.com/Sazheng70/izotope-tonal-balance) 331★ Izotope Tonal Balance for Windows 10/11. Analyzes your mix against genre refere…
-- [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) 225★ A local-first family portal and 1920x1080 kitchen wall dashboard you can run an…
-- [Sleiman-Eid/ralor-dlss5-enhancer](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) 177★ Tune your visual pipeline, swap presets, and shape the look you want.
-- [Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven](https://github.com/Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven) 177★ Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 2.2k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [sdk-flux-commit143/evernote-pro-2024](https://github.com/sdk-flux-commit143/evernote-pro-2024) 325★ Evernote Pro 2024: cross-platform note-taking workspace for Windows 10/11, with…
+- [paulaiyer/logseq-publish](https://github.com/paulaiyer/logseq-publish) 323★ Logseq Publish: static site publishing tool for Windows 10/11, with graph expor…
+- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) 214★ Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,…
+- [BarrierPupa58/Upscayl](https://github.com/BarrierPupa58/Upscayl) 213★ Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and ba…
 
 </details>
 
-<details><summary><b>modular</b>: 13 repos, 2.2k stars</summary>
+<details><summary><b>utility</b>: 18 repos, 2.4k stars</summary>
 
-- [Querydesign/native-instruments-reaktor-6-blocks](https://github.com/Querydesign/native-instruments-reaktor-6-blocks) 319★ Native Instruments Reaktor 6 Blocks: modular synthesis rack environment for Win…
-- [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) 215★ Node-based GUI, API and backend for diffusion models. Build image, video and au…
-- [ryslavy/matcher](https://github.com/ryslavy/matcher) 211★ Liquid Glass Android TV / Google TV launcher, 8 localized modular add-ons, seas…
-- [azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design) 175★ Build modular motion design workflows in After Effects with structured node-bas…
-- [kurabachewkebede12-eng/mgu-apps-store](https://github.com/kurabachewkebede12-eng/mgu-apps-store) 168★ MGU Apps Store: Modular Desktop Application Manager with Integrated Package Cat…
-
-</details>
-
-<details><summary><b>holdem</b>: 8 repos, 1.9k stars</summary>
-
-- [jianghao-jianghao-jianghao/newHoldem](https://github.com/jianghao-jianghao-jianghao/newHoldem) 363★ Velvet Hold'em — Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GT…
-- [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) 275★ Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position…
-- [CyanMillerSaw/poker-pushfold](https://github.com/CyanMillerSaw/poker-pushfold) 269★ Free push/fold calculator for tournaments: pick your position, stack in big bli…
-- [PierSocialAwaken/poker-rangedrill](https://github.com/PierSocialAwaken/poker-rangedrill) 255★ Free preflop trainer: quiz spots from opens to 3-bets, answer shove fold or cal…
-- [Clasponpierce/pokerwise-ai-trainer](https://github.com/Clasponpierce/pokerwise-ai-trainer) 227★ AI poker coach that reads your hand histories: why you lose from the small blin…
+- [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) 215★ Open-source AirDrop alternative. Encrypted device-to-device transfers over the …
+- [SwimmerLadle/TranslucentTB](https://github.com/SwimmerLadle/TranslucentTB) 213★ Lightweight Windows 10/11 utility that makes the taskbar transparent, blurred o…
+- [stepn1k/CapyBar](https://github.com/stepn1k/CapyBar) 193★ Lightweight menu bar manager for macOS 27
+- [PalaniVenkadesan/rust-hid-mouse-recoil-script-nodarin](https://github.com/PalaniVenkadesan/rust-hid-mouse-recoil-script-nodarin) 176★ Moves your mouse to counter recoil and shows an on-screen info readout.
+- [sibiselvan16-commits/robrun-fps-booster-optimizer-lag-fix-tool](https://github.com/sibiselvan16-commits/robrun-fps-booster-optimizer-lag-fix-tool) 176★ Robrun FPS booster: optimizer and lag fix tool for smoother frame delivery.
 
 </details>
 
-<details><summary><b>rob</b>: 10 repos, 797 stars</summary>
+<details><summary><b>hack</b>: 19 repos, 2.5k stars</summary>
 
-- [Jaikrishna-2309/rob-run-aim](https://github.com/Jaikrishna-2309/rob-run-aim) 173★ In-game aim and run aids with clear on-screen cues.
-- [terry-holmes71/devlabs](https://github.com/terry-holmes71/devlabs) 128★ 
-- [basintypespot/rob-run-cheat](https://github.com/basintypespot/rob-run-cheat) 93★ rob run cheat 2026
-- [basil2471/Rob-Run-Cheats](https://github.com/basil2471/Rob-Run-Cheats) 84★ Rob Run Cheats — Windows 10 / 11 (x64) standalone package and configuration wor…
-- [codytony/Rob-Run-Cheat-2026-December](https://github.com/codytony/Rob-Run-Cheat-2026-December) 74★ The Latest Rob Run Cheat
+- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) 735★ Honeypots that hack the hacking agent back
+- [IslamShahin1996/marvel-rivals-cheat-download](https://github.com/IslamShahin1996/marvel-rivals-cheat-download) 177★ Real-time hero intel and aim guidance built for Marvel Rivals matches.
+- [amima5867/rust-recoil-script-download](https://github.com/amima5867/rust-recoil-script-download) 176★ Rust Recoil Script access delivers in-game recoil control data and live readout…
+- [ramarop/arc-raiders-cheat-vejalen](https://github.com/ramarop/arc-raiders-cheat-vejalen) 176★ Arc Raiders companion: live intel and combat aids in one focused tool.
+- [Nauman110/valorantcm-super-overlay-bemalin](https://github.com/Nauman110/valorantcm-super-overlay-bemalin) 175★ Streamlined match intel and on-screen awareness for Valorant, built into one ov…
+
+</details>
+
+<details><summary><b>cat</b>: 7 repos, 4.9k stars</summary>
+
+- [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) 2.7k★ KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI com…
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) 1.0k★ KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alte…
+- [Chingyim/Clack-Clack](https://github.com/Chingyim/Clack-Clack) 830★ 你敲键盘，它也敲键盘。三只猫轮流陪你上班的键鼠同步桌宠。
+- [7wdn/7paws](https://github.com/7wdn/7paws) 205★ Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。
+- [chanke17/KuroCat-Workshop](https://github.com/chanke17/KuroCat-Workshop) 96★ 🎨 Official 2.5D Skin Workshop & Community Plaza for KuroCat desktop pet — desi…
+
+</details>
+
+<details><summary><b>shape</b>: 7 repos, 1.5k stars</summary>
+
+- [LuminaBench/lumina-sfx](https://github.com/LuminaBench/lumina-sfx) 344★ An offline sound studio for coding agents. Shape a single keypress or layer a c…
+- [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) 265★ A local-first family portal and 1920x1080 kitchen wall dashboard you can run an…
+- [Sleiman-Eid/ralor-dlss5-enhancer](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) 176★ Tune your visual pipeline, swap presets, and shape the look you want.
+- [Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven](https://github.com/Tkay-stack67/slay-the-spire-2-mod-loader-developer-console-faleven) 176★ Shape Slay The Spire 2 runs with a modder-first loader console built by Faleven.
+- [ahmedhazem10/hollow-knight-silksong-rosary-silk-crest-save-cefalan](https://github.com/ahmedhazem10/hollow-knight-silksong-rosary-silk-crest-save-cefalan) 176★ Explore, mod, and shape your journey with Hollow Knight Silksong Rosary Silk Cr…
 
 </details>
 <!-- starwave:end -->

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="684" viewBox="0 0 1000 684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" role="img" aria-label="starwave terminal output for 2026-12-03">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="684" viewBox="0 0 1000 684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" role="img" aria-label="starwave terminal output for 2026-12-04">
 <style>
 .l { animation: in .35s ease-out both }
 .c { animation: in .2s ease-out both, blink 1.1s steps(1) 3.72s infinite }
@@ -11,33 +11,33 @@
 <circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
 <text x="500" y="24" fill="#7d8590" text-anchor="middle">starwave</text>
 <text class="l" x="24" y="52" fill="#d7dae0" style="animation-delay:0.00s"><tspan fill="#7ee787">$</tspan> npx github:Chaoqi31/starwave</text>
-<text class="l" x="24" y="72" fill="#d7dae0" style="animation-delay:0.90s"><tspan font-weight="700">starwave</tspan><tspan fill="#7d8590"> 2026-12-03 07:29 UTC</tspan></text>
-<text class="l" x="24" y="92" fill="#7d8590" style="animation-delay:0.99s">recent    3,270 repos  2026-11-19..2026-12-03  stars&gt;=40</text>
-<text class="l" x="24" y="112" fill="#7d8590" style="animation-delay:1.08s">baseline  4,435 repos  2026-09-20..2026-11-18  stars&gt;=150</text>
+<text class="l" x="24" y="72" fill="#d7dae0" style="animation-delay:0.90s"><tspan font-weight="700">starwave</tspan><tspan fill="#7d8590"> 2026-12-04 14:54 UTC</tspan></text>
+<text class="l" x="24" y="92" fill="#7d8590" style="animation-delay:0.99s">recent    2,310 repos  2026-11-20..2026-12-04  stars&gt;=40</text>
+<text class="l" x="24" y="112" fill="#7d8590" style="animation-delay:1.08s">baseline  4,463 repos  2026-09-21..2026-11-19  stars&gt;=150</text>
 <text class="l" x="24" y="132" fill="#d7dae0" style="animation-delay:1.17s"></text>
-<text class="l" x="24" y="152" fill="#e3b341" style="animation-delay:1.26s">Waves (6 of 13)</text>
+<text class="l" x="24" y="152" fill="#e3b341" style="animation-delay:1.26s">Waves (6 of 7)</text>
 <text class="l" x="24" y="172" fill="#7d8590" style="animation-delay:1.35s"> #  wave                          repos  owners   stars    vel/d     3d/d  first       anchor</text>
-<text class="l" x="24" y="192" fill="#d7dae0" style="animation-delay:1.44s"> 1  <tspan fill="#7ee787" font-weight="700">gdk</tspan> (+xbox-series, 2 more)       11      11   15.6k   1.6k/d   1.4k/d  2026-11-20  xcl-dev/xcl</text>
-<text class="l" x="24" y="212" fill="#d7dae0" style="animation-delay:1.53s"> 2  <tspan fill="#7ee787" font-weight="700">shape</tspan> (+save-editor)             19      19    3.5k    594/d    450/d  2026-11-19  LuminaBench/lumin…</text>
-<text class="l" x="24" y="232" fill="#d7dae0" style="animation-delay:1.62s"> 3  <tspan fill="#7ee787" font-weight="700">modular</tspan>                          13      13    2.2k    504/d    239/d  2026-11-22  Querydesign/nativ…</text>
-<text class="l" x="24" y="252" fill="#d7dae0" style="animation-delay:1.71s"> 4  <tspan fill="#7ee787" font-weight="700">holdem</tspan> (+poker, 3 more)           8       8    1.9k    384/d    224/d  2026-11-20  jianghao-jianghao…</text>
-<text class="l" x="24" y="272" fill="#d7dae0" style="animation-delay:1.80s"> 5  <tspan fill="#7ee787" font-weight="700">rob</tspan>                              10      10     797    276/d    176/d  2026-11-21  Jaikrishna-2309/r…</text>
-<text class="l" x="24" y="292" fill="#d7dae0" style="animation-delay:1.89s"> 6  <tspan fill="#7ee787" font-weight="700">cam</tspan>                               8       8    1.6k    268/d    393/d  2026-11-22  simsek-linda/powe…</text>
+<text class="l" x="24" y="192" fill="#d7dae0" style="animation-delay:1.44s"> 1  <tspan fill="#7ee787" font-weight="700">portable</tspan> (+x64, keyless)         37      37    7.6k   3.6k/d   1.6k/d  2026-11-23  Nwflower/Reims-Go</text>
+<text class="l" x="24" y="212" fill="#d7dae0" style="animation-delay:1.53s"> 2  <tspan fill="#7ee787" font-weight="700">utility</tspan> (+related)               18      18    2.4k    530/d    246/d  2026-11-24  TeacherPinpoint/L…</text>
+<text class="l" x="24" y="232" fill="#d7dae0" style="animation-delay:1.62s"> 3  <tspan fill="#7ee787" font-weight="700">hack</tspan> (+cheat, readouts)          19      19    2.5k    529/d    316/d  2026-11-20  NebuSec/ArtexPot</text>
+<text class="l" x="24" y="252" fill="#d7dae0" style="animation-delay:1.71s"> 4  <tspan fill="#7ee787" font-weight="700">cat</tspan>                               7       6    4.9k    422/d    213/d  2026-11-21  qianyiai/KuroCat</text>
+<text class="l" x="24" y="272" fill="#d7dae0" style="animation-delay:1.80s"> 5  <tspan fill="#7ee787" font-weight="700">shape</tspan>                             7       7    1.5k    236/d     84/d  2026-11-21  LuminaBench/lumin…</text>
+<text class="l" x="24" y="292" fill="#d7dae0" style="animation-delay:1.89s"> 6  <tspan fill="#7ee787" font-weight="700">holdem</tspan> (+poker, 3 more)           6       6    1.5k    227/d     14/d  2026-11-20  jianghao-jianghao…</text>
 <text class="l" x="24" y="312" fill="#d7dae0" style="animation-delay:1.98s"></text>
-<text class="l" x="24" y="332" fill="#e3b341" style="animation-delay:2.07s">Looks coordinated (6 of 19)</text>
+<text class="l" x="24" y="332" fill="#e3b341" style="animation-delay:2.07s">Looks coordinated (6 of 11)</text>
 <text class="l" x="24" y="352" fill="#7d8590" style="animation-delay:2.16s"> #  wave                          repos  owners   stars    vel/d     3d/d  first       anchor</text>
-<text class="l" x="24" y="372" fill="#d7dae0" style="animation-delay:2.25s"> 1  <tspan fill="#ffa198" font-weight="700">activator</tspan> (+crack, 54 more)     331     329   50.5k  11.9k/d   8.8k/d  2026-11-20  syncproxybyte/cry…</text>
-<text class="l" x="24" y="392" fill="#f47067" style="animation-delay:2.34s">    flat-stars</text>
-<text class="l" x="24" y="412" fill="#d7dae0" style="animation-delay:2.43s"> 2  <tspan fill="#ffa198" font-weight="700">software-engineering</tspan>            140     139   44.7k   7.9k/d   9.8k/d  2026-11-23  Buggo404/RID-Unin…</text>
-<text class="l" x="24" y="432" fill="#f47067" style="animation-delay:2.52s">    near-duplicate · flat-stars</text>
-<text class="l" x="24" y="452" fill="#d7dae0" style="animation-delay:2.61s"> 3  <tspan fill="#ffa198" font-weight="700">aimbot</tspan> (+wallhack, 29 more)     198     198   17.1k   4.6k/d   1.2k/d  2026-11-20  IslamShahin1996/m…</text>
-<text class="l" x="24" y="472" fill="#f47067" style="animation-delay:2.70s">    near-duplicate · flat-stars</text>
-<text class="l" x="24" y="492" fill="#d7dae0" style="animation-delay:2.79s"> 4  <tspan fill="#ffa198" font-weight="700">letting</tspan> (+mixes, 29 more)        67      66   21.9k   4.3k/d   4.8k/d  2026-11-25  rogersgalih80/plu…</text>
+<text class="l" x="24" y="372" fill="#d7dae0" style="animation-delay:2.25s"> 1  <tspan fill="#ffa198" font-weight="700">software-engineering</tspan>            348     346  106.9k  16.1k/d  13.9k/d  2026-11-20  wesmar/wsa-next</text>
+<text class="l" x="24" y="392" fill="#f47067" style="animation-delay:2.34s">    near-duplicate · same-day · flat-stars</text>
+<text class="l" x="24" y="412" fill="#d7dae0" style="animation-delay:2.43s"> 2  <tspan fill="#ffa198" font-weight="700">letting</tspan> (+shapes, 24 more)       65      64   21.2k   3.5k/d   2.8k/d  2026-11-25  rogersgalih80/plu…</text>
+<text class="l" x="24" y="432" fill="#f47067" style="animation-delay:2.52s">    same-day · flat-stars</text>
+<text class="l" x="24" y="452" fill="#d7dae0" style="animation-delay:2.61s"> 3  <tspan fill="#ffa198" font-weight="700">roblox-executor</tspan> (+26 more)       30      22    2.8k   2.2k/d    806/d  2026-11-27  funklean2023-byte…</text>
+<text class="l" x="24" y="472" fill="#f47067" style="animation-delay:2.70s">    near-duplicate · same-day · flat-stars</text>
+<text class="l" x="24" y="492" fill="#d7dae0" style="animation-delay:2.79s"> 4  <tspan fill="#ffa198" font-weight="700">rpocket</tspan> (+booster, 17 more)     121     121    5.1k   1.3k/d   1.7k/d  2026-11-20  RangerneDaring891…</text>
 <text class="l" x="24" y="512" fill="#f47067" style="animation-delay:2.88s">    same-day · flat-stars</text>
-<text class="l" x="24" y="532" fill="#d7dae0" style="animation-delay:2.97s"> 5  <tspan fill="#ffa198" font-weight="700">autofarm</tspan> (+14 more)             124     124    9.4k   3.0k/d     74/d  2026-11-20  Nishasree123/rbxs…</text>
-<text class="l" x="24" y="552" fill="#f47067" style="animation-delay:3.06s">    same-day · flat-stars</text>
-<text class="l" x="24" y="572" fill="#d7dae0" style="animation-delay:3.15s"> 6  <tspan fill="#ffa198" font-weight="700">rpocket</tspan> (+6 more)               124     124    5.2k   2.5k/d   1.7k/d  2026-11-20  RangerneDaring891…</text>
-<text class="l" x="24" y="592" fill="#f47067" style="animation-delay:3.24s">    near-duplicate · same-day · flat-stars</text>
+<text class="l" x="24" y="532" fill="#d7dae0" style="animation-delay:2.97s"> 5  <tspan fill="#ffa198" font-weight="700">coregold</tspan> (+vcc, 25 more)         98      68    9.2k   1.2k/d    884/d  2026-11-20  Henriettepedersen…</text>
+<text class="l" x="24" y="552" fill="#f47067" style="animation-delay:3.06s">    near-duplicate · flat-stars</text>
+<text class="l" x="24" y="572" fill="#d7dae0" style="animation-delay:3.15s"> 6  <tspan fill="#ffa198" font-weight="700">cheat</tspan> (+hack, trainer)           16      16     985    938/d    328/d  2026-12-02  ArcherEsteem/Desk…</text>
+<text class="l" x="24" y="592" fill="#f47067" style="animation-delay:3.24s">    near-duplicate · same-day</text>
 <text class="l" x="24" y="612" fill="#d7dae0" style="animation-delay:3.33s"></text>
 <text class="l" x="24" y="632" fill="#7d8590" style="animation-delay:3.42s">vel/d: each repo's stars divided by its age in days, summed · 3d/d: stars per day over the last 3 full days</text>
 <text class="c" x="24" y="652" fill="#7ee787" style="animation-delay:3.72s">$ <tspan fill="#d7dae0">█</tspan></text>
