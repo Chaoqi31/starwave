@@ -48,85 +48,85 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,498 repos  2026-11-22..2026-12-06  stars>=40 · baseline 4,529 repos  2026-09-23..2026-11-21  stars>=150 · generated 2026-12-06 15:42 UTC_
+_recent 2,920 repos  2026-11-23..2026-12-07  stars>=40 · baseline 4,318 repos  2026-09-24..2026-11-22  stars>=150 · generated 2026-12-07 19:40 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **portable** (+keyless) | 38 | 38 | 7.9k | 1.8k/d | 1.0k/d | ▁▁▁▁▁▂▂▃▄▃▄█▂▂ | 2026-11-23 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
-| 2 | **victory** | 36 | 34 | 7.3k | 1.0k/d | 533/d | ▁▁▂▂▃▆▆▄▄█▆▆▃▂ | 2026-11-23 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
-| 3 | **hack** (+aimbot, respocket, hacks, valorant, tactical, 10 more) | 46 | 46 | 6.6k | 878/d | 331/d | ▁▁▁▁▁▇█▁▇▂▄▂▃▃ | 2026-11-24 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) |
-| 4 | **blockchain** (+ethereum) | 9 | 9 | 2.2k | 442/d | 68/d | ▁▁▁▁▁▃▄▂█▃▁▁▁▂ | 2026-11-24 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) |
-| 5 | **enhancer** | 14 | 14 | 2.0k | 229/d | 41/d | ▁▁▁▁▁▇█▁▄▁▂▁▂▁ | 2026-11-22 | [Sleiman-Eid/ralor-dlss5-enhancer](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) |
-| 6 | **poker-tools** (+holdem, poker, texas, texas-holdem) | 7 | 7 | 1.6k | 211/d | 1/d | ▁▁▁▁▁▁▂█▆▁▁▁▁▁ | 2026-11-28 | [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) |
-| 7 | **roleplay** | 6 | 6 | 774 | 170/d | 94/d | ▁▁▁▁▁▄▄▁▁▄▃▁█▂ | 2026-11-26 | [aasejacobsen56168/papaya-nsfw-llm](https://github.com/aasejacobsen56168/papaya-nsfw-llm) |
-| 8 | **macro** | 9 | 9 | 1.3k | 160/d | 15/d | ▁▁▁▁▁▇█▁▄▁▃▁▁▁ | 2026-11-22 | [cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar](https://github.com/cheongkahwai663-boop/path-of-exile-2-auto-flask-dodge-roll-ramar) |
-| 9 | **streamlined** | 9 | 9 | 1.3k | 160/d | 88/d | ▁▁▁▁▁▇█▁▁▁▁▁▄▁ | 2026-11-26 | [nharif0010-debug/tiktok-reporting-bot](https://github.com/nharif0010-debug/tiktok-reporting-bot) |
-| 10 | **whatsapp-bot** | 6 | 6 | 787 | 150/d | 61/d | ▁▁▁▁▂▂▂▁▁▄█▃▂▂ | 2026-11-22 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |
+| 1 | **portable** (+keyless, provided, x64, autofarm, farm, 12 more) | 44 | 44 | 8.8k | 1.7k/d | 298/d | ▁▁▁▁▂▂▄▄▄▅█▂▂▂ | 2026-11-23 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
+| 2 | **hack** (+aimbot, respocket, fortnite, valorant, tactical, 10 more) | 48 | 48 | 6.7k | 829/d | 251/d | ▁▁▁▁▇█▁▆▂▄▂▃▂▂ | 2026-11-25 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) |
+| 3 | **victory** (+mod-menu) | 26 | 25 | 6.0k | 753/d | 289/d | ▁▂▂▂▃▃▃▄█▆▅▃▂▃ | 2026-11-23 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
+| 4 | **scripting** | 6 | 6 | 2.5k | 620/d | 566/d | ▁▁▁▁▃▄▂▂▂▂▁▇█▅ | 2026-11-25 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) |
+| 5 | **detector** (+nudity) | 11 | 11 | 1.7k | 376/d | 227/d | ▁▁▁▁▇█▁▁▁▁▁▄▄▇ | 2026-11-26 | [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook) |
+| 6 | **modular** | 19 | 19 | 3.3k | 333/d | 68/d | ▁▁▁▁▇█▃▅▃▄▁▂▁▁ | 2026-11-23 | [pandeychloe/arturia-synthi-v](https://github.com/pandeychloe/arturia-synthi-v) |
+| 7 | **mastering** (+mixing, waveshare-lcd, wavesplatform, wavesprotocol, waves-complete, 5 more) | 14 | 14 | 3.4k | 330/d | 40/d | ▁▁▁▁▄▇▇██▅▁▂▁▁ | 2026-11-25 | [riverblack639/waves-cla-76](https://github.com/riverblack639/waves-cla-76) |
+| 8 | **shape** | 17 | 17 | 2.9k | 321/d | 80/d | ▁▁▁▁▆▇▁█▂▁▁▂▁▂ | 2026-11-26 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |
+| 9 | **developers** | 8 | 8 | 1.5k | 278/d | 25/d | ▁▁▁▁▁▄███▅▁▁▁▃ | 2026-11-25 | [ravimonteiro/unity-hub-6](https://github.com/ravimonteiro/unity-hub-6) |
+| 10 | **poker-tools** (+holdem, poker, texas, texas-holdem) | 7 | 7 | 1.6k | 186/d | 2/d | ▁▁▁▁▁▂█▆▁▁▁▁▁▁ | 2026-11-28 | [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **software-engineering** (+windows-app, setup, windows-10, installer, download, 709 more) | 1012 | 1006 | 193.7k | 37.5k/d | 19.5k/d | ▁▁▁▁▁▂▄▆█▆▄▁▅█ | 2026-11-22 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | near-duplicate, flat-stars |
-| 2 | **windows-x64** (+module-loader, portable-app, configuration, local-settings, remappable, 53 more) | 107 | 82 | 8.3k | 5.7k/d | 1.9k/d | ▁▁▁▁▁▁▁▁▂▁▂█▁█ | 2026-11-26 | [funklean2023-byte/bloxstrap-roblox-fflags-2026](https://github.com/funklean2023-byte/bloxstrap-roblox-fflags-2026) | near-duplicate, flat-stars |
-| 3 | **letting** (+alliance, audiokit, plugin-repo, audio-dsp, audiounit, 12 more) | 57 | 56 | 18.6k | 2.3k/d | 0/d | ▁▁▁▁▁▁▄███▅▁▁▁ | 2026-11-28 | [Sanchezcatherine/hola-vpn-plus](https://github.com/Sanchezcatherine/hola-vpn-plus) | same-day, flat-stars |
-| 4 | **utility** (+swapper, hwid, deadlock, cosmetic, robrun, 1 more) | 70 | 70 | 9.2k | 1.5k/d | 423/d | ▁▁▁▁▁▇█▁▃▁▂▁▃▂ | 2026-11-24 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) | flat-stars |
-| 5 | **coregold** (+vcc, usdt, applepay, visa, googlepay, 18 more) | 131 | 110 | 11.7k | 1.3k/d | 653/d | ▁▂▂▄▄▄▅▄▇█▆▆▃▁ | 2026-11-23 | [keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide](https://github.com/keyshadougherty70-dev/coregold-usdt-vcc-openai-evaluation-edge-ai-anti-linkage-guide) | near-duplicate, flat-stars |
-| 6 | **mastering** (+waves-complete, waveshare-epaper, width, epaper, waves, 4 more) | 29 | 29 | 5.2k | 1.1k/d | 498/d | ▁▁▁▁▁▃▅▅▅▅▃▁▃█ | 2026-11-25 | [riverblack639/waves-cla-76](https://github.com/riverblack639/waves-cla-76) | flat-stars |
-| 7 | **grand-theft-auto-6** (+graphics-optimization, gta6-download, gta6-leonida, gta6-pc, gta6-pc-port, 15 more) | 13 | 11 | 1.5k | 589/d | 407/d | ▁▁▁▁▁▁▁▁▁▁▃▂█▃ | 2026-12-02 | [ArcherEsteem/GTA6-Vice-City-PC-Port](https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port) | near-duplicate, same-day |
-| 8 | **rpocket** | 49 | 49 | 2.2k | 546/d | 2/d | ▁▁▁▁▁▁▁▁▁▁█▁▁▁ | 2026-12-02 | [RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN](https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN) | near-duplicate, same-day, flat-stars |
-| 9 | **cheat** (+rob, fling, trainer, table, counter-strike) | 31 | 31 | 3.1k | 526/d | 121/d | ▁▁▁▁▁▇█▁▂▃▄▃▂▁ | 2026-11-24 | [williamhiers-hue/1delta-force-overlay-dademar](https://github.com/williamhiers-hue/1delta-force-overlay-dademar) | flat-stars |
-| 10 | **community-driven** | 24 | 24 | 3.8k | 404/d | 26/d | ▁▁▁▁▁▇█▁▁▁▁▁▁▁ | 2026-11-26 | [aashiqkhan9568-ctrl/project-leonida-gta-vi-port](https://github.com/aashiqkhan9568-ctrl/project-leonida-gta-vi-port) | same-day, flat-stars |
+| 1 | **software-engineering** (+windows-app, setup, windows-10, download, installer, 152 more) | 418 | 416 | 107.5k | 12.1k/d | 4.8k/d | ▁▁▁▁▁▄▇█▇▅▁▅▁▁ | 2026-11-23 | [Buggo404/RID-Uninstaller](https://github.com/Buggo404/RID-Uninstaller) | near-duplicate, flat-stars |
+| 2 | **windows-x64** (+module-loader, configuration, portable-app, local-settings, script-hub, 53 more) | 94 | 76 | 9.4k | 7.1k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▁▅▁▆█ | 2026-11-26 | [gwlf81/dragonwilds-build-blueprints-mod](https://github.com/gwlf81/dragonwilds-build-blueprints-mod) | near-duplicate, flat-stars |
+| 3 | **letting** (+shapes, producers, encrypts, audiokit, audio-dsp, 24 more) | 65 | 64 | 21.2k | 2.3k/d | 0/d | ▁▁▁▁▁▄███▅▁▁▁▁ | 2026-11-25 | [rogersgalih80/plugin-boutique-carbon-electra](https://github.com/rogersgalih80/plugin-boutique-carbon-electra) | same-day, flat-stars |
+| 4 | **coregold** (+vcc, usdt, applepay, visa, googlepay, 25 more) | 143 | 114 | 13.3k | 1.4k/d | 353/d | ▂▂▄▄▄▄▄▇█▇▇▄▁▂ | 2026-11-23 | [alanautofin-a11y/coregold-usdt-vcc-apple-ecosystem-apple-pay-setup-guide](https://github.com/alanautofin-a11y/coregold-usdt-vcc-apple-ecosystem-apple-pay-setup-guide) | near-duplicate, flat-stars |
+| 5 | **utility** (+deadlock) | 59 | 59 | 8.5k | 1.1k/d | 398/d | ▁▁▁▁▇█▁▂▁▂▁▂▁▂ | 2026-11-24 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) | flat-stars |
+| 6 | **roblox-executor** (+keyless, keyless-executor, luau-executor, attach-executor, executor-2026, 14 more) | 17 | 17 | 1.1k | 737/d | 112/d | ▁▁▁▁▁▁▁▁▁██▁▄█ | 2026-12-02 | [HunterBrawler/Matcha-External-Executor-PC](https://github.com/HunterBrawler/Matcha-External-Executor-PC) | near-duplicate |
+| 7 | **desktop-ai** (+desktop-apps, desktop-files, desktop-hyper, serum, desktop-serum, 14 more) | 22 | 22 | 6.7k | 720/d | 0/d | ▁▁▁▁▁▄███▅▁▁▁▁ | 2026-11-25 | [script-lab-true-35/bruno-desktop-pro](https://github.com/script-lab-true-35/bruno-desktop-pro) | flat-stars |
+| 8 | **cheat** (+trainer, fling, rob, table, assist) | 32 | 32 | 3.2k | 577/d | 78/d | ▁▁▁▁▇█▁▂▂▄▂▂▁▂ | 2026-11-24 | [williamhiers-hue/1delta-force-overlay-dademar](https://github.com/williamhiers-hue/1delta-force-overlay-dademar) | flat-stars |
+| 9 | **rpocket** (+modded) | 49 | 49 | 2.2k | 437/d | 0/d | ▁▁▁▁▁▁▁▁▁█▁▁▁▁ | 2026-12-02 | [RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN](https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN) | near-duplicate, same-day, flat-stars |
+| 10 | **grand-theft-auto-6** (+graphics-optimization, gta6-download, gta6-leonida, gta6-pc, gta6-pc-port, 15 more) | 13 | 11 | 1.5k | 411/d | 375/d | ▁▁▁▁▁▁▁▁▁▃▂█▃▁ | 2026-12-02 | [ArcherEsteem/GTA6-Vice-City-PC-Port](https://github.com/ArcherEsteem/GTA6-Vice-City-PC-Port) | near-duplicate, same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>portable</b>: 38 repos, 7.9k stars</summary>
+<details><summary><b>portable</b>: 44 repos, 8.8k stars</summary>
 
-- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 2.7k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 3.0k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [sdk-flux-commit143/evernote-pro-2024](https://github.com/sdk-flux-commit143/evernote-pro-2024) 325★ Evernote Pro 2024: cross-platform note-taking workspace for Windows 10/11, with…
 - [paulaiyer/logseq-publish](https://github.com/paulaiyer/logseq-publish) 323★ Logseq Publish: static site publishing tool for Windows 10/11, with graph expor…
-- [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) 216★ Community fork of phonebox — turn an old Android phone into a desk panel and to…
-- [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) 211★ Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM p…
-- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) 211★ Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,…
+- [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) 218★ Community fork of phonebox — turn an old Android phone into a desk panel and to…
+- [Boltdiaqueduct/VoiceStudio-Local](https://github.com/Boltdiaqueduct/VoiceStudio-Local) 211★ Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alterna…
 
 </details>
 
-<details><summary><b>victory</b>: 36 repos, 7.3k stars</summary>
+<details><summary><b>hack</b>: 48 repos, 6.7k stars</summary>
 
-- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) 2.2k★ 
-- [Keel62155/VIctoryUnified](https://github.com/Keel62155/VIctoryUnified) 504★ An enhanced fork of VIctory, combining performance optimizations, improved NVID…
-- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 492★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
-- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 475★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
-- [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) 340★ VIctory continued: a unified-memory / resizable-BAR memory model for running an…
-
-</details>
-
-<details><summary><b>hack</b>: 46 repos, 6.6k stars</summary>
-
-- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) 983★ Honeypots that hack the hacking agent back
-- [EmblemWarlock/roblox-shadow](https://github.com/EmblemWarlock/roblox-shadow) 203★ PHANTOM 2026 — Roblox tool pack featuring aimbot, "ESP and full skin changer", …
+- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) 1.2k★ Honeypots that hack the hacking agent back
 - [IslamShahin1996/marvel-rivals-cheat-download](https://github.com/IslamShahin1996/marvel-rivals-cheat-download) 176★ Real-time hero intel and aim guidance built for Marvel Rivals matches.
 - [amima5867/rust-recoil-script-download](https://github.com/amima5867/rust-recoil-script-download) 175★ Rust Recoil Script access delivers in-game recoil control data and live readout…
 - [ramarop/arc-raiders-cheat-vejalen](https://github.com/ramarop/arc-raiders-cheat-vejalen) 175★ Arc Raiders companion: live intel and combat aids in one focused tool.
+- [Nauman110/valorantcm-super-overlay-bemalin](https://github.com/Nauman110/valorantcm-super-overlay-bemalin) 174★ Streamlined match intel and on-screen awareness for Valorant, built into one ov…
 
 </details>
 
-<details><summary><b>blockchain</b>: 9 repos, 2.2k stars</summary>
+<details><summary><b>victory</b>: 26 repos, 6.0k stars</summary>
 
-- [Wangdev0/ebti](https://github.com/Wangdev0/ebti) 1.2k★ Open-source market event engine. Solana, Robinhood Chain, and file imports beco…
-- [femboysforever001-svg/etncraft-electroneum-miner](https://github.com/femboysforever001-svg/etncraft-electroneum-miner) 164★ ETNCRAFT Electroneum Miner: CPU Mining Client for ETN Blockchain Contribution
-- [apexwukong23-lgtm/blockrazor-docs](https://github.com/apexwukong23-lgtm/blockrazor-docs) 163★ BlockRazor Docs: English Guide to Solana, BNB Smart Chain, and Ethereum Transac…
-- [mrakramamir/ethereum-anomaly-detection](https://github.com/mrakramamir/ethereum-anomaly-detection) 163★ Ethereum Anomaly Detection: Behavioral Analysis and Threat Identification
-- [gayradam/math-tezos-smartpy-contract](https://github.com/gayradam/math-tezos-smartpy-contract) 162★ MATH Tezos SmartPy Contract: MATH token contract code for Tezos, - /-MATH
+- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) 2.2k★ 
+- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 551★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
+- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 479★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
+- [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) 332★ VIctory continued: a unified-memory / resizable-BAR memory model for running an…
+- [bymsec/victory-rx580](https://github.com/bymsec/victory-rx580) 230★ VIctory fork that runs the game on GPUs without mesh shaders, tested on RX 580 …
 
 </details>
 
-<details><summary><b>enhancer</b>: 14 repos, 2.0k stars</summary>
+<details><summary><b>scripting</b>: 6 repos, 2.5k stars</summary>
 
-- [Sleiman-Eid/ralor-dlss5-enhancer](https://github.com/Sleiman-Eid/ralor-dlss5-enhancer) 175★ Tune your visual pipeline, swap presets, and shape the look you want.
-- [permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan](https://github.com/permanasyidikf-sys/gta-6-vice-city-ps5-remote-play-60fps-letalan) 175★ Gta 6 Vice City Ps5 Remote Play 60Fps Letalan delivers remote play streaming co…
-- [aliamor1899-maker/bike-for-egg-enhancer](https://github.com/aliamor1899-maker/bike-for-egg-enhancer) 164★ Bike For Enhancer: Script-Based Game Boost for Windows and Mobile
-- [aryan2371/yuzu-emulator-enhancer](https://github.com/aryan2371/yuzu-emulator-enhancer) 164★ Yuzu Emulator Enhancer: Smoother Switch Play on PC
-- [shahryar-khan804/rivals-modded-enhancer](https://github.com/shahryar-khan804/rivals-modded-enhancer) 164★ Rivals Modded Enhancer: Power Setup for Windows 10/11 Gameplay
+- [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) 1.6k★ AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent …
+- [patelnoor8615/unreal-editor-fortnite](https://github.com/patelnoor8615/unreal-editor-fortnite) 328★ Unreal Editor Fortnite: game creation toolkit for Windows 10/11, with Fortnite …
+- [dfdbg5/ableton-live-suite](https://github.com/dfdbg5/ableton-live-suite) 165★ Ableton Live Suite: Official Resources and Workflow Guides for Windows PC
+- [jhmatts/davinci-resolve-studio](https://github.com/jhmatts/davinci-resolve-studio) 165★ DaVinci Resolve Studio: Professional Editing and Grading Toolkit for Stereoscop…
+- [avijieetturjo/bhop-browser-game](https://github.com/avijieetturjo/bhop-browser-game) 164★ Bhop Browser Game: A Movement-Focused Bunny Hop Experience Built for Modders
+
+</details>
+
+<details><summary><b>detector</b>: 11 repos, 1.7k stars</summary>
+
+- [GS-ZeroHook/ZeroHook](https://github.com/GS-ZeroHook/ZeroHook) 538★ Keep your games hook-free: blocks overlay DLLs, telemetry, and vendor bloat for…
+- [CristianHilerio25/spam-mail-detector-ml](https://github.com/CristianHilerio25/spam-mail-detector-ml) 164★ Machine Learning Spam Mail Detection Engine for Desktop Deployment
+- [vaibhav-shinde07/ai-text-detector](https://github.com/vaibhav-shinde07/ai-text-detector) 163★ Open-Source AI Text Detector for Document and Sentence-Level Content Analysis
+- [fahadshaiksmd-sketch/ai-content-detectors-list](https://github.com/fahadshaiksmd-sketch/ai-content-detectors-list) 162★ AI Content Detectors List: A Research-Based Guide to Detection Tools
+- [landermartin800-maker/spam-email-url-detector](https://github.com/landermartin800-maker/spam-email-url-detector) 161★ Spam Email URL Detector: Classification-Based Spam URL Detection
 
 </details>
 <!-- starwave:end -->
