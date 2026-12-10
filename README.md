@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 2,027 repos  2026-11-25..2026-12-09  stars>=40 · baseline 4,420 repos  2026-09-26..2026-11-24  stars>=150 · generated 2026-12-09 21:07 UTC_
+_recent 3,043 repos  2026-11-26..2026-12-10  stars>=40 · baseline 4,661 repos  2026-09-27..2026-11-25  stars>=150 · generated 2026-12-10 22:51 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **identity-verification** (+kyc, veristack, identity, liveness, passport, 1 more) | 9 | 2 | 1.9k | 1.8k/d | 552/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-12-07 | [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) |
-| 2 | **portable** (+x64, windows-x64, remappable, hotkeys, module-loader, 1 more) | 38 | 38 | 8.1k | 1.6k/d | 368/d | ▁▁▁▁▄▄▃▇█▂▂▂▃▃ | 2026-11-27 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
-| 3 | **ctx** (+nvfp4) | 6 | 6 | 7.4k | 648/d | 307/d | ▆█▅▇▅▄▃▅▄▃▃▃▃▃ | 2026-11-25 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) |
-| 4 | **victory** | 23 | 23 | 5.8k | 612/d | 262/d | ▁▂▂▃▃▄█▆▅▃▂▂▃▃ | 2026-11-26 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
-| 5 | **utility** | 22 | 22 | 2.9k | 596/d | 297/d | ▁▁▁▁▁▇▁▅▂█▃▆▅▄ | 2026-11-27 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) |
-| 6 | **unkernel** | 6 | 6 | 1.3k | 339/d | 266/d | ▁▁▁▁▁▁▂▂▂▃▂▄▅█ | 2026-11-28 | [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) |
-| 7 | **qwen4** (+dflash2) | 12 | 11 | 1.4k | 307/d | 361/d | ▁▁▁▁▁▁▁▁▁▂▂▆█▇ | 2026-12-02 | [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) |
-| 8 | **quantum** | 6 | 6 | 807 | 179/d | 134/d | ▁▁▁▁▁▁▁▁▄▃█▇▅▃ | 2026-12-03 | [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) |
-| 9 | **tis** | 5 | 3 | 1.0k | 165/d | 101/d | ▂▂▁▁▁▂▁█▂▂▄▄▃▃ | 2026-11-25 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |
-| 10 | **fun** (+game-dev) | 6 | 2 | 516 | 58/d | 4/d | ▁▁▁▁▁▁▁▅█▄▁▁▁▁ | 2026-11-28 | [b8mi/tictactoe](https://github.com/b8mi/tictactoe) |
+| 1 | **larp** (+rdna) | 9 | 8 | 17.0k | 3.6k/d | 2.9k/d | ▁▁▁▁▁▁▁▁▁▇█▇▆▅ | 2026-12-01 | [larpcity/larp](https://github.com/larpcity/larp) |
+| 2 | **portable** (+windows-x64, remappable, module-loader, hotkeys, portable-app) | 59 | 59 | 9.9k | 2.2k/d | 1.2k/d | ▁▂▂▃▄▃▅▆▂▂▂▂█▅ | 2026-11-26 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
+| 3 | **hack** (+aimbot, respocket, tactical, readouts, undetected, 10 more) | 62 | 62 | 8.4k | 1.5k/d | 619/d | ▁▇█▁▅▂▃▂▃▂▂▅▂▃ | 2026-11-26 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) |
+| 4 | **cve-2026-142748** (+nemesiis) | 5 | 5 | 698 | 698/d | 185/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-09 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
+| 5 | **victory** (+mod-menu) | 32 | 31 | 6.6k | 611/d | 270/d | ▂▄▄▄▄█▆▅▃▂▂▃▂▃ | 2026-11-26 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
+| 6 | **tarkov** (+escape-from-tarkov, spt) | 7 | 7 | 554 | 430/d | 184/d | ▁▁▁▁▁▁▁▁▁▁▁▁▃█ | 2026-12-08 | [Centershocontact/tarkov-quest-guide](https://github.com/Centershocontact/tarkov-quest-guide) |
+| 7 | **macro** | 10 | 10 | 1.4k | 413/d | 111/d | ▁▇█▁▁▁▃▁▁▁▁▁▁▆ | 2026-11-26 | [Maurel1902/fxdeck-fivem-controls](https://github.com/Maurel1902/fxdeck-fivem-controls) |
+| 8 | **sniper** (+jito, perp) | 10 | 9 | 981 | 342/d | 164/d | ▁▇█▁▁▁▁▁▁▁▁▃▇▇ | 2026-11-26 | [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) |
+| 9 | **shape** | 19 | 19 | 3.1k | 320/d | 86/d | ▁▇█▁▅▂▁▁▂▁▂▁▂▂ | 2026-11-26 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |
+| 10 | **post-quantum** (+cryptography, pqc, quantum) | 9 | 9 | 1.5k | 310/d | 221/d | ▁▁▁▁▁▁▁▃▃█▇▇█▆ | 2026-12-03 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **performance-tuning** (+directx-11, multithreading, win32-api, cmake, directx-12, 20 more) | 47 | 47 | 6.3k | 3.2k/d | 0/d | ▁▁▁▁▁█▁▁▁▁▁▁▁▁ | 2026-11-27 | [1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron](https://github.com/1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron) | near-duplicate, same-day, flat-stars |
-| 2 | **software-engineering** (+windows-10, windows-app, utilities, windows-11, shape, 4 more) | 131 | 131 | 15.8k | 2.7k/d | 12/d | ▁▁▁▁▁▁▁▁▁█▁▁▁▁ | 2026-11-26 | [EnesKeremAYDIN/SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) | near-duplicate, same-day, flat-stars |
-| 3 | **presets** (+organizer, sensitivity, scenario, stat, playlist, 10 more) | 31 | 31 | 3.5k | 2.3k/d | 440/d | ▁▁▂▁▂▃▁▁▃▂▁▂▁█ | 2026-11-27 | [Eizovoid/gta-vi-ps5-patches](https://github.com/Eizovoid/gta-vi-ps5-patches) | flat-stars |
-| 4 | **values** (+saved, save, restore, backup, profiles, 5 more) | 24 | 24 | 2.4k | 2.2k/d | 0/d | ▁▁▁▁▁█▁▁▁▁▁▁▁▁ | 2026-11-27 | [Lightmooon48/moon-sweepers-tajaren](https://github.com/Lightmooon48/moon-sweepers-tajaren) | same-day, flat-stars |
-| 5 | **game-tool** (+overlay, game-overlay, raid, mmorpg) | 13 | 13 | 1.5k | 1.3k/d | 399/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-07 | [specenlahi1972/clearspan](https://github.com/specenlahi1972/clearspan) | same-day |
-| 6 | **cheat** (+aimbot, rob, recoil, table, wallhack, 3 more) | 37 | 37 | 2.7k | 820/d | 72/d | ▁▁▁▁▁▆▃█▅▃▁▁▁▃ | 2026-11-27 | [williamhiers-hue/1delta-force-overlay-dademar](https://github.com/williamhiers-hue/1delta-force-overlay-dademar) | near-duplicate, flat-stars |
-| 7 | **digital-art** (+image-analysis, image-manipulation, photo-management, graphic-design, color-grading, 4 more) | 10 | 10 | 1.3k | 702/d | 0/d | ▁▁▁▁▁█▁▁▁▁▁▁▁▁ | 2026-11-27 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | near-duplicate, same-day |
-| 8 | **drunken** (+drunken-goddess-reflux, pukey, pukey-goddess-shot-trick, reflux, goddess, 2 more) | 6 | 6 | 696 | 696/d | 0/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁▁ | 2026-12-09 | [RockProduction25/Drunken-Goddess-Reflux-Overlay](https://github.com/RockProduction25/Drunken-Goddess-Reflux-Overlay) | near-duplicate |
-| 9 | **coregold** (+vcc, usdt, visa, applepay, ustd, 23 more) | 90 | 82 | 5.4k | 663/d | 394/d | ▁▁▁▂▂▄▆▇█▄▁▃▅▃ | 2026-11-28 | [dhsakilkhan503-a11y/coregold-usdt-vcc-openai-chatgpt-shared-usage-limit-multi-workspace-guide](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-openai-chatgpt-shared-usage-limit-multi-workspace-guide) | flat-stars |
-| 10 | **hack** (+respocket, aio, fortnite, glitch, soft) | 19 | 19 | 2.4k | 392/d | 116/d | ▁▁▁▁▁▄▃█▃▄▃▃▂▂ | 2026-11-27 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) | same-day |
+| 1 | **directx-11** (+performance-tuning, configuration, win32-api, cmake, directx-12, 17 more) | 43 | 43 | 5.8k | 2.9k/d | 902/d | ▁▁▁▁█▁▁▁▁▁▁▁▁▇ | 2026-11-27 | [1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron](https://github.com/1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron) | near-duplicate, same-day, flat-stars |
+| 2 | **software-engineering** (+windows-10, windows-app, utilities, windows-11, activated, 7 more) | 132 | 131 | 15.8k | 2.5k/d | 370/d | ▁▁▁▁▁▁▁▁█▁▁▁▁▂ | 2026-11-26 | [EnesKeremAYDIN/SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) | near-duplicate, same-day, flat-stars |
+| 3 | **game-tool** (+overlay, game-overlay, timers, dota2, dota-2, 6 more) | 21 | 21 | 3.4k | 2.5k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | flat-stars |
+| 4 | **presets** (+apply, blender-extension, tweaker, saved, config-optimizer, 2 more) | 31 | 31 | 3.9k | 2.3k/d | 451/d | ▁▃▂▂▃▂▂▃▁▁▂▁▅█ | 2026-11-26 | [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) | flat-stars |
+| 5 | **values** (+save-editor, restore, save, savegame, unlocks, 5 more) | 33 | 33 | 2.2k | 2.1k/d | 728/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-08 | [jay1523joshi/microsoft-excel-raderen](https://github.com/jay1523joshi/microsoft-excel-raderen) | same-day, flat-stars |
+| 6 | **coregold** (+vcc, usdt, visa, applepay, ustd, 37 more) | 147 | 126 | 11.0k | 1.3k/d | 838/d | ▂▃▄▃▅▇▆█▄▁▃▅▄▅ | 2026-11-26 | [Henriettepedersen30/Stablecoin-Payment-Gateway](https://github.com/Henriettepedersen30/Stablecoin-Payment-Gateway) | near-duplicate, flat-stars |
+| 7 | **cheat** (+trainer, rob, fling, table, robrun, 20 more) | 44 | 44 | 4.2k | 1.1k/d | 441/d | ▁▇█▁▂▂▄▂▂▁▁▁█▄ | 2026-11-26 | [williamhiers-hue/1delta-force-overlay-dademar](https://github.com/williamhiers-hue/1delta-force-overlay-dademar) | near-duplicate, same-day, flat-stars |
+| 8 | **utility** (+rely, loadout, maintain, protect) | 68 | 68 | 9.5k | 1.1k/d | 345/d | ▁▇█▁▃▁▂▁▂▁▂▂▂▂ | 2026-11-26 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) | flat-stars |
+| 9 | **setup** (+travelers, failed, basic, otp, worldwide) | 40 | 40 | 4.9k | 795/d | 366/d | ▁▇█▁▂▁▁▁▂▁▁▂▃▂ | 2026-11-26 | [ichikuruma22-star/agent-hub](https://github.com/ichikuruma22-star/agent-hub) | flat-stars |
+| 10 | **autofarm** (+pastebin, roblox, scripthub, on-screen, info) | 19 | 19 | 1.5k | 740/d | 493/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>identity-verification</b>: 9 repos, 1.9k stars</summary>
+<details><summary><b>larp</b>: 9 repos, 17.0k stars</summary>
 
-- [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) 239★ Node.js client and examples for the Veristack face recognition API: face verifi…
-- [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) 237★ Node.js client and examples for the Veristack ID document verification API: OCR…
-- [veristack-ai/.github](https://github.com/veristack-ai/.github) 236★ Public organization profile, developer documentation, community guidelines, and…
-- [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python) 236★ Python client and scripts for the Veristack face recognition API: face verifica…
-- [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) 236★ Python client and scripts for the Veristack ID document verification API: OCR, …
-
-</details>
-
-<details><summary><b>portable</b>: 38 repos, 8.1k stars</summary>
-
-- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 3.4k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
-- [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) 224★ Community fork of phonebox — turn an old Android phone into a desk panel and to…
-- [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) 215★ Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM p…
-- [Boltdiaqueduct/VoiceStudio-Local](https://github.com/Boltdiaqueduct/VoiceStudio-Local) 214★ Community fork of VoiceStudio — the fully-local, open-source ElevenLabs alterna…
-- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) 209★ Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,…
+- [larpcity/larp](https://github.com/larpcity/larp) 15.6k★ Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larp…
+- [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) 358★ LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (th…
+- [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) 353★ Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs
+- [VGLALALA/ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3) 348★ Run the Xbox Series version of the game on Windows from your own copy, tuned fo…
+- [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) 170★ Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12)…
 
 </details>
 
-<details><summary><b>ctx</b>: 6 repos, 7.4k stars</summary>
+<details><summary><b>portable</b>: 59 repos, 9.9k stars</summary>
 
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) 6.8k★ Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS runn…
-- [OrangeOrcaDraws/gemini-chan-antigravity-pet](https://github.com/OrangeOrcaDraws/gemini-chan-antigravity-pet) 206★ Gemini-chan native sidebar & desktop pet plugin for Google Antigravity — 29 VP9…
-- [satellitedown/qwengine](https://github.com/satellitedown/qwengine) 167★ Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on Blackwell (RTX 5090…
-- [lotar/inkling-2-mini-rtx](https://github.com/lotar/inkling-2-mini-rtx) 63★ Open-source TensorFold v6h + Consensus v5.5/v3.3 local inference recipe for Ink…
-- [notwitcheer/hermes-pulse](https://github.com/notwitcheer/hermes-pulse) 61★ Local, low-RAM multi-source community & social intelligence plugin for Hermes A…
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 3.6k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) 209★ Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM p…
+- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) 202★ Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,…
+- [Tracktercharge/RustyFiles-X](https://github.com/Tracktercharge/RustyFiles-X) 202★ Community fork of RustyFiles — a fast file manager for Windows and macOS that n…
+- [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) 199★ Restores the Windows 10 taskbar, Start menu, Alt+Tab and File Explorer ribbon o…
 
 </details>
 
-<details><summary><b>victory</b>: 23 repos, 5.8k stars</summary>
+<details><summary><b>hack</b>: 62 repos, 8.4k stars</summary>
+
+- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) 1.4k★ Honeypots that hack the hacking agent back
+- [IslamShahin1996/marvel-rivals-cheat-download](https://github.com/IslamShahin1996/marvel-rivals-cheat-download) 176★ Real-time hero intel and aim guidance built for Marvel Rivals matches.
+- [amima5867/rust-recoil-script-download](https://github.com/amima5867/rust-recoil-script-download) 175★ Rust Recoil Script access delivers in-game recoil control data and live readout…
+- [Nauman110/valorantcm-super-overlay-bemalin](https://github.com/Nauman110/valorantcm-super-overlay-bemalin) 174★ Streamlined match intel and on-screen awareness for Valorant, built into one ov…
+- [jalaazakh-hash/apexleg-menu-vederin](https://github.com/jalaazakh-hash/apexleg-menu-vederin) 174★ In-game guidance on tap—Vederin menus surface match intel and controls.
+
+</details>
+
+<details><summary><b>cve-2026-142748</b>: 5 repos, 698 stars</summary>
+
+- [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) 243★ NemesIIS-CVE-2026-142748-Exploit
+- [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) 177★ PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framew…
+- [cssxn/CVE-2026-142748](https://github.com/cssxn/CVE-2026-142748) 107★ 
+- [ynsmroztas/IISniper](https://github.com/ynsmroztas/IISniper) 97★ IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework
+- [bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748) 74★ CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库
+
+</details>
+
+<details><summary><b>victory</b>: 32 repos, 6.6k stars</summary>
 
 - [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) 2.3k★ 
-- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 638★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
-- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 480★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
-- [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) 325★ VIctory continued: a unified-memory / resizable-BAR memory model for running an…
-- [bymsec/victory-rx580](https://github.com/bymsec/victory-rx580) 270★ VIctory fork that runs the game on GPUs without mesh shaders, tested on RX 580 …
-
-</details>
-
-<details><summary><b>utility</b>: 22 repos, 2.9k stars</summary>
-
-- [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) 584★ Cleans up after your coding agents like Claude Code and Codex. Entirely local u…
-- [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) 212★ Open-source AirDrop alternative. Encrypted device-to-device transfers over the …
-- [PalaniVenkadesan/rust-hid-mouse-recoil-script-nodarin](https://github.com/PalaniVenkadesan/rust-hid-mouse-recoil-script-nodarin) 175★ Moves your mouse to counter recoil and shows an on-screen info readout.
-- [sibiselvan16-commits/robrun-fps-booster-optimizer-lag-fix-tool](https://github.com/sibiselvan16-commits/robrun-fps-booster-optimizer-lag-fix-tool) 175★ Robrun FPS booster: optimizer and lag fix tool for smoother frame delivery.
-- [abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pro-v0-47-cebalin](https://github.com/abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pro-v0-47-cebalin) 174★ Modular utility toolkit for AI-assisted IDE workflows and Cursor Pro environmen…
+- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 656★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
+- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 478★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
+- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 351★ GTA VI Mod Menu / Trainer for VIctory, foxhound & darner
+- [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) 324★ VIctory continued: a unified-memory / resizable-BAR memory model for running an…
 
 </details>
 <!-- starwave:end -->
