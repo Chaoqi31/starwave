@@ -48,85 +48,85 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,043 repos  2026-11-26..2026-12-10  stars>=40 · baseline 4,661 repos  2026-09-27..2026-11-25  stars>=150 · generated 2026-12-10 22:51 UTC_
+_recent 2,836 repos  2026-11-27..2026-12-11  stars>=40 · baseline 4,932 repos  2026-09-28..2026-11-26  stars>=150 · generated 2026-12-11 23:36 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **larp** (+rdna) | 9 | 8 | 17.0k | 3.6k/d | 2.9k/d | ▁▁▁▁▁▁▁▁▁▇█▇▆▅ | 2026-12-01 | [larpcity/larp](https://github.com/larpcity/larp) |
-| 2 | **portable** (+windows-x64, remappable, module-loader, hotkeys, portable-app) | 59 | 59 | 9.9k | 2.2k/d | 1.2k/d | ▁▂▂▃▄▃▅▆▂▂▂▂█▅ | 2026-11-26 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
-| 3 | **hack** (+aimbot, respocket, tactical, readouts, undetected, 10 more) | 62 | 62 | 8.4k | 1.5k/d | 619/d | ▁▇█▁▅▂▃▂▃▂▂▅▂▃ | 2026-11-26 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) |
-| 4 | **cve-2026-142748** (+nemesiis) | 5 | 5 | 698 | 698/d | 185/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-09 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
-| 5 | **victory** (+mod-menu) | 32 | 31 | 6.6k | 611/d | 270/d | ▂▄▄▄▄█▆▅▃▂▂▃▂▃ | 2026-11-26 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
-| 6 | **tarkov** (+escape-from-tarkov, spt) | 7 | 7 | 554 | 430/d | 184/d | ▁▁▁▁▁▁▁▁▁▁▁▁▃█ | 2026-12-08 | [Centershocontact/tarkov-quest-guide](https://github.com/Centershocontact/tarkov-quest-guide) |
-| 7 | **macro** | 10 | 10 | 1.4k | 413/d | 111/d | ▁▇█▁▁▁▃▁▁▁▁▁▁▆ | 2026-11-26 | [Maurel1902/fxdeck-fivem-controls](https://github.com/Maurel1902/fxdeck-fivem-controls) |
-| 8 | **sniper** (+jito, perp) | 10 | 9 | 981 | 342/d | 164/d | ▁▇█▁▁▁▁▁▁▁▁▃▇▇ | 2026-11-26 | [samrasmail681-sys/solana-pump-fun-sniper-bot](https://github.com/samrasmail681-sys/solana-pump-fun-sniper-bot) |
-| 9 | **shape** | 19 | 19 | 3.1k | 320/d | 86/d | ▁▇█▁▅▂▁▁▂▁▂▁▂▂ | 2026-11-26 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) |
-| 10 | **post-quantum** (+cryptography, pqc, quantum) | 9 | 9 | 1.5k | 310/d | 221/d | ▁▁▁▁▁▁▁▃▃█▇▇█▆ | 2026-12-03 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) |
+| 1 | **portable** (+windows-x64, remappable, hotkeys, module-loader, portable-app) | 64 | 63 | 12.3k | 3.3k/d | 1.7k/d | ▂▂▃▄▃▇▅▂▂▂▂█▆▆ | 2026-11-27 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) |
+| 2 | **larp** (+rdna) | 12 | 11 | 18.2k | 3.2k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▇█▇▆▆▄ | 2026-12-01 | [larpcity/larp](https://github.com/larpcity/larp) |
+| 3 | **pure-rust** | 7 | 4 | 19.1k | 2.2k/d | 1.6k/d | ▁▁▁▁▁▅█▅▅▄▄▃▅▄ | 2026-12-02 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| 4 | **presets** (+stutter-fix, saved, config-optimizer, tweaker, entries, 2 more) | 32 | 32 | 3.6k | 1.2k/d | 680/d | ▃▂▂▄▁▂▃▂▁▂▁▅█▅ | 2026-11-27 | [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) |
+| 5 | **blender-extension** (+game-ready) | 6 | 5 | 2.6k | 686/d | 518/d | ▁▁▁▁▁▁▁▁▁▁█▇▅▁ | 2026-12-07 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) |
+| 6 | **cve-2026-142748** (+nemesiis, asp, asp.net, iis) | 6 | 6 | 980 | 479/d | 295/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▅ | 2026-12-08 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
+| 7 | **victory** (+mod-menu) | 26 | 26 | 5.7k | 452/d | 142/d | ▄▄▄▄█▆▄▃▂▂▂▂▂▂ | 2026-11-27 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
+| 8 | **designing** | 8 | 3 | 626 | 298/d | 158/d | ▁▁▁▁▁▂▃▂▁▂▂█▇█ | 2026-12-02 | [Justin-sky/experience-engine-skill](https://github.com/Justin-sky/experience-engine-skill) |
+| 9 | **unreal-engine-5** (+marvel-rivals, interactive-map) | 7 | 7 | 888 | 297/d | 182/d | ▂▂▁▃▁▁▁▁▁▁▁▁█▁ | 2026-11-27 | [jojojotb/marvel-rivals-ue5-external-bounding-box-lenomir](https://github.com/jojojotb/marvel-rivals-ue5-external-bounding-box-lenomir) |
+| 10 | **conversion** | 14 | 12 | 1.8k | 258/d | 158/d | ▁▁▁▅▂▂▃█▂▂▅▄▆▃ | 2026-11-28 | [sarwarner/dark-social-attribution](https://github.com/sarwarner/dark-social-attribution) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **directx-11** (+performance-tuning, configuration, win32-api, cmake, directx-12, 17 more) | 43 | 43 | 5.8k | 2.9k/d | 902/d | ▁▁▁▁█▁▁▁▁▁▁▁▁▇ | 2026-11-27 | [1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron](https://github.com/1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron) | near-duplicate, same-day, flat-stars |
-| 2 | **software-engineering** (+windows-10, windows-app, utilities, windows-11, activated, 7 more) | 132 | 131 | 15.8k | 2.5k/d | 370/d | ▁▁▁▁▁▁▁▁█▁▁▁▁▂ | 2026-11-26 | [EnesKeremAYDIN/SeniorMode](https://github.com/EnesKeremAYDIN/SeniorMode) | near-duplicate, same-day, flat-stars |
-| 3 | **game-tool** (+overlay, game-overlay, timers, dota2, dota-2, 6 more) | 21 | 21 | 3.4k | 2.5k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | flat-stars |
-| 4 | **presets** (+apply, blender-extension, tweaker, saved, config-optimizer, 2 more) | 31 | 31 | 3.9k | 2.3k/d | 451/d | ▁▃▂▂▃▂▂▃▁▁▂▁▅█ | 2026-11-26 | [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) | flat-stars |
-| 5 | **values** (+save-editor, restore, save, savegame, unlocks, 5 more) | 33 | 33 | 2.2k | 2.1k/d | 728/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-08 | [jay1523joshi/microsoft-excel-raderen](https://github.com/jay1523joshi/microsoft-excel-raderen) | same-day, flat-stars |
-| 6 | **coregold** (+vcc, usdt, visa, applepay, ustd, 37 more) | 147 | 126 | 11.0k | 1.3k/d | 838/d | ▂▃▄▃▅▇▆█▄▁▃▅▄▅ | 2026-11-26 | [Henriettepedersen30/Stablecoin-Payment-Gateway](https://github.com/Henriettepedersen30/Stablecoin-Payment-Gateway) | near-duplicate, flat-stars |
-| 7 | **cheat** (+trainer, rob, fling, table, robrun, 20 more) | 44 | 44 | 4.2k | 1.1k/d | 441/d | ▁▇█▁▂▂▄▂▂▁▁▁█▄ | 2026-11-26 | [williamhiers-hue/1delta-force-overlay-dademar](https://github.com/williamhiers-hue/1delta-force-overlay-dademar) | near-duplicate, same-day, flat-stars |
-| 8 | **utility** (+rely, loadout, maintain, protect) | 68 | 68 | 9.5k | 1.1k/d | 345/d | ▁▇█▁▃▁▂▁▂▁▂▂▂▂ | 2026-11-26 | [sidharthrajaram/walle](https://github.com/sidharthrajaram/walle) | flat-stars |
-| 9 | **setup** (+travelers, failed, basic, otp, worldwide) | 40 | 40 | 4.9k | 795/d | 366/d | ▁▇█▁▂▁▁▁▂▁▁▂▃▂ | 2026-11-26 | [ichikuruma22-star/agent-hub](https://github.com/ichikuruma22-star/agent-hub) | flat-stars |
-| 10 | **autofarm** (+pastebin, roblox, scripthub, on-screen, info) | 19 | 19 | 1.5k | 740/d | 493/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day |
+| 1 | **software-engineering** (+windows-10, windows-app, windows-11, utilities, activated, 4 more) | 132 | 128 | 15.4k | 1.9k/d | 399/d | ▁▁▁▁▁▁▁█▁▁▁▁▁▁ | 2026-11-27 | [Gostox/pioneer-dj-rekordbox-nobaron](https://github.com/Gostox/pioneer-dj-rekordbox-nobaron) | near-duplicate, same-day, flat-stars |
+| 2 | **coregold** (+vcc, usdt, visa, applepay, ustd, 40 more) | 158 | 115 | 12.1k | 1.8k/d | 1.2k/d | ▂▂▃▄▆▆▇▃▁▂▅▅▇█ | 2026-11-27 | [AlbertusPecori930129/coregold-usdt-vcc-shopify-independent-store-plugins-billing](https://github.com/AlbertusPecori930129/coregold-usdt-vcc-shopify-independent-store-plugins-billing) | near-duplicate, flat-stars |
+| 3 | **performance-tuning** (+directx-11, win32-api, cmake, directx-12, multithreading, 17 more) | 47 | 47 | 6.4k | 1.6k/d | 903/d | ▁▁▁█▁▁▁▁▁▁▁▁▆▁ | 2026-11-27 | [1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron](https://github.com/1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron) | near-duplicate, flat-stars |
+| 4 | **game-tool** (+overlay, game-overlay, timers, game-companion, dota-2, 1 more) | 21 | 21 | 3.4k | 1.4k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▇█▂ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | flat-stars |
+| 5 | **values** (+restore, save, save-editor, profiles, unlocks, 5 more) | 33 | 33 | 2.1k | 1.0k/d | 703/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-12-08 | [jay1523joshi/microsoft-excel-raderen](https://github.com/jay1523joshi/microsoft-excel-raderen) | same-day, flat-stars |
+| 6 | **autofarm** (+scripthub, on-screen, info, pastebin, roblox, 2 more) | 25 | 25 | 1.9k | 641/d | 11/d | ▁▁▁▁▁▁▁▁▁▁█▁▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day, flat-stars |
+| 7 | **setup** (+travelers, maintain, one-command, desktop-utility) | 38 | 37 | 3.8k | 617/d | 386/d | ▇█▁▃▁▁▁█▁▁▂▆▅▃ | 2026-11-27 | [nurkhairfitron-eng/fl-studio-installer-dedaven](https://github.com/nurkhairfitron-eng/fl-studio-installer-dedaven) | flat-stars |
+| 8 | **comprehensive** (+focused) | 10 | 2 | 679 | 436/d | 192/d | ▁▁▁▁▁▁▁▁▁▁▃▄▄█ | 2026-12-07 | [PhoenixYin13/awesome-quant-econophysics](https://github.com/PhoenixYin13/awesome-quant-econophysics) | same-day, few-owners |
+| 9 | **digital-art** (+image-manipulation, photo-management, color-grading, graphic-design, image-analysis, 1 more) | 10 | 10 | 1.3k | 371/d | 215/d | ▁▁▁█▁▁▁▁▁▁▁▁█▁ | 2026-11-27 | [Leandrojps7/illustrator-kalin-vector-design](https://github.com/Leandrojps7/illustrator-kalin-vector-design) | near-duplicate, same-day |
+| 10 | **rob** (+configuration-management, rob-run, mod-menu, desktop-software, desktop-tools, 11 more) | 12 | 12 | 878 | 271/d | 261/d | ▁▁▁▁▁▂▁▁▁▁▁█▁▁ | 2026-12-02 | [BeastStorekeeperPlan/ROB-RUN-Aim-WH-Cheats](https://github.com/BeastStorekeeperPlan/ROB-RUN-Aim-WH-Cheats) | near-duplicate, same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>larp</b>: 9 repos, 17.0k stars</summary>
+<details><summary><b>portable</b>: 64 repos, 12.3k stars</summary>
 
-- [larpcity/larp](https://github.com/larpcity/larp) 15.6k★ Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larp…
-- [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) 358★ LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (th…
-- [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) 353★ Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs
-- [VGLALALA/ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3) 348★ Run the Xbox Series version of the game on Windows from your own copy, tuned fo…
-- [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) 170★ Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12)…
-
-</details>
-
-<details><summary><b>portable</b>: 59 repos, 9.9k stars</summary>
-
-- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 3.6k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
-- [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) 209★ Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM p…
-- [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) 202★ Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,…
-- [Tracktercharge/RustyFiles-X](https://github.com/Tracktercharge/RustyFiles-X) 202★ Community fork of RustyFiles — a fast file manager for Windows and macOS that n…
-- [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) 199★ Restores the Windows 10 taskbar, Start menu, Alt+Tab and File Explorer ribbon o…
+- [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) 3.8k★ Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速…
+- [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) 477★ Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles,…
+- [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) 475★ Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, pro…
+- [AlchemistModify/Sparrow-Wallet-Enhanced](https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced) 466★ Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, …
+- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) 223★ Portable Windows exe for chatting with local GGUF models - just run it, pick a …
 
 </details>
 
-<details><summary><b>hack</b>: 62 repos, 8.4k stars</summary>
+<details><summary><b>larp</b>: 12 repos, 18.2k stars</summary>
 
-- [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) 1.4k★ Honeypots that hack the hacking agent back
-- [IslamShahin1996/marvel-rivals-cheat-download](https://github.com/IslamShahin1996/marvel-rivals-cheat-download) 176★ Real-time hero intel and aim guidance built for Marvel Rivals matches.
-- [amima5867/rust-recoil-script-download](https://github.com/amima5867/rust-recoil-script-download) 175★ Rust Recoil Script access delivers in-game recoil control data and live readout…
-- [Nauman110/valorantcm-super-overlay-bemalin](https://github.com/Nauman110/valorantcm-super-overlay-bemalin) 174★ Streamlined match intel and on-screen awareness for Valorant, built into one ov…
-- [jalaazakh-hash/apexleg-menu-vederin](https://github.com/jalaazakh-hash/apexleg-menu-vederin) 174★ In-game guidance on tap—Vederin menus surface match intel and controls.
-
-</details>
-
-<details><summary><b>cve-2026-142748</b>: 5 repos, 698 stars</summary>
-
-- [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) 243★ NemesIIS-CVE-2026-142748-Exploit
-- [dinosn/CVE-2026-142748](https://github.com/dinosn/CVE-2026-142748) 177★ PoC for CVE-2026-142748 (NemesIIS): unauthenticated RCE in IIS + ASP.NET Framew…
-- [cssxn/CVE-2026-142748](https://github.com/cssxn/CVE-2026-142748) 107★ 
-- [ynsmroztas/IISniper](https://github.com/ynsmroztas/IISniper) 97★ IISniper - NemesIIS (CVE-2026-142748) Pre-Auth RCE for IIS + ASP.NET Framework
-- [bdziyi/CVE-2026-142748](https://github.com/bdziyi/CVE-2026-142748) 74★ CVE-2026-142748 (NemesIIS) 单文件利用工具：35 条 WinSxS 载体路径、检测/命令执行/反弹 shell，仅标准库
+- [larpcity/larp](https://github.com/larpcity/larp) 16.1k★ LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+- [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) 409★ LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (th…
+- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 396★ GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and …
+- [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) 356★ Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs
+- [VGLALALA/ReVictory-RDNA3](https://github.com/VGLALALA/ReVictory-RDNA3) 350★ Run the Xbox Series version of the game on Windows from your own copy, tuned fo…
 
 </details>
 
-<details><summary><b>victory</b>: 32 repos, 6.6k stars</summary>
+<details><summary><b>pure-rust</b>: 7 repos, 19.1k stars</summary>
 
-- [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) 2.3k★ 
-- [RParagon/Launcher-do-rafa](https://github.com/RParagon/Launcher-do-rafa) 656★ Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das rel…
-- [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) 478★ VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native …
-- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 351★ GTA VI Mod Menu / Trainer for VIctory, foxhound & darner
-- [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) 324★ VIctory continued: a unified-memory / resizable-BAR memory model for running an…
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 18.4k★ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative…
+- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) 206★ Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 H…
+- [sungkue/FormFrame](https://github.com/sungkue/FormFrame) 152★ Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional …
+- [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) 98★ Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation e…
+- [raspy135/Tsuki](https://github.com/raspy135/Tsuki) 86★ Pure-Rust O(1)-VRAM continual RL & self-distillation engine for SmallTide (Qwen…
+
+</details>
+
+<details><summary><b>presets</b>: 32 repos, 3.6k stars</summary>
+
+- [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) 476★ Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI ove…
+- [LuckyHead11/ViceLauncher](https://github.com/LuckyHead11/ViceLauncher) 304★ Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, bu…
+- [Eizovoid/gta-vi-ps5-patches](https://github.com/Eizovoid/gta-vi-ps5-patches) 301★ GTA VI XML patches for PS5 and PS5 Pro (PPSA38500). Includes 47 entries for 01.…
+- [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) 204★ Community fork of HyperFrames — the open-source AI video editor where you write…
+- [joeseesun/qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) 186★ 乔木 UI 学习 Antigravity 插件：13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格与 Vibe Coding 复刻工作台 \|…
+
+</details>
+
+<details><summary><b>blender-extension</b>: 6 repos, 2.6k stars</summary>
+
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) 1.4k★ AI assistant and MCP bridge for Blender: chat with a local or cloud model that …
+- [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) 715★ Free AI for Blender that edits only what you select: draw a region, pick faces …
+- [skalolfira1981/unfoldry-uv](https://github.com/skalolfira1981/unfoldry-uv) 124★ UV toolkit for Blender: smart seams, one-click UV unwrap, checker maps, texel d…
+- [ciotamarno1971/sinewly-rig](https://github.com/ciotamarno1971/sinewly-rig) 111★ Auto-rig add-on for Blender: one-click humanoid and quadruped rigs, bone placem…
+- [ciotamarno1971/plinthwise-print](https://github.com/ciotamarno1971/plinthwise-print) 110★ Plinthwise print: a 3D printing add-on for Blender. Check manifold, overhangs a…
 
 </details>
 <!-- starwave:end -->
