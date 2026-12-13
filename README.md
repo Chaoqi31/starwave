@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 2,767 repos  2026-11-28..2026-12-12  stars>=40 · baseline 5,085 repos  2026-09-29..2026-11-27  stars>=150 · generated 2026-12-12 22:16 UTC_
+_recent 2,845 repos  2026-11-29..2026-12-13  stars>=40 · baseline 5,082 repos  2026-09-30..2026-11-28  stars>=150 · generated 2026-12-13 21:42 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **uncensored** (+wan-nsfw, unrestricted, nsfw, roleplay) | 17 | 16 | 9.3k | 3.6k/d | 2.1k/d | ▁▁▁▂▂▁▁▁▁▁▁▁▆█ | 2026-11-28 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
-| 2 | **algorithmic-trading** | 10 | 8 | 9.6k | 3.4k/d | 2.2k/d | ▁▁▁▁▁▁▁▁▁▁▅█▅▃ | 2026-12-05 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) |
-| 3 | **larp** | 14 | 13 | 19.0k | 2.8k/d | 1.6k/d | ▁▁▁▁▁▁▁▇█▇▆▆▄▂ | 2026-11-28 | [larpcity/larp](https://github.com/larpcity/larp) |
-| 4 | **pure-rust** | 7 | 4 | 20.1k | 2.1k/d | 1.5k/d | ▁▁▁▁▅█▅▅▄▄▃▅▄▃ | 2026-12-02 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
-| 5 | **lean4** | 15 | 13 | 3.6k | 603/d | 388/d | ▁▁▁▁▁▂▂▆█▅▅▄▇▃ | 2026-11-29 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) |
-| 6 | **blender-extension** (+game-ready) | 6 | 5 | 2.6k | 542/d | 223/d | ▁▁▁▁▁▁▁▁▁█▇▅▁▁ | 2026-12-07 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) |
-| 7 | **specification** | 5 | 5 | 1.5k | 527/d | 358/d | ▁▁▁▁▁▁▁▁▁▂▁▁▇█ | 2026-11-30 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) |
-| 8 | **cve-2026-142748** (+nemesiis, asp, asp.net, iis) | 8 | 8 | 1.1k | 415/d | 356/d | ▁▁▁▁▁▁▁▁▁▁▁█▅▃ | 2026-12-08 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
-| 9 | **victory** (+mod-menu) | 17 | 17 | 4.2k | 324/d | 83/d | ▂▃▄█▆▄▃▂▂▂▂▂▁▁ | 2026-11-28 | [lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem) |
-| 10 | **apply** | 11 | 11 | 1.0k | 291/d | 177/d | ▁▁▁▁▁▁▂▂▂▁▅█▂▁ | 2026-12-04 | [egenbearo1986/patinel-shader](https://github.com/egenbearo1986/patinel-shader) |
+| 1 | **larp** (+vodka, mod-menu) | 15 | 14 | 19.5k | 2.5k/d | 984/d | ▁▁▁▁▁▁▇█▇▆▆▄▂▂ | 2026-12-01 | [larpcity/larp](https://github.com/larpcity/larp) |
+| 2 | **pure-rust** | 7 | 4 | 23.9k | 2.2k/d | 1.7k/d | ▁▁▁▅█▅▅▄▄▃▅▄▃▅ | 2026-12-02 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| 3 | **nano-banana-3** | 5 | 4 | 4.6k | 1.3k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▅█▅▂ | 2026-12-09 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) |
+| 4 | **gpt-6.3** (+quant-trading) | 6 | 6 | 1.5k | 959/d | 389/d | ▁▁▁▁▁▁▁▁▁▁▁▁▅█ | 2026-12-10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |
+| 5 | **lean4** | 15 | 13 | 3.7k | 513/d | 338/d | ▁▁▁▁▂▂▆█▅▅▄▇▃▃ | 2026-11-29 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) |
+| 6 | **blender-extension** (+game-ready) | 6 | 5 | 2.6k | 449/d | 7/d | ▁▁▁▁▁▁▁▁█▇▅▁▁▁ | 2026-12-07 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) |
+| 7 | **specification** | 5 | 5 | 1.8k | 444/d | 481/d | ▁▁▁▁▁▁▁▁▂▁▁▇█▆ | 2026-11-30 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) |
+| 8 | **rob** | 11 | 11 | 827 | 317/d | 81/d | ▁▂▆▃▁▄▁▁▁▃▄▁▁█ | 2026-12-01 | [monishkannan997-cloud/rob-run-enhancer](https://github.com/monishkannan997-cloud/rob-run-enhancer) |
+| 9 | **changed** (+setting) | 8 | 7 | 1.2k | 294/d | 371/d | ▁▁▁▁▁▁▁▁▁▁▁▆█▇ | 2026-12-04 | [papapitufo/atlas](https://github.com/papapitufo/atlas) |
+| 10 | **post-quantum** (+cryptography, pqc, post-quantum-cryptography, quantum) | 12 | 11 | 1.9k | 283/d | 165/d | ▁▁▁▁▂▃█▇▇█▆▇▂▆ | 2026-12-03 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **enhanced** | 16 | 16 | 5.4k | 2.5k/d | 1.6k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-11-28 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | same-day |
-| 2 | **values** (+restore, save, profiles, unlocks, profile, 12 more) | 47 | 47 | 4.1k | 2.2k/d | 693/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-12-08 | [jay1523joshi/microsoft-excel-raderen](https://github.com/jay1523joshi/microsoft-excel-raderen) | same-day, flat-stars |
-| 3 | **coregold** (+vcc, usdt, visa, applepay, ustd, 40 more) | 153 | 103 | 12.0k | 1.8k/d | 1.7k/d | ▁▂▂▃▄▄▂▁▂▃▃▅▆█ | 2026-11-28 | [dhsakilkhan503-a11y/coregold-usdt-vcc-openai-chatgpt-shared-usage-limit-multi-workspace-guide](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-openai-chatgpt-shared-usage-limit-multi-workspace-guide) | near-duplicate, flat-stars |
-| 4 | **software-engineering** (+windows-10, windows-app, utilities, windows-11, productivity, 3 more) | 130 | 126 | 15.0k | 1.6k/d | 385/d | ▁▁▁▁▁▁█▁▁▁▁▁▁▁ | 2026-11-30 | [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) | near-duplicate, same-day, flat-stars |
-| 5 | **saved** (+presets, tweaker, tarkov, config-optimizer, restored, 3 more) | 37 | 37 | 3.2k | 1.1k/d | 499/d | ▁▁▁▁▁▁▁▁▁▁▃█▁▂ | 2026-11-28 | [Shinmaba/wave-velocity-executor-keyless-lite-loader-100-samar](https://github.com/Shinmaba/wave-velocity-executor-keyless-lite-loader-100-samar) | flat-stars |
-| 6 | **game-tool** (+game-overlay, timers, overlay, game-companion, dota-2, 1 more) | 22 | 22 | 3.5k | 1.0k/d | 674/d | ▁▁▁▁▁▁▁▁▁▁▇█▂▁ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | flat-stars |
-| 7 | **gta6-download** (+gta6-pc-port, graphics-optimization, gta6-leonida, gta6-pc-version, gta6-project, 9 more) | 8 | 8 | 1.2k | 919/d | 340/d | ▁▁▁▁▁▁▁▁▁▁▂▂▁█ | 2026-12-04 | [UniteArrowChaos/GTA6-Vice-City-PC-Research](https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research) | near-duplicate |
-| 8 | **autofarm** (+scripthub, pastebin, script-gui, roblox, info, 1 more) | 25 | 25 | 1.9k | 479/d | 13/d | ▁▁▁▁▁▁▁▁▁█▁▁▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day, flat-stars |
-| 9 | **luau** (+x64, auto-farm, keyless, executor, farm, 4 more) | 24 | 22 | 1.8k | 468/d | 306/d | ▁▁▁▁▁▁▁▁▁▃▇█▁▂ | 2026-12-02 | [letilav0/VISE](https://github.com/letilav0/VISE) | flat-stars |
-| 10 | **comprehensive** | 10 | 2 | 691 | 250/d | 161/d | ▁▁▁▁▁▁▁▁▁▃▄▄█▂ | 2026-12-07 | [PhoenixYin13/awesome-quant-econophysics](https://github.com/PhoenixYin13/awesome-quant-econophysics) | same-day, few-owners |
+| 1 | **coregold** (+vcc, usdt, visa, ustd, applepay, 41 more) | 137 | 85 | 10.6k | 1.5k/d | 1.7k/d | ▁▂▃▃▄▂▁▂▃▃▅▆█▄ | 2026-11-30 | [proofofian/treasury-deposit-tokens](https://github.com/proofofian/treasury-deposit-tokens) | near-duplicate, flat-stars |
+| 2 | **enhanced** | 14 | 14 | 4.9k | 1.5k/d | 1.5k/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-11-30 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | same-day |
+| 3 | **software-engineering** (+windows-10, windows-app, utilities, windows-11, productivity, 3 more) | 132 | 128 | 15.1k | 1.4k/d | 80/d | ▁▁▁▁▁█▁▁▁▁▁▁▁▁ | 2026-11-30 | [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) | near-duplicate, same-day, flat-stars |
+| 4 | **values** (+restore, save, profiles, quick, profile, 10 more) | 49 | 49 | 4.2k | 1.4k/d | 665/d | ▁▁▁▁▁▁▁▁▁▁█▁▁█ | 2026-12-08 | [jay1523joshi/microsoft-excel-raderen](https://github.com/jay1523joshi/microsoft-excel-raderen) | same-day, flat-stars |
+| 5 | **gta6-download** (+gta6-pc-port, graphics-optimization, gta6-leonida, gta6-pc-version, gta6-project, 9 more) | 8 | 8 | 1.2k | 910/d | 288/d | ▁▁▁▁▁▁▁▁▁▂▂▁█▁ | 2026-12-04 | [UniteArrowChaos/GTA6-Vice-City-PC-Research](https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research) | near-duplicate |
+| 6 | **saved** (+presets, tweaker, tarkov, config-optimizer, calculator, 3 more) | 37 | 37 | 3.2k | 759/d | 376/d | ▁▁▁▁▁▁▁▁▁▃█▁▂▆ | 2026-12-02 | [Shinmaba/wave-velocity-executor-keyless-lite-loader-100-samar](https://github.com/Shinmaba/wave-velocity-executor-keyless-lite-loader-100-samar) | flat-stars |
+| 7 | **game-tool** (+game-overlay, timers, overlay, game-companion, dota-2, 2 more) | 20 | 20 | 3.3k | 734/d | 53/d | ▁▁▁▁▁▁▁▁▁▆█▂▁▁ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) | flat-stars |
+| 8 | **autofarm** (+scripthub, pastebin, script-gui, roblox, on-screen, 1 more) | 25 | 25 | 1.9k | 385/d | 4/d | ▁▁▁▁▁▁▁▁█▁▁▁▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day, flat-stars |
+| 9 | **exports** | 11 | 5 | 1.5k | 297/d | 434/d | ▁▁▁▁▁▁▁▁▁▂▂█▆▁ | 2026-12-01 | [AssassinMedicStage/vanitygen-plusplus-Enhanced](https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced) | same-day, few-owners |
+| 10 | **comprehensive** (+dedicated) | 13 | 2 | 870 | 230/d | 156/d | ▁▁▁▁▁▁▁▁▂▄▃█▂▁ | 2026-12-07 | [PhoenixYin13/awesome-quant-econophysics](https://github.com/PhoenixYin13/awesome-quant-econophysics) | same-day, few-owners |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>uncensored</b>: 17 repos, 9.3k stars</summary>
+<details><summary><b>larp</b>: 15 repos, 19.5k stars</summary>
 
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) 5.7k★ Your own uncensored AI on your computer or phone. One command checks your devic…
-- [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) 1.7k★ 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
-- [Oathbreaker-AI/oathburn](https://github.com/Oathbreaker-AI/oathburn) 462★ Make abliterated models: automatic abliteration and refusal removal for LLMs. A…
-- [vipeak/vipeak-ai-intro](https://github.com/vipeak/vipeak-ai-intro) 297★ Uncensored NSFW AI video API & generator for adults — Seedance Spicy (2.5 & 3.0…
-- [Offgrid-Research/awesome-abliterated-models](https://github.com/Offgrid-Research/awesome-abliterated-models) 187★ Abliterated and uncensored AI models: Kimi K3.1 Pro, DeepSeek 1017, GLM 5.3, Ge…
-
-</details>
-
-<details><summary><b>algorithmic-trading</b>: 10 repos, 9.6k stars</summary>
-
-- [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) 4.4k★ Curated list of awesome Claude trading resources.
-- [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) 3.7k★ The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python f…
-- [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) 821★ Two paths in one repo: learn quant trading from zero, or trade now with a team …
-- [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) 221★ JASTX Market - AI-native quantitative trading system by NOKI Research Group. Pr…
-- [DipperPol/quant-formulas-trading](https://github.com/DipperPol/quant-formulas-trading) 120★ Quant formulas for trading, plug into Claude Code, Grok & any AI: Kelly, Black-…
+- [larpcity/larp](https://github.com/larpcity/larp) 16.7k★ LarpCity main repository.
+- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 522★ GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and …
+- [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) 466★ LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (th…
+- [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) 360★ Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs
+- [VGLALALA/ReVictory-RDNA](https://github.com/VGLALALA/ReVictory-RDNA) 350★ Run the Xbox Series version of the game on Windows from your own copy, tuned fo…
 
 </details>
 
-<details><summary><b>larp</b>: 14 repos, 19.0k stars</summary>
+<details><summary><b>pure-rust</b>: 7 repos, 23.9k stars</summary>
 
-- [larpcity/larp](https://github.com/larpcity/larp) 16.5k★ LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
-- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 453★ GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and …
-- [larpcity/larpcity-neo](https://github.com/larpcity/larpcity-neo) 443★ LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (th…
-- [DelusionalWizard/Delusion](https://github.com/DelusionalWizard/Delusion) 357★ Delusion (formerly DelusionFix): a larp build and launcher tuned for 8 GB GPUs
-- [VGLALALA/ReVictory-RDNA](https://github.com/VGLALALA/ReVictory-RDNA) 351★ Run the Xbox Series version of the game on Windows from your own copy, tuned fo…
-
-</details>
-
-<details><summary><b>pure-rust</b>: 7 repos, 20.1k stars</summary>
-
-- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 19.4k★ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative…
-- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) 211★ Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 H…
-- [sungkue/FormFrame](https://github.com/sungkue/FormFrame) 156★ Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional …
-- [raspy135/Tsuki](https://github.com/raspy135/Tsuki) 103★ Pure-Rust O(1)-VRAM continual RL & self-distillation engine for SmallTide (Qwen…
-- [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) 101★ Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation e…
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 23.2k★ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative…
+- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) 218★ Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 H…
+- [sungkue/FormFrame](https://github.com/sungkue/FormFrame) 160★ Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional …
+- [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) 107★ Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation e…
+- [raspy135/Tsuki](https://github.com/raspy135/Tsuki) 104★ Pure-Rust O(1)-VRAM continual RL & self-distillation engine for SmallTide (Qwen…
 
 </details>
 
-<details><summary><b>lean4</b>: 15 repos, 3.6k stars</summary>
+<details><summary><b>nano-banana-3</b>: 5 repos, 4.6k stars</summary>
+
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) 3.1k★ Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3…
+- [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) 1.1k★ Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native …
+- [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) 180★ Turn ONE flat product photo or portrait into a 60fps commercial 3D spatial typo…
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) 178★ Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites:…
+- [paolotosolini/nano-banana-3-layer-explode](https://github.com/paolotosolini/nano-banana-3-layer-explode) 54★ Split photos and 360° panoramas into layers with Nano Banana 3, then explore th…
+
+</details>
+
+<details><summary><b>gpt-6.3</b>: 6 repos, 1.5k stars</summary>
+
+- [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) 983★ Two paths in one repo: learn quant trading from zero, or trade now with a team …
+- [maxdeg0/awesome-astra-trading](https://github.com/maxdeg0/awesome-astra-trading) 206★ Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runn…
+- [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) 146★ 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how the…
+- [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) 66★ The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alon…
+- [RitOnchain/awesome-gpt-6.3-astra-trading](https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading) 49★ Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click p…
+
+</details>
+
+<details><summary><b>lean4</b>: 15 repos, 3.7k stars</summary>
 
 - [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) 1.6k★ Open collection of machine-checked mathematical and computer science formalizat…
-- [stubbi/qed](https://github.com/stubbi/qed) 451★ The proof registry
-- [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) 369★ US federal and state law in force, in Lean 4 · Part of global law
-- [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) 218★ The Indian Constitution Lean Formalisation Project
-- [lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 143★ China's first open-source Lean 4 formalization & machine-checked legislative ve…
+- [stubbi/qed](https://github.com/stubbi/qed) 485★ The proof registry
+- [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) 378★ US federal and state law in force, in Lean 4 · Part of global law
+- [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) 229★ The Indian Constitution Lean Formalisation Project
+- [lean-cn-law/lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 154★ China's first open-source Lean 4 formalization & machine-checked legislative ve…
 
 </details>
 <!-- starwave:end -->
