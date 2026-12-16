@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 3,507 repos  2026-12-02..2026-12-16  stars>=40 · baseline 5,032 repos  2026-10-03..2026-12-01  stars>=150 · generated 2026-12-16 02:22 UTC_
+_recent 3,138 repos  2026-12-02..2026-12-16  stars>=40 · baseline 5,054 repos  2026-10-03..2026-12-01  stars>=150 · generated 2026-12-16 17:17 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **skydive** | 7 | 7 | 8.1k | 8.1k/d | 2.7k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-14 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
-| 2 | **gpt-6.3** | 8 | 8 | 2.2k | 502/d | 328/d | ▁▁▁▁▁▁▁▁▁▅█▆▄▂ | 2026-12-10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |
-| 3 | **larp** (+vodka) | 16 | 16 | 2.6k | 336/d | 351/d | ▁▁▁▁▂▄▄▅▅▅▇▆█▆ | 2026-12-03 | [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) |
-| 4 | **us-stocks** | 6 | 6 | 1.1k | 246/d | 213/d | ▃▁▁▃▁▁▁▁▁▁▁▁█▁ | 2026-12-02 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) |
-| 5 | **oauth2** | 5 | 5 | 1.5k | 164/d | 179/d | ▁▁▁▄▃▂▅▅▄▃▄█▄▄ | 2026-12-02 | [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) |
-| 6 | **nemesiis** (+cve-2026-142748, asp, iis, asp.net) | 8 | 8 | 1.1k | 162/d | 40/d | ▁▁▁▁▁▁▁█▅▃▂▂▂▁ | 2026-12-08 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
-| 7 | **apply** | 11 | 11 | 1.1k | 156/d | 82/d | ▁▁▁▁▂▁▅█▂▁▁▄▁▁ | 2026-12-06 | [egenbearo1986/patinel-shader](https://github.com/egenbearo1986/patinel-shader) |
-| 8 | **drops** (+crash-note) | 8 | 8 | 872 | 116/d | 56/d | ▁▁▁▁▁▁▁█▂▂▂▃▁▁ | 2026-12-03 | [Ryze-AI-Adgent/seo-skills](https://github.com/Ryze-AI-Adgent/seo-skills) |
-| 9 | **overlays** | 8 | 8 | 734 | 99/d | 6/d | ▁▁▁▁▁▅▁█▁▄▂▁▁▁ | 2026-12-02 | [shixiaozhong/VeloFiles](https://github.com/shixiaozhong/VeloFiles) |
-| 10 | **cryptoanalysis** | 5 | 5 | 552 | 79/d | 184/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-12-09 | [abbashadimhadim-creator/crysl-cryptoanalysis-compiler](https://github.com/abbashadimhadim-creator/crysl-cryptoanalysis-compiler) |
+| 1 | **pure-rust** | 7 | 3 | 30.5k | 2.2k/d | 2.7k/d | ▅█▅▅▄▄▃▅▄▃▅▇▅▅ | 2026-12-02 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| 2 | **gpt-6.3** | 10 | 10 | 2.6k | 611/d | 377/d | ▁▁▁▁▁▁▁▁▁▅█▆▄▃ | 2026-12-10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |
+| 3 | **hotd0g** | 5 | 5 | 2.3k | 596/d | 500/d | ▁▁▁▁▁▁▁▁▁▂▃▃▅█ | 2026-12-11 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) |
+| 4 | **nvfp4** (+dflash2, qwen4, qwen4-35b-a3b, 35b, a3b) | 23 | 21 | 3.6k | 549/d | 253/d | ▁▁▃▃▇██▆▆▆▄▄▄▇ | 2026-12-02 | [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) |
+| 5 | **larp** (+vodka) | 13 | 13 | 2.6k | 343/d | 350/d | ▁▁▁▁▂▄▄▅▅▄▆▆█▇ | 2026-12-03 | [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) |
+| 6 | **oauth2** | 6 | 6 | 1.7k | 326/d | 188/d | ▁▁▁▄▃▂▅▅▄▃▄█▄▅ | 2026-12-02 | [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) |
+| 7 | **game-tool** (+game-overlay, timers, game-companion, damage) | 13 | 13 | 2.3k | 313/d | 0/d | ▁▁▁▁▁▁▅█▂▁▁▁▁▁ | 2026-12-07 | [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) |
+| 8 | **us-stocks** | 6 | 6 | 1.1k | 246/d | 213/d | ▃▁▁▃▁▁▁▁▁▁▁▁█▁ | 2026-12-02 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) |
+| 9 | **compare** | 11 | 10 | 1.1k | 199/d | 95/d | ▂▁▁▁▁▁▃▂▄▂█▆▁▂ | 2026-12-02 | [Offgrid-Research/awesome-abliterated-models](https://github.com/Offgrid-Research/awesome-abliterated-models) |
+| 10 | **formalizations** | 5 | 3 | 1.9k | 195/d | 37/d | ▁▁▁▆█▄▂▂▁▁▁▁▁▂ | 2026-12-02 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **aax** (+demo, audio-plugin, vst, mastering, mixing, 330 more) | 715 | 715 | 77.6k | 30.7k/d | 24.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▇ | 2026-12-02 | [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) | near-duplicate, flat-stars |
-| 2 | **software-engineering** (+wondershare, adjust, software, windows-app, automate, 44 more) | 346 | 344 | 76.0k | 13.0k/d | 24.4k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▅ | 2026-12-03 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | same-day, flat-stars |
-| 3 | **mesher** (+fea, cfd, solver, modeling, cad, 21 more) | 124 | 124 | 13.2k | 5.6k/d | 4.4k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▇ | 2026-12-02 | [Deploy-north1985/realflow](https://github.com/Deploy-north1985/realflow) | flat-stars |
-| 4 | **video-tools** (+portable, nle, video-production, video-editing, editing, 2 more) | 60 | 60 | 6.5k | 2.5k/d | 2.0k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▇ | 2026-12-04 | [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) | flat-stars |
-| 5 | **engineers** (+stress, scientists) | 31 | 31 | 3.5k | 1.2k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▁██ | 2026-12-09 | [RitOnchain/100x-claude-engineer](https://github.com/RitOnchain/100x-claude-engineer) | same-day, flat-stars |
-| 6 | **coregold** (+vcc, usdt, visa, ustd, december, 27 more) | 110 | 70 | 8.0k | 957/d | 449/d | ▂▂▁▁▁▂▃▄▆█▃▂▃▃ | 2026-12-02 | [eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide](https://github.com/eyuputku57-ops/amazon-ergo-open-weights-coding-model-ai-developer-tools-cost-guide) | near-duplicate, flat-stars |
-| 7 | **values** (+restore, save, config, quick, profiles, 6 more) | 51 | 51 | 4.4k | 734/d | 90/d | ▁▁▁▁▁▁▁█▁▁█▁▁▁ | 2026-12-08 | [Meh4058/crypto-analytics-platform](https://github.com/Meh4058/crypto-analytics-platform) | same-day, flat-stars |
-| 8 | **saved** (+presets, tweaker, config-optimizer, tarkov, calculator, 1 more) | 37 | 37 | 3.3k | 441/d | 62/d | ▁▁▁▁▁▁▃█▁▂▆▂▁▁ | 2026-12-02 | [Elfonie/TypePatchLLM](https://github.com/Elfonie/TypePatchLLM) | flat-stars |
-| 9 | **autofarm** (+scripthub, pastebin, script-gui, roblox) | 24 | 24 | 1.9k | 233/d | 0/d | ▁▁▁▁▁█▁▁▁▁▁▁▁▁ | 2026-12-08 | [Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui](https://github.com/Nasirkhan725/illegal-soccer-auto-farm-macro-pc-script-gui) | same-day, flat-stars |
-| 10 | **exports** (+ryze) | 11 | 3 | 1.7k | 182/d | 4/d | ▁▁▁▁▁▁▁▃██▁▁▁▁ | 2026-12-03 | [AssassinMedicStage/vanitygen-plusplus-Enhanced](https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced) | same-day, few-owners |
+| 1 | **aax** (+demo, audio-plugin, vst, mastering, mixing, 361 more) | 695 | 694 | 101.4k | 41.0k/d | 27.6k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-02 | [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) | flat-stars |
+| 2 | **skydive** (+skydive-alternative, clicks, desktop-automation, openai-skydive) | 16 | 16 | 20.9k | 19.8k/d | 4.6k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-14 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | same-day |
+| 3 | **software-engineering** (+wondershare, apply, software, windows-app, install, 45 more) | 333 | 332 | 74.5k | 12.9k/d | 24.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▅ | 2026-12-03 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | same-day, flat-stars |
+| 4 | **mesher** (+fea, cfd, solver, modeling, cad, 24 more) | 124 | 124 | 17.9k | 7.5k/d | 5.0k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-02 | [NicoleBelyaev1997/altair-radioss-2024](https://github.com/NicoleBelyaev1997/altair-radioss-2024) | flat-stars |
+| 5 | **video-tools** (+portable, nle, video-production, video-editing, editing, 1 more) | 57 | 57 | 8.2k | 3.4k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-13 | [freecommitreal28/mach4](https://github.com/freecommitreal28/mach4) | flat-stars |
+| 6 | **engineers** (+scientists) | 31 | 31 | 4.7k | 1.6k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-09 | [kunchenguid/reav](https://github.com/kunchenguid/reav) | same-day, flat-stars |
+| 7 | **coregold** (+vcc, usdt, visa, checkout, december, 24 more) | 75 | 73 | 5.3k | 674/d | 307/d | ▂▃▁▁▂▃▃▄▅█▄▁▃▄ | 2026-12-02 | [fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide](https://github.com/fgsdg7590-sys/coregold-usdt-vcc-ai-relationship-depends-on-balance-subscription-guide) | flat-stars |
+| 8 | **values** (+saved, restore, quick, comparison, save) | 18 | 18 | 1.5k | 301/d | 56/d | ▁▁▁▁▁▁▁▁▁▁█▂▁▁ | 2026-12-09 | [Meh4058/crypto-analytics-platform](https://github.com/Meh4058/crypto-analytics-platform) | same-day |
+| 9 | **exports** (+ryze) | 15 | 7 | 2.1k | 269/d | 29/d | ▁▁▁▂▁▁▂▃██▁▁▁▁ | 2026-12-03 | [AssassinMedicStage/vanitygen-plusplus-Enhanced](https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced) | same-day, few-owners |
+| 10 | **rpocket** | 22 | 22 | 1.1k | 77/d | 1/d | █▁▁▁▁▁▁▁▁▁▁▁▁▁ | 2026-12-02 | [RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN](https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN) | same-day, flat-stars |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>skydive</b>: 7 repos, 8.1k stars</summary>
+<details><summary><b>pure-rust</b>: 7 repos, 30.5k stars</summary>
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 7.6k★ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
-- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) 189★ The fully local, free and open source alternative to OpenAI Skydive: audio comp…
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) 89★ Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS…
-- [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) 77★ Agentic voice control for your Mac, open-source analog to OpenAI Skydive
-- [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) 62★ Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows an…
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) 29.7k★ A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative…
+- [wrong-nebula/jolteon](https://github.com/wrong-nebula/jolteon) 254★ Pure-Rust/WASM zero-dependency headless 3D renderer with opt-in Apple Metal 3 H…
+- [sungkue/FormFrame](https://github.com/sungkue/FormFrame) 205★ Zero-dependency pure-Rust 37-op headless 3D CLI (CPU 0% GPU default + optional …
+- [wrong-nebula/bonedry](https://github.com/wrong-nebula/bonedry) 151★ Pure-Rust (Native + WASM) headless rigging, kinematics & procedural animation e…
+- [raspy135/Tsuki](https://github.com/raspy135/Tsuki) 115★ Pure-Rust O(1)-VRAM continual RL & self-distillation engine for SmallTide (Qwen…
 
 </details>
 
-<details><summary><b>gpt-6.3</b>: 8 repos, 2.2k stars</summary>
+<details><summary><b>gpt-6.3</b>: 10 repos, 2.6k stars</summary>
 
 - [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) 1.1k★ Two paths in one repo: learn quant trading from zero, or trade now with a team …
-- [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) 387★ 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how the…
-- [maxdeg0/awesome-astra-trading](https://github.com/maxdeg0/awesome-astra-trading) 218★ Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runn…
-- [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) 193★ 用 GPT-6.3 Astra、Codex 和 Blender 重建雨后的爱丁堡老城。从韦弗利桥到皇家一英里，包含 14 幅街景静帧、44 秒短片及两处 36…
-- [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) 112★ GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt
+- [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) 484★ 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how the…
+- [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) 238★ 用 GPT-6.3 Astra、Codex 和 Blender 重建雨后的爱丁堡老城。从韦弗利桥到皇家一英里，包含 14 幅街景静帧、44 秒短片及两处 36…
+- [maxdeg0/awesome-astra-trading](https://github.com/maxdeg0/awesome-astra-trading) 220★ Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runn…
+- [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) 158★ The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alon…
 
 </details>
 
-<details><summary><b>larp</b>: 16 repos, 2.6k stars</summary>
+<details><summary><b>hotd0g</b>: 5 repos, 2.3k stars</summary>
 
-- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 655★ GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and …
-- [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) 391★ Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12)…
-- [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) 259★ AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 \| Fork do larp para NVIDIA GTX …
-- [cgz12345/vodka-legacy](https://github.com/cgz12345/vodka-legacy) 220★ Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute…
-- [PlaySixM/launcher](https://github.com/PlaySixM/launcher) 175★ SixM launcher: Windows installer and updater source (MPL-2.0) and alpha releases
-
-</details>
-
-<details><summary><b>us-stocks</b>: 6 repos, 1.1k stars</summary>
-
-- [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) 483★ Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, m…
-- [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) 221★ JASTX Market - AI-native quantitative trading system by NOKI Research Group. Pr…
-- [ricky5932TW/market-terminal](https://github.com/ricky5932TW/market-terminal) 166★ 跨資產 K 線預測與艙位決策終端 — K 線圖表整合 AI 4 模型／蒙地卡羅分位數預測與多市場獨立｜跨資產 K 線預測與艙位決策終端記帳艙位管理 Zero-…
-- [zeeekh35k/ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent) 100★ AI trading agent for US stocks: a stock scanner, stock picker and prediction en…
-- [yyexee/ai-stock-screener](https://github.com/yyexee/ai-stock-screener) 64★ AI stock screener for US equities - YAML factor strategies, MCP server, agent s…
+- [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) 1.8k★ 
+- [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) 313★ A hotd0g file browser for iOS 15-27.
+- [NaiveTomcat/HotCards](https://github.com/NaiveTomcat/HotCards) 83★ An ApplePay card customization tool build on Hotd0g
+- [Jond-ie/ResSet27](https://github.com/Jond-ie/ResSet27) 55★ ResSet 27: set a custom display resolution on iOS 27. Based on ResSet16, adapte…
+- [hseons/HDManager](https://github.com/hseons/HDManager) 43★ iOS app data manager, backup and cleaner powered by the hotd0g sandbox escape (…
 
 </details>
 
-<details><summary><b>oauth2</b>: 5 repos, 1.5k stars</summary>
+<details><summary><b>nvfp4</b>: 23 repos, 3.6k stars</summary>
 
-- [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) 659★ Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS…
-- [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) 385★ Give your AI agent a real phone. Turn a spare Android into a remote MCP server …
-- [kuraneko1/gemini-desktop-commander-mcp](https://github.com/kuraneko1/gemini-desktop-commander-mcp) 206★ Gemini に Desktop Commander を MCP 接続するための OAuth 認証プロキシと導入指南（トークン30日・リフレッシュ非ローテーシ…
-- [441777523/gemini-local-master-hub](https://github.com/441777523/gemini-local-master-hub) 136★ Turn Gemini Web, Desktop & Mobile into your full local PC dev & automation agen…
-- [otnc/discord-mcp-cli](https://github.com/otnc/discord-mcp-cli) 82★ Discord operations from the command line and MCP, with bot, webhook and OAuth2 …
+- [sfumato-ai/seppia](https://github.com/sfumato-ai/seppia) 726★ Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B & Inkling-2-Mini — 718 to…
+- [wiseaser/qwen4-35b-on-8gb-vram-80toks](https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks) 472★ Qwen4-35B-A3B (UD-IQ4_XS) on a single RTX 3060 8GB + 32GB RAM with the Strata 0…
+- [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) 426★ TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an …
+- [dialectmaterial/extensa](https://github.com/dialectmaterial/extensa) 232★ Run a 35B model at 125+ tok/s on an 8 GB laptop GPU with 1M context.
+- [satellitedown/qwengine](https://github.com/satellitedown/qwengine) 198★ Fast C++20/CUDA NVFP4 inference engine for Qwen4-35B-A3B on RTX 3090, 4090 & 50…
+
+</details>
+
+<details><summary><b>larp</b>: 13 repos, 2.6k stars</summary>
+
+- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 690★ GTA VI Mod Menu / Trainer for VIctory, foxhound, darner, larp, Ocean Drive and …
+- [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) 408★ Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12)…
+- [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) 272★ AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 \| Fork do larp para NVIDIA GTX …
+- [cgz12345/vodka-legacy](https://github.com/cgz12345/vodka-legacy) 232★ Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute…
+- [larp-more-better/larp-more-better](https://github.com/larp-more-better/larp-more-better) 199★ 
 
 </details>
 <!-- starwave:end -->
