@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 3,819 repos  2026-12-03..2026-12-17  stars>=40 · baseline 5,059 repos  2026-10-04..2026-12-02  stars>=150 · generated 2026-12-17 13:11 UTC_
+_recent 3,481 repos  2026-12-04..2026-12-18  stars>=40 · baseline 5,079 repos  2026-10-05..2026-12-03  stars>=150 · generated 2026-12-18 12:51 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **designers** | 17 | 17 | 2.4k | 796/d | 712/d | ▁▁▁▁▁▁▁▁▁▁▁▇▇█ | 2026-12-13 | [jacquelinegonzalez09/siemens-solid-edge](https://github.com/jacquelinegonzalez09/siemens-solid-edge) |
-| 2 | **larp** (+vodka) | 19 | 19 | 3.4k | 394/d | 464/d | ▁▁▁▂▃▃▅▄▄▅▅▇▆█ | 2026-12-03 | [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) |
-| 3 | **multitrack** (+magix) | 8 | 8 | 609 | 263/d | 74/d | ▁▁▁▁▁▁▄▁▄▁▁▁▁█ | 2026-12-09 | [santi3215/vegas-pro-23-taralin](https://github.com/santi3215/vegas-pro-23-taralin) |
-| 4 | **ensemble** | 6 | 6 | 502 | 220/d | 116/d | ▁▁▁▁▁▁▁▁▁▁▁▃▃█ | 2026-12-14 | [mehmetbarbosa/cinesamples-hollywoodwinds](https://github.com/mehmetbarbosa/cinesamples-hollywoodwinds) |
-| 5 | **post-quantum** (+cryptography, pqc, quantum, post-quantum-cryptography, dsa) | 14 | 13 | 2.4k | 213/d | 111/d | ▂▃█▇▇█▆▇▂▆█▄▄▄ | 2026-12-03 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) |
-| 6 | **cve-2026-142748** (+nemesiis, asp, asp.net, iis) | 8 | 8 | 1.3k | 167/d | 39/d | ▁▁▁▁▁▁█▅▃▂▂▂▂▁ | 2026-12-08 | [AabyssZG/NemesIIS-CVE-2026-142748](https://github.com/AabyssZG/NemesIIS-CVE-2026-142748) |
-| 7 | **studios** | 6 | 6 | 618 | 157/d | 58/d | ▁▁▃▄▄▃▃▂▂▂▁▂▂█ | 2026-12-04 | [synvia-corp/Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) |
-| 8 | **apply** | 11 | 11 | 1.1k | 154/d | 24/d | ▁▁▁▁▁▅█▂▁▁▄▁▁▁ | 2026-12-08 | [egenbearo1986/patinel-shader](https://github.com/egenbearo1986/patinel-shader) |
-| 9 | **prime** | 7 | 7 | 465 | 123/d | 38/d | ▁▁▁▂▄▅▃▇▂▁▂▂▁█ | 2026-12-05 | [Savagepakind/tcs-nqt-coding-practice-platform](https://github.com/Savagepakind/tcs-nqt-coding-practice-platform) |
-| 10 | **assemble** | 5 | 5 | 487 | 84/d | 15/d | ▁▁▁▁▁▁█▁▃▁▅▁▁▂ | 2026-12-08 | [satyaegaatmaja-creator/kling-4-0-prompts](https://github.com/satyaegaatmaja-creator/kling-4-0-prompts) |
+| 1 | **engineers** (+software-rendering, scientists) | 29 | 29 | 5.9k | 1.8k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▁▁▆█▇▅ | 2026-12-09 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) |
+| 2 | **desktop-connector** (+autodesk-revit, autodesk-data-management, autodesk, autodesk-fabrication-cadmep-2026-tutorial, cadmep, 8 more) | 18 | 18 | 3.4k | 982/d | 849/d | ▁▁▁▁▁▁▁▁▁▁▄▄▅█ | 2026-12-10 | [emekanikitin/autodesk-vault-professional-2026](https://github.com/emekanikitin/autodesk-vault-professional-2026) |
+| 3 | **designers** | 14 | 14 | 2.7k | 844/d | 691/d | ▁▁▁▁▁▁▁▁▁▁▃▃▄█ | 2026-12-13 | [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) |
+| 4 | **rob** (+rob-run-cheat-2026, robrun) | 13 | 13 | 1.3k | 631/d | 219/d | ▁▁▁▁▂▃▁▁▅▁▁▁▄█ | 2026-12-07 | [NightingaleCram/robrun-private-tool-mod](https://github.com/NightingaleCram/robrun-private-tool-mod) |
+| 5 | **gpt-6.3** (+quant-trading) | 9 | 9 | 3.1k | 486/d | 333/d | ▁▁▁▁▁▁▁▅█▆▄▃▅▃ | 2026-12-10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |
+| 6 | **mixes** (+multitrack, outputs) | 6 | 6 | 1.2k | 394/d | 339/d | ▁▁▁▁▁▁▁▁▁▁▁▁▃█ | 2026-12-15 | [Rubydemir33/tidal-desktop](https://github.com/Rubydemir33/tidal-desktop) |
+| 7 | **larp** (+vodka) | 20 | 20 | 3.3k | 383/d | 472/d | ▁▁▁▂▂▃▄▄▅▄▆▅▇█ | 2026-12-05 | [larp-more-better/larp-more-better](https://github.com/larp-more-better/larp-more-better) |
+| 8 | **analyzes** (+visualizes) | 8 | 8 | 1.4k | 280/d | 306/d | ▁▁▁▁▁▃▁▁▁▁██▇▂ | 2026-12-09 | [chopratomas99/imaris](https://github.com/chopratomas99/imaris) |
+| 9 | **simulates** | 6 | 6 | 1.0k | 279/d | 235/d | ▁▁▁▁▁▁▁▁▁▁▇█▇▃ | 2026-12-13 | [highwolf193/gams](https://github.com/highwolf193/gams) |
+| 10 | **molecular** | 6 | 6 | 867 | 182/d | 192/d | ▁▁▁▁▁▁▁▁▁▁██▇▃ | 2026-12-05 | [darkbest21/gaussian-16](https://github.com/darkbest21/gaussian-16) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **basics** (+beginner, demo, pro-tools-audio, audio-effect, audio-dsp, 184 more) | 470 | 470 | 70.7k | 21.4k/d | 20.6k/d | ▁▁▁▁▁▁▁▁▁▁▁▇██ | 2026-12-05 | [loris23-byte/windows-app-volume-mixer](https://github.com/loris23-byte/windows-app-volume-mixer) | flat-stars |
-| 2 | **skydive-alternative** (+voice-control, skydive, desktop-agent, clicks, computer-use-agent) | 11 | 11 | 26.6k | 13.4k/d | 8.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▁▇█ | 2026-12-15 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | same-day |
-| 3 | **software-engineering** (+wondershare, windows-app, setup, install, adjust, 57 more) | 354 | 347 | 77.0k | 11.6k/d | 24.3k/d | ▁▁▁▁▁▁▁▁▁▁▁█▅▁ | 2026-12-04 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | same-day, flat-stars |
-| 4 | **aax** (+audio-plugin, vst, distortion, mixing, saturation, 144 more) | 181 | 181 | 32.0k | 10.0k/d | 9.9k/d | ▁▁▁▁▁▁▁▁▁▁▁▇█▇ | 2026-12-08 | [Light-good2006/devious-machines-texture](https://github.com/Light-good2006/devious-machines-texture) | same-day, flat-stars |
-| 5 | **virtual-instrument** (+composers, strings, desktop-tools, orchestral, percussion, 155 more) | 96 | 96 | 12.6k | 4.7k/d | 3.6k/d | ▁▁▁▁▁▁▁▁▁▁▁▆▆█ | 2026-12-14 | [Kowalczykgalih5307/audiobro-la-modern-strings](https://github.com/Kowalczykgalih5307/audiobro-la-modern-strings) | near-duplicate, same-day, flat-stars |
-| 6 | **mesher** (+fea, cfd, portable, dassault, catia, 41 more) | 76 | 76 | 13.8k | 4.2k/d | 4.3k/d | ▁▁▁▁▁▁▁▁▁▁▁▇█▇ | 2026-12-13 | [Calmeida2008/eviews](https://github.com/Calmeida2008/eviews) | flat-stars |
-| 7 | **beginners** (+tips, tricks, initial, ehancements, flyway, 25 more) | 89 | 89 | 10.4k | 3.8k/d | 2.8k/d | ▁▁▁▁▁▁▁▁▁▁▁▅▅█ | 2026-12-09 | [Spandey399/ansys-sherlock-2024](https://github.com/Spandey399/ansys-sherlock-2024) | near-duplicate, flat-stars |
-| 8 | **artists** (+pluraleyes, redgiant-vfx-chromatic-displacement-tutorial, keyer, supercomp, redgiant-knoll-light-factory-demo, 15 more) | 47 | 47 | 6.4k | 2.1k/d | 1.8k/d | ▁▁▁▁▁▁▁▁▁▁▁▆▇█ | 2026-12-04 | [FireFast34/foundry-mari](https://github.com/FireFast34/foundry-mari) | flat-stars |
-| 9 | **engineers** (+scientists, siemens-nx) | 40 | 40 | 7.2k | 2.0k/d | 2.2k/d | ▁▁▁▁▁▁▁▁▁▁▁▇█▇ | 2026-12-09 | [kunchenguid/reav](https://github.com/kunchenguid/reav) | flat-stars |
-| 10 | **producers** (+native-instruments-komplete, tracktion-biotek-2-tutorial, beginner-biotek-2, reason-studios-reason-13-2026, dawesome, 2 more) | 34 | 34 | 4.1k | 1.5k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▁▁▅▆█ | 2026-12-04 | [gianggroup21/telestream-wirecast](https://github.com/gianggroup21/telestream-wirecast) | flat-stars |
+| 1 | **basics** (+beginner, pro-tools-audio, audio-dsp, pro-audio, audio-effect, 77 more) | 252 | 252 | 48.7k | 13.2k/d | 12.5k/d | ▁▁▁▁▁▁▁▁▁▁▄▅▆█ | 2026-12-13 | [aminaferreira/nemetschek-allplan-2026](https://github.com/aminaferreira/nemetschek-allplan-2026) | flat-stars |
+| 2 | **audio-plugin** (+vst, virtual-instrument, composers, strings, music-production, 266 more) | 216 | 216 | 42.1k | 11.9k/d | 10.7k/d | ▁▁▁▁▁▁▁▁▁▁▄▄▅█ | 2026-12-04 | [vovanphuc/HarmoChrono](https://github.com/vovanphuc/HarmoChrono) | near-duplicate, same-day, flat-stars |
+| 3 | **software-engineering** (+wondershare, apply, setup, windows-app, install, 63 more) | 360 | 353 | 79.2k | 10.8k/d | 9.5k/d | ▁▁▁▁▁▁▁▁▁▁█▅▁▁ | 2026-12-04 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | same-day, flat-stars |
+| 4 | **beginners** (+tips, tricks, initial, ehancements, unity-3d, 3 more) | 57 | 57 | 11.0k | 3.3k/d | 2.9k/d | ▁▁▁▁▁▁▁▁▁▁▃▃▄█ | 2026-12-09 | [Corisl32/avid-pro-tools-sibelius-ultimate](https://github.com/Corisl32/avid-pro-tools-sibelius-ultimate) | same-day, flat-stars |
+| 5 | **aax** (+demo, mixing, mastering, vst3, emulates, 17 more) | 51 | 51 | 9.7k | 2.3k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▁▇█▇▃ | 2026-12-13 | [mohansari230/motu-digital-performer-11](https://github.com/mohansari230/motu-digital-performer-11) | same-day, flat-stars |
+| 6 | **artists** (+displacement, keyer, redgiant-vfx-chromatic-displacement-tutorial, supercomp, rendering, 9 more) | 33 | 33 | 6.4k | 1.8k/d | 1.7k/d | ▁▁▁▁▁▁▁▁▁▁▄▄▅█ | 2026-12-13 | [Ramirezthomas/adobe-substance-3d-painter-2026](https://github.com/Ramirezthomas/adobe-substance-3d-painter-2026) | flat-stars |
+| 7 | **mesher** (+fea, cfd, solver, cad, modeling, 2 more) | 27 | 27 | 5.1k | 1.1k/d | 1.2k/d | ▁▁▁▁▁▁▁▁▁▁▇█▇▂ | 2026-12-13 | [Calmeida2008/eviews](https://github.com/Calmeida2008/eviews) | flat-stars |
+| 8 | **coregold** (+vcc, usdt, visa, december, checkout, 19 more) | 96 | 87 | 7.3k | 916/d | 670/d | ▁▁▁▂▃▄▅█▄▂▅▅▅▂ | 2026-12-04 | [Web-lake/clo-enterprise-2026](https://github.com/Web-lake/clo-enterprise-2026) | near-duplicate, flat-stars |
+| 9 | **premium** (+latest, complete, update, gamers) | 22 | 22 | 3.9k | 858/d | 902/d | ▁▁▁▁▁▁▁▁▁▁▇█▇▅ | 2026-12-07 | [TriRamirez/distrokid-desktop](https://github.com/TriRamirez/distrokid-desktop) | same-day, flat-stars |
+| 10 | **producers** (+portable, midi, beginner-biotek-2, tracktion-outersect-2026, tracktion-biotek-2-tutorial, 2 more) | 15 | 15 | 2.8k | 813/d | 718/d | ▁▁▁▁▁▁▁▁▁▁▃▃▄█ | 2026-12-04 | [SergeyMenon/ujam-beatmaker-nemesis](https://github.com/SergeyMenon/ujam-beatmaker-nemesis) | same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>designers</b>: 17 repos, 2.4k stars</summary>
+<details><summary><b>engineers</b>: 29 repos, 5.9k stars</summary>
 
-- [jacquelinegonzalez09/siemens-solid-edge](https://github.com/jacquelinegonzalez09/siemens-solid-edge) 192★ For mechanical and electrical designers, Siemens Solid Edge is the Windows CAD …
-- [ning-trivedi/audio-imperia-jaeger](https://github.com/ning-trivedi/audio-imperia-jaeger) 190★ Audio Imperia Jaeger; orchestral sample library for cinematic scoring; epic str…
-- [perryeric91/autodesk-vred-professional-2026](https://github.com/perryeric91/autodesk-vred-professional-2026) 190★ Autodesk Vred Professional 2026 is a real-time rendering and visualization tool…
-- [amvolkov2005/fontforge](https://github.com/amvolkov2005/fontforge) 189★ FontForge is an open-source font editor used by type designers and developers t…
-- [ikennamitchell1709/lightwright](https://github.com/ikennamitchell1709/lightwright) 189★ Lightwright; entertainment lighting documentation for the Windows desktop; fixt…
-
-</details>
-
-<details><summary><b>larp</b>: 19 repos, 3.4k stars</summary>
-
-- [ACDevkit/Kerosene](https://github.com/ACDevkit/Kerosene) 722★ Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook
-- [ka1qux/clancy-larp](https://github.com/ka1qux/clancy-larp) 436★ Clancy: a compatibility layer that runs an Xbox Series title on Windows (D3D12)…
-- [larp-more-better/larp-more-better](https://github.com/larp-more-better/larp-more-better) 422★ 
-- [nogueiraaaabb/aura](https://github.com/nogueiraaaabb/aura) 300★ AURA - fork of larp for NVIDIA GTX 16 / DXR 1.0 \| Fork do larp para NVIDIA GTX …
-- [cgz12345/vodka-legacy](https://github.com/cgz12345/vodka-legacy) 252★ Vodka Legacy — independent legacy-GPU compatibility fork of Vodka/LARP. Compute…
+- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) 692★ unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full…
+- [kunchenguid/reav](https://github.com/kunchenguid/reav) 340★ Agent skill that reverse engineers any video - its hook, pacing, edit, camera, …
+- [RitOnchain/100x-claude-engineer](https://github.com/RitOnchain/100x-claude-engineer) 199★ Code like a team of 100 senior FAANG engineers.
+- [Red-de5ign9847/foundry-hiero-15](https://github.com/Red-de5ign9847/foundry-hiero-15) 193★ For CAD engineers working with 3D printing, Foundry Hiero 15 is the Windows app…
+- [New-true-node/dassault-abaqus-standard-2024](https://github.com/New-true-node/dassault-abaqus-standard-2024) 192★ Abaqus Standard 2024 is finite element analysis software used by engineers to s…
 
 </details>
 
-<details><summary><b>multitrack</b>: 8 repos, 609 stars</summary>
+<details><summary><b>desktop-connector</b>: 18 repos, 3.4k stars</summary>
 
-- [santi3215/vegas-pro-23-taralin](https://github.com/santi3215/vegas-pro-23-taralin) 108★ Grade color beside timeline and animate OFX envelopes with Bézier easing.
-- [Ultimateplusoul/vegas-pro-free-2026](https://github.com/Ultimateplusoul/vegas-pro-free-2026) 105★ Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre…
-- [ethanplusai/tempu](https://github.com/ethanplusai/tempu) 73★ TEMPU for Mac — make music with your own Codex or Claude Code in a multitrack s…
-- [azevedoirfan63/magix-movie-studio-2026-suite](https://github.com/azevedoirfan63/magix-movie-studio-2026-suite) 66★ For video editors working on personal projects, Magix Movie Studio 2026 Suite i…
-- [irfansystems/mixcraft-10-recording-studio](https://github.com/irfansystems/mixcraft-10-recording-studio) 66★ Mixcraft 10 Recording Studio; multitrack audio recording and mixing workstation…
-
-</details>
-
-<details><summary><b>ensemble</b>: 6 repos, 502 stars</summary>
-
-- [mehmetbarbosa/cinesamples-hollywoodwinds](https://github.com/mehmetbarbosa/cinesamples-hollywoodwinds) 189★ Cinesamples Hollywoodwinds is an orchestral woodwind sample library that layers…
-- [slow-app07/presonus-notion-7](https://github.com/slow-app07/presonus-notion-7) 65★ PreSonus Notion 7; music notation and scoring software for Windows desktop; sco…
-- [johnsonandres/ujam-symphonic-elements-striiiings](https://github.com/johnsonandres/ujam-symphonic-elements-striiiings) 64★ Ujam Symphonic Elements Striiiings; orchestral string ensemble plugin for Windo…
-- [qford1991/reason-studios-friktion](https://github.com/qford1991/reason-studios-friktion) 63★ Reason Studios Friktion models bowed string physical behavior for Windows compo…
-- [Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro](https://github.com/Suryabarnes4245/vienna-symphonic-library-synchron-strings-pro) 62★ Vienna Symphonic Library Synchron Strings Pro is a virtual string ensemble libr…
+- [emekanikitin/autodesk-vault-professional-2026](https://github.com/emekanikitin/autodesk-vault-professional-2026) 202★ Autodesk Vault Professional 2026 is a product data management system for CAD fi…
+- [shirley-fisher/autodesk-autocad-map-3d-2026](https://github.com/shirley-fisher/autodesk-autocad-map-3d-2026) 199★ Autodesk AutoCAD Map 3D 2026 is Autodesk's GIS-focused CAD platform for Windows…
+- [STAR-SKY-FIRE/autodesk-autocad-architecture-2026](https://github.com/STAR-SKY-FIRE/autodesk-autocad-architecture-2026) 198★ Draws building sections, elevations and schedules from parametric models in the…
+- [floresbryan87/autodesk-autocad-plant-3d-2026](https://github.com/floresbryan87/autodesk-autocad-plant-3d-2026) 197★ Autodesk AutoCAD Plant 3D 2026 is plant design software that routes piping, bui…
+- [webowlgreen/autodesk-fusion-2026](https://github.com/webowlgreen/autodesk-fusion-2026) 197★ Autodesk Fusion 2026 is a CAD, CAM and CAE design platform for Windows. Include…
 
 </details>
 
-<details><summary><b>post-quantum</b>: 14 repos, 2.4k stars</summary>
+<details><summary><b>designers</b>: 14 repos, 2.7k stars</summary>
 
-- [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) 891★ Post-quantum BTC transaction authorization using P2MR and ML-DSA-65
-- [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) 329★ Agent skill that migrates any codebase to post-quantum cryptography (hybrid ML-…
-- [mogons/post-quantum-cryptography-rs](https://github.com/mogons/post-quantum-cryptography-rs) 213★ Post Quantum Engineer, Developer, Quantum Resistance. Opinionated post-quantum …
-- [therandomsecurityguy/aperture](https://github.com/therandomsecurityguy/aperture) 185★ See what your agents are doing. Agentic security observability with PQC-only cr…
-- [sortforge/ttsort](https://github.com/sortforge/ttsort) 123★ Fast, formally verified constant-time SIMD sort
+- [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) 320★ Origami Open Source Software repository. Origami Studio is Meta's macOS design …
+- [kenneth-bhatt/audio-imperia-chorus](https://github.com/kenneth-bhatt/audio-imperia-chorus) 205★ Audio Imperia Chorus; vocal ensemble sample library for Windows desktop; multi-…
+- [juzhang1999/ai-image-enlarger-pro](https://github.com/juzhang1999/ai-image-enlarger-pro) 199★ For photographers and designers, Ai Image Enlarger Pro is the Windows app that …
+- [richardyildirim/rpg-maker-unite](https://github.com/richardyildirim/rpg-maker-unite) 199★ For RPG designers building tile-based games, Rpg Maker Unite is the Windows edi…
+- [ForgeKernelGit477/native-instruments-komplete-15-ultimate-collectors-edition](https://github.com/ForgeKernelGit477/native-instruments-komplete-15-ultimate-collectors-edition) 197★ For composers and sound designers, Komplete 15 Ultimate Collectors Edition bund…
+
+</details>
+
+<details><summary><b>rob</b>: 13 repos, 1.3k stars</summary>
+
+- [NightingaleCram/robrun-private-tool-mod](https://github.com/NightingaleCram/robrun-private-tool-mod) 205★ Rob Run PRIVATE Cheat 2026 — Silent Aim, Loot ESP, Instant Money, Fly Speed. Pr…
+- [Blockdescreate/rob-run-ghost-mode](https://github.com/Blockdescreate/rob-run-ghost-mode) 176★ Rob Run Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Money Cheat, Speed Hack…
+- [coseribiwry6/ROB-RUN-Krolik-Internal](https://github.com/coseribiwry6/ROB-RUN-Krolik-Internal) 176★ Krolik Internal — ROB RUN internal cheat. Aimbot, Player ESP, CHAMS, Loot ESP, …
+- [alidmahbub/rob-run-mod-trainer](https://github.com/alidmahbub/rob-run-mod-trainer) 109★ Rob Run Mod Trainer outlines loot through walls and tags heist objects.
+- [DaemonSoldier/rob-run-pl-mod-menu](https://github.com/DaemonSoldier/rob-run-pl-mod-menu) 106★ Rob Run Cheat 2026 — Aimbot, ESP, Wallhack, Triggerbot, Nieskończona kasa, Spee…
+
+</details>
+
+<details><summary><b>gpt-6.3</b>: 9 repos, 3.1k stars</summary>
+
+- [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) 1.2k★ Two paths in one repo: learn quant trading from zero, or trade now with a team …
+- [flowith-ai/awesome-gpt-6.3-astra](https://github.com/flowith-ai/awesome-gpt-6.3-astra) 706★ 2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how the…
+- [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) 363★ The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alon…
+- [w1379/Edinburgh-Through-the-Lens](https://github.com/w1379/Edinburgh-Through-the-Lens) 291★ 用 GPT-6.3 Astra、Codex 和 Blender 重建雨后的爱丁堡老城。从韦弗利桥到皇家一英里，包含 14 幅街景静帧、44 秒短片及两处 36…
+- [maxdeg0/awesome-astra-trading](https://github.com/maxdeg0/awesome-astra-trading) 233★ Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runn…
 
 </details>
 <!-- starwave:end -->
