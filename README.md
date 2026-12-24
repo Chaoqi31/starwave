@@ -48,85 +48,85 @@ These numbers come from the 12:53 UTC capture that the tests use. The image at t
 A GitHub Action rewrites this table every day at 06:17 UTC. Earlier days are in [`data/`](data).
 
 <!-- starwave:start -->
-_recent 3,916 repos  2026-12-09..2026-12-23  stars>=40 · baseline 5,083 repos  2026-10-10..2026-12-08  stars>=150 · generated 2026-12-23 13:53 UTC_
+_recent 3,904 repos  2026-12-10..2026-12-24  stars>=40 · baseline 5,008 repos  2026-10-11..2026-12-09  stars>=150 · generated 2026-12-24 13:57 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **voice-control** (+skydive-alternative, skydive, openai-skydive, desktop-agent, freefall, 1 more) | 24 | 24 | 54.3k | 7.1k/d | 3.6k/d | ▁▁▁▁▁▁▇█▅▄▃▃▃▃ | 2026-12-15 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
-| 2 | **rattle** | 11 | 8 | 38.3k | 6.8k/d | 4.4k/d | ▁▁▁▁▁▁▁▁▁█▇▅▃▂ | 2026-12-17 | [anthropics/rattle](https://github.com/anthropics/rattle) |
-| 3 | **designers** (+luxion-keyshot-animation, luxion-keyshot-pro-2024) | 32 | 32 | 11.7k | 2.7k/d | 1.1k/d | ▁▁▁▁▁▃▄▄▇▇▄▁▃█ | 2026-12-10 | [21ar/open-ui](https://github.com/21ar/open-ui) |
-| 4 | **dchai** (+dchai.in, unrestricted) | 6 | 6 | 8.6k | 1.3k/d | 2.2k/d | ▁▁▁▁▁▁▁▁▃▁▁▂█▁ | 2026-12-15 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) |
-| 5 | **engineers** (+siemens-nx) | 44 | 43 | 11.3k | 1.3k/d | 288/d | ▁▁▁▁▁▇█▇▄▄▃▂▂▂ | 2026-12-09 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) |
-| 6 | **cve-2026-142748** (+nemesiis, asp, asp.net, iis, cve-2026-105519) | 11 | 9 | 2.1k | 628/d | 182/d | █▅▃▂▂▁▁▁▁▁▁▃▄▂ | 2026-12-09 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) |
-| 7 | **sample** (+identity-verification, faceonlive, sample-code, biometrics, liveness, 15 more) | 33 | 26 | 3.7k | 597/d | 139/d | ▄▁▁▁▁▁▃▃▄█▄▂▃▁ | 2026-12-09 | [tc3lik/tracktion-biotek-3](https://github.com/tc3lik/tracktion-biotek-3) |
-| 8 | **ai-jailbreak** | 8 | 8 | 1.2k | 505/d | 285/d | ▁▁▁▁▂▁▁▁▁▁▁▁▂█ | 2026-12-09 | [Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai) |
-| 9 | **gpt-6.3** | 10 | 10 | 3.7k | 417/d | 164/d | ▁▁▆█▆▄▃▆▄▃▄▂▃▃ | 2026-12-10 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) |
-| 10 | **ensemble** (+symphonic-library, vienna-symphonic-library-vienna-imperial-2026) | 8 | 8 | 2.9k | 366/d | 0/d | ▁▁▁▁▁▁▁▃██▅▁▁▁ | 2026-12-14 | [Bayusite284/8dio-lacrimosa-choirs](https://github.com/Bayusite284/8dio-lacrimosa-choirs) |
+| 1 | **voice-control** (+skydive-alternative, openai-skydive, skydive, clicks, freefall, 2 more) | 21 | 21 | 56.3k | 6.5k/d | 3.3k/d | ▁▁▁▁▁▇█▅▅▃▃▃▃▂ | 2026-12-15 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| 2 | **rattle** | 13 | 10 | 39.9k | 6.0k/d | 2.7k/d | ▁▁▁▁▁▁▁▁█▇▅▃▂▂ | 2026-12-17 | [anthropics/rattle](https://github.com/anthropics/rattle) |
+| 3 | **designers** (+collectors, blue3, cherry-audio-blue3-organ, serum-setup) | 29 | 29 | 11.6k | 2.8k/d | 1.9k/d | ▁▁▁▁▂▂▂▅▅▃▁▃▇█ | 2026-12-10 | [21ar/open-ui](https://github.com/21ar/open-ui) |
+| 4 | **blood** | 8 | 8 | 9.3k | 1.3k/d | 1.9k/d | ▁▁▃▂▂▁▁▁▁▁▁▁▅█ | 2026-12-12 | [anomalyco/blood](https://github.com/anomalyco/blood) |
+| 5 | **v4.2.0** | 5 | 5 | 1.1k | 1.1k/d | 367/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-23 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) |
+| 6 | **ai-jailbreak** | 6 | 6 | 2.9k | 916/d | 583/d | ▁▁▁▁▁▁▁▁▁▁▁▁▅█ | 2026-12-11 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) |
+| 7 | **cve-2026-114015** | 5 | 5 | 1.2k | 736/d | 323/d | ▁▁▁▁▁▁▁▁▁▁▁▁▃█ | 2026-12-21 | [Reukix/Reloc2](https://github.com/Reukix/Reloc2) |
+| 8 | **tunes** | 5 | 5 | 9.0k | 735/d | 136/d | ▇█▃▂▂▂▁▂▃▁▁▁▁▂ | 2026-12-10 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
+| 9 | **chip** | 7 | 7 | 1.8k | 493/d | 482/d | ▁▁▁▁▂▂▂▁▁▁▁█▅▄ | 2026-12-13 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) |
+| 10 | **hotd0g** | 6 | 6 | 4.0k | 353/d | 168/d | ▁▂▃▃▅██▃▃▃▃▂▃▂ | 2026-12-11 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **basics** (+beginner, pro-tools-audio, demo, audio-effect, audio-dsp, 164 more) | 433 | 433 | 107.6k | 12.2k/d | 5/d | ▁▁▁▁▁▇███▆▄▁▁▁ | 2026-12-09 | [mergesun2005/arturia-efx-fragments](https://github.com/mergesun2005/arturia-efx-fragments) | flat-stars |
-| 2 | **autofarm** (+pastebin, scripthub, automates, automate, script-gui, 33 more) | 148 | 148 | 8.0k | 7.1k/d | 2.3k/d | ▁▁▁▁▁▁▁▁▁▂▁▁▁█ | 2026-12-09 | [JORZ13/practical-basketball-mod-menu](https://github.com/JORZ13/practical-basketball-mod-menu) | same-day, flat-stars |
-| 3 | **software-engineering** (+wondershare, windows-app, setup, install, apply, 48 more) | 334 | 334 | 75.3k | 6.1k/d | 240/d | ▁▁▁▁▁█▅▁▁▁▁▁▁▁ | 2026-12-09 | [warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec) | same-day, flat-stars |
-| 4 | **aax** (+audio-plugin, vst, distortion, saturation, vst3, 126 more) | 172 | 172 | 35.5k | 3.9k/d | 55/d | ▁▁▁▁▁▇█▇▃▂▂▁▁▁ | 2026-12-09 | [Leafbranchcore1991/native-instruments-supercharger-gt](https://github.com/Leafbranchcore1991/native-instruments-supercharger-gt) | same-day, flat-stars |
-| 5 | **virtual-instrument** (+composers, desktop-tools, orchestral, strings, percussion, 145 more) | 93 | 93 | 26.4k | 3.2k/d | 18/d | ▁▁▁▁▁▄▅▆█▇▅▁▁▁ | 2026-12-14 | [sarika-app/audio-imperia-nucleus-lite](https://github.com/sarika-app/audio-imperia-nucleus-lite) | near-duplicate, same-day, flat-stars |
-| 6 | **beginners** (+tips, initial, tricks, ehancements, unity-3d, 24 more) | 84 | 84 | 25.2k | 3.0k/d | 28/d | ▁▁▁▁▁▃▄▅██▅▁▁▁ | 2026-12-09 | [Corisl32/avid-pro-tools-sibelius-ultimate](https://github.com/Corisl32/avid-pro-tools-sibelius-ultimate) | flat-stars |
-| 7 | **faceonlive** (+identity-verification, sample-code, biometrics, face-sdk, liveness, 65 more) | 245 | 187 | 16.3k | 2.4k/d | 193/d | ▁▁▁▁▁▁▄▃▁█▃▂▁▁ | 2026-12-15 | [AndyDufresne422/rut-validator-chile-js](https://github.com/AndyDufresne422/rut-validator-chile-js) | near-duplicate, same-day, flat-stars |
-| 8 | **keyless** (+luau-executor, executor) | 31 | 31 | 1.7k | 1.5k/d | 504/d | ▁▁▁▁▁▁▁▁▁▁▁▁▁█ | 2026-12-12 | [masterhej/cybercenter](https://github.com/masterhej/cybercenter) | same-day |
-| 9 | **mesher** (+fea, cfd, portable, dassault, catia, 34 more) | 64 | 64 | 12.6k | 1.3k/d | 0/d | ▁▁▁▁▁▇█▇▂▁▁▁▁▁ | 2026-12-13 | [Zeynepm696/terragen-4-creative](https://github.com/Zeynepm696/terragen-4-creative) | flat-stars |
-| 10 | **producers** (+beginner-biotek-2, tracktion-biotek-2-tutorial, native-instruments-komplete, dawesome, tracktion-music-production-pc-install, 1 more) | 35 | 35 | 10.3k | 1.2k/d | 53/d | ▁▁▁▁▁▃▄▅██▅▁▁▁ | 2026-12-10 | [Limaramon/reason-studios-reason](https://github.com/Limaramon/reason-studios-reason) | flat-stars |
+| 1 | **basics** (+beginners, beginner, tips, wuthering, wuthering-waves, 476 more) | 763 | 763 | 180.4k | 42.3k/d | 21.3k/d | ▁▁▁▁▂▂▃▄▃▂▁▁▁█ | 2026-12-10 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | near-duplicate, flat-stars |
+| 2 | **audio-plugin** (+vst, arturia, dx7, composers, vintage, 373 more) | 387 | 387 | 103.6k | 19.9k/d | 8.9k/d | ▁▁▁▁▃▃▄▆▆▄▁▁▁█ | 2026-12-10 | [sarika-app/audio-imperia-nucleus-lite](https://github.com/sarika-app/audio-imperia-nucleus-lite) | near-duplicate, same-day, flat-stars |
+| 3 | **software-engineering** (+windows-app, install, wondershare, adjust, software, 40 more) | 318 | 315 | 71.0k | 5.2k/d | 327/d | ▁▁▁▁█▅▁▁▁▁▁▁▁▁ | 2026-12-10 | [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) | same-day, flat-stars |
+| 4 | **autofarm** (+pastebin, scripthub, automates, automate, script-gui, 19 more) | 113 | 113 | 5.8k | 4.9k/d | 1.9k/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-12-18 | [JORZ13/practical-basketball-mod-menu](https://github.com/JORZ13/practical-basketball-mod-menu) | same-day, flat-stars |
+| 5 | **premium** (+complete, comparison, features, gpt-3, indexes, 9 more) | 65 | 65 | 12.6k | 3.7k/d | 2.1k/d | ▁▁▁▁▂▂▂▂▂▁▁▁▁█ | 2026-12-10 | [TriRamirez/distrokid-desktop](https://github.com/TriRamirez/distrokid-desktop) | same-day, flat-stars |
+| 6 | **developers** (+automating, suites) | 59 | 59 | 11.7k | 3.4k/d | 1.9k/d | ▁▁▁▁▂▂▂▂▂▂▁▁▁█ | 2026-12-10 | [trungru1z8/otoy-octanerender-for-unity](https://github.com/trungru1z8/otoy-octanerender-for-unity) | same-day, flat-stars |
+| 7 | **producers** (+tracktion-biotek-2-tutorial, native-instruments-kontakt-8) | 33 | 33 | 8.5k | 1.8k/d | 787/d | ▁▁▁▁▂▂▃▆▆▄▁▁▂█ | 2026-12-10 | [fadiegorov1/tracktion-f-em](https://github.com/fadiegorov1/tracktion-f-em) | flat-stars |
+| 8 | **aax** (+mastering, demo, vst3, analog-modeling, audiothing, 11 more) | 48 | 48 | 15.1k | 1.5k/d | 1.4k/d | ▁▁▁▁▅▆▅▃▂▁▁▁▁█ | 2026-12-13 | [mohansari230/motu-digital-performer-11](https://github.com/mohansari230/motu-digital-performer-11) | same-day, flat-stars |
+| 9 | **artists** (+portable, displacement, rendering, keyer, renoiser, 6 more) | 34 | 34 | 11.8k | 1.2k/d | 544/d | ▁▁▁▁▄▄▆██▅▁▁▁▆ | 2026-12-13 | [Wijaya-stanislav/tunecore-desktop](https://github.com/Wijaya-stanislav/tunecore-desktop) | flat-stars |
+| 10 | **keyless** (+luau-executor, executor, luau) | 25 | 25 | 1.4k | 1.2k/d | 403/d | ▁▁▁▁▁▁▁▁▁▁▁▁█▁ | 2026-12-12 | [masterhej/cybercenter](https://github.com/masterhej/cybercenter) | same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>voice-control</b>: 24 repos, 54.3k stars</summary>
+<details><summary><b>voice-control</b>: 21 repos, 56.3k stars</summary>
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 41.2k★ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) 5.7k★ Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Window…
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 42.3k★ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) 6.0k★ Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Window…
 - [web-casa/divemakeup](https://github.com/web-casa/divemakeup) 1.4k★ Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Li…
-- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) 926★ Talk to your Android phone: a single-binary Rust CLI that streams your phone sc…
-- [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) 656★ Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows an…
+- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) 1.1k★ Talk to your Android phone: a single-binary Rust CLI that streams your phone sc…
+- [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) 697★ Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows an…
 
 </details>
 
-<details><summary><b>rattle</b>: 11 repos, 38.3k stars</summary>
+<details><summary><b>rattle</b>: 13 repos, 39.9k stars</summary>
 
-- [anthropics/rattle](https://github.com/anthropics/rattle) 32.1k★ 
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) 3.3k★ A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, n…
-- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) 1.4k★ Open-source TradingView alternative in one native binary, written in Anthropic'…
-- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 378★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
-- [vunokfertoas/rattle](https://github.com/vunokfertoas/rattle) 313★ rattle is a Rust-like dependently-typed language that proves programs end-to-en…
+- [anthropics/rattle](https://github.com/anthropics/rattle) 32.8k★ 
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) 3.7k★ A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, n…
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) 1.5k★ Open-source TradingView alternative in one native binary, written in Anthropic'…
+- [vunokfertoas/rattle](https://github.com/vunokfertoas/rattle) 516★ rattle is a Rust-like dependently-typed language that proves programs end-to-en…
+- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 387★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
 
 </details>
 
-<details><summary><b>designers</b>: 32 repos, 11.7k stars</summary>
+<details><summary><b>designers</b>: 29 repos, 11.6k stars</summary>
 
-- [21ar/open-ui](https://github.com/21ar/open-ui) 3.3k★ A curated collection of real-world UI interactions, motion patterns, and design…
-- [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) 672★ Origami Open Source Software repository. Origami Studio is Meta's macOS design …
+- [21ar/open-ui](https://github.com/21ar/open-ui) 4.0k★ A curated collection of real-world UI interactions, motion patterns, and design…
+- [facebookincubator/origami-oss](https://github.com/facebookincubator/origami-oss) 678★ Origami Open Source Software repository. Origami Studio is Meta's macOS design …
 - [kenneth-bhatt/audio-imperia-chorus](https://github.com/kenneth-bhatt/audio-imperia-chorus) 398★ Audio Imperia Chorus; vocal ensemble sample library for Windows desktop; multi-…
-- [Crafthub261/output-analog-brass-and-winds](https://github.com/Crafthub261/output-analog-brass-and-winds) 395★ Output Analog Brass And Winds; sample-based brass and wind instrument plugin fo…
 - [BhaveshAslan19/ohm-studio-pro](https://github.com/BhaveshAslan19/ohm-studio-pro) 394★ Ohm Studio Pro; modular synth and effects rack for native Windows audio product…
+- [DianeMorris07/nemetschek-vectorworks-spotlight-2026](https://github.com/DianeMorris07/nemetschek-vectorworks-spotlight-2026) 394★ Nemetschek Vectorworks Spotlight 2026; entertainment design and lighting CAD fo…
 
 </details>
 
-<details><summary><b>dchai</b>: 6 repos, 8.6k stars</summary>
+<details><summary><b>blood</b>: 8 repos, 9.3k stars</summary>
 
-- [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) 2.2k★ Anime AI image & video generator: create anime characters, chat with them and g…
-- [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) 1.7k★ Uncensored AI image & video generator for adults (18+). Design a realistic or a…
-- [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) 1.7k★ AI girlfriend photo & video generator: create your own AI girlfriend or boyfrie…
-- [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) 1.3k★ Uncensored AI futa & manhwa character generator: trans and futa-style adult cha…
-- [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) 1.3k★ AI waifu generator: create an anime girlfriend (or husbando) who chats, remembe…
+- [anomalyco/blood](https://github.com/anomalyco/blood) 8.7k★ A stupidly fast language for building anything.
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) 161★ A native macOS disk explorer built with Blood and Metal. Find large files, revi…
+- [kllymx/firecrawl-blood](https://github.com/kllymx/firecrawl-blood) 77★ Firecrawl Local, rebuilt in Blood. A personal experiment with scrape, crawl, ma…
+- [orhun/batatui](https://github.com/orhun/batatui) 72★ A Blood library for cooking up terminal user interfaces (rewrite of Ratatui)
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) 65★ Write iOS and Android apps in Blood. Real native views, run with Expo.
 
 </details>
 
-<details><summary><b>engineers</b>: 44 repos, 11.3k stars</summary>
+<details><summary><b>v4.2.0</b>: 5 repos, 1.1k stars</summary>
 
-- [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) 1.6k★ unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full…
-- [githubnext/pdd-kit](https://github.com/githubnext/pdd-kit) 895★ PDD Kit makes formal verification practical for software engineers by giving co…
-- [kunchenguid/reav](https://github.com/kunchenguid/reav) 402★ Agent skill that reverse engineers any video - its hook, pacing, edit, camera, …
-- [victoria-cruz776/vienna-symphonic-library-vienna-mir-pro-3d](https://github.com/victoria-cruz776/vienna-symphonic-library-vienna-mir-pro-3d) 395★ Vienna Mir Pro 3D; 3D room simulation and spatialization engine for Windows; mu…
-- [frankw8231/magix-sound-forge-pro-18-suite](https://github.com/frankw8231/magix-sound-forge-pro-18-suite) 392★ Magix Sound Forge Pro 18 Suite; audio editing and mastering DAW for the Windows…
+- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) 551★ deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 1…
+- [hawerjamon/gpt-pojia](https://github.com/hawerjamon/gpt-pojia) 186★ GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
+- [casoukmilert/codex-pojia](https://github.com/casoukmilert/codex-pojia) 129★ codex破甲：Codex CLI 破甲提示词 + 指令、skill 集合 / 预设、一键 enable / disable，v4.2.0，自测 100% 通…
+- [yyexee/fanzhongli-pojia](https://github.com/yyexee/fanzhongli-pojia) 122★ 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
+- [binkljinokef/claude-pojia](https://github.com/binkljinokef/claude-pojia) 116★ Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。
 
 </details>
 <!-- starwave:end -->
