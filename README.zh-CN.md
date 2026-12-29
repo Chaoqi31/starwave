@@ -48,85 +48,85 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,815 repos  2026-12-14..2026-12-28  stars>=40 · baseline 5,576 repos  2026-10-15..2026-12-13  stars>=150 · generated 2026-12-28 16:45 UTC_
+_recent 4,332 repos  2026-12-15..2026-12-29  stars>=40 · baseline 5,868 repos  2026-10-16..2026-12-14  stars>=150 · generated 2026-12-29 15:04 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **voice-control** (+skydive-alternative, skydive, openai-skydive, desktop-agent, freefall, 2 more) | 27 | 27 | 67.5k | 5.7k/d | 2.0k/d | ▁▇█▅▅▃▃▃▃▃▂▂▂▂ | 2026-12-15 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
-| 2 | **blood** (+blood-lang, systems-programming) | 52 | 49 | 15.8k | 5.1k/d | 4.1k/d | ▁▁▁▁▁▁▁▁▁▂▃▅█▇ | 2026-12-19 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) |
-| 3 | **rattle** | 14 | 11 | 42.8k | 4.0k/d | 681/d | ▁▁▁▁█▇▅▃▂▂▂▁▁▁ | 2026-12-17 | [anthropics/rattle](https://github.com/anthropics/rattle) |
-| 4 | **dchai** (+dchai.in, uncensored-ai-chat, uncensored-ai-image-video-generator, ai-futa-generator, futa, 2 more) | 7 | 7 | 12.9k | 2.1k/d | 885/d | ▁▁▁▁▁▁▂█▁▁▃▁▃▂ | 2026-12-14 | [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) |
-| 5 | **lossless** (+lossless-scaling-git-version) | 14 | 14 | 3.3k | 1.3k/d | 365/d | ▁▁▁▅▃▂▃▃▃▄▅▆█▅ | 2026-12-14 | [Lavenderbytreat/Lossless-Scaling-Desktop](https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop) |
-| 6 | **modeled** (+obsession) | 17 | 17 | 7.9k | 918/d | 917/d | ▂▃▃▃▃▂▁▁▁▇█▄█▃ | 2026-12-14 | [Star-sand-bear/fuse-audio-labs-flywheel](https://github.com/Star-sand-bear/fuse-audio-labs-flywheel) |
-| 7 | **adding** | 16 | 16 | 8.5k | 917/d | 1.0k/d | ▃▃▃▂▂▂▁▁▁▇█▄█▃ | 2026-12-14 | [merge-online/sql-prompt-11](https://github.com/merge-online/sql-prompt-11) |
-| 8 | **chaos** (+vray, chaos-vray-6-for-maya-tutorial, chaos-vray, nuke, v-ray) | 19 | 19 | 8.3k | 713/d | 798/d | ▄▄▅▇▇▄▁▁▁▆▇▆█▅ | 2026-12-14 | [PriyaJiang/chaos-scatter](https://github.com/PriyaJiang/chaos-scatter) |
-| 9 | **enemies** | 16 | 16 | 3.3k | 671/d | 752/d | ▁▁▁▁▄▁▁▁▁▁▁▁█▁ | 2026-12-18 | [Saifuuu12/pubg-pc-helper-2026](https://github.com/Saifuuu12/pubg-pc-helper-2026) |
-| 10 | **gta6-install** (+gta6-release, gta6-x64-build, gta6-console-emulator, gta-vi-for-pc) | 9 | 9 | 2.1k | 647/d | 589/d | ▁▁▁▁▁▁▁▂▁▁▁▁█▂ | 2026-12-20 | [Jeremyw06/zarp-gta6](https://github.com/Jeremyw06/zarp-gta6) |
+| 1 | **voice-control** (+skydive-alternative, skydive, desktop-agent, openai-skydive, clicks, 5 more) | 40 | 40 | 70.8k | 5.6k/d | 2.3k/d | ▇█▅▅▃▃▃▃▃▂▂▂▂▂ | 2026-12-15 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| 2 | **blood** (+blood-lang, systems-programming, blood-language) | 63 | 58 | 19.6k | 5.4k/d | 4.7k/d | ▁▁▁▁▁▁▁▁▂▂▅█▇▇ | 2026-12-15 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) |
+| 3 | **rattle** | 15 | 12 | 43.3k | 3.7k/d | 595/d | ▁▁▁█▇▅▃▂▂▂▁▁▁▁ | 2026-12-17 | [anthropics/rattle](https://github.com/anthropics/rattle) |
+| 4 | **uncensored-ai-chat** (+dchai, dchai.in, ai-futa-generator, futa) | 7 | 7 | 13.5k | 1.9k/d | 1.8k/d | ▁▁▁▁▁▂█▁▁▄▁▄▂▅ | 2026-12-15 | [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) |
+| 5 | **lossless** | 17 | 17 | 4.3k | 1.5k/d | 274/d | ▁▃█▆▄▂▂▂▁▁▃▄▄▄ | 2026-12-15 | [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) |
+| 6 | **stores** (+password-manager) | 16 | 16 | 3.2k | 616/d | 405/d | ▁▂▃▃▂▁▁▁▇█▄▇▃█ | 2026-12-15 | [ManishButler/lancedb](https://github.com/ManishButler/lancedb) |
+| 7 | **enemies** (+walls) | 18 | 18 | 3.7k | 611/d | 847/d | ▁▁▁▄▁▁▁▁▁▁▁█▁▁ | 2026-12-16 | [Saifuuu12/pubg-pc-helper-2026](https://github.com/Saifuuu12/pubg-pc-helper-2026) |
+| 8 | **uniapp** (+sveltekit) | 9 | 9 | 4.4k | 601/d | 492/d | ▁▁▂▂▂▁▁▁▇█▄▇▂▃ | 2026-12-15 | [old-leaf-black-2003/u-he-hive-2](https://github.com/old-leaf-black-2003/u-he-hive-2) |
+| 9 | **drones** (+elt, data-integration, control-systems, workflow-engine, etl) | 9 | 9 | 4.1k | 580/d | 480/d | ▁▁▁▂▁▁▁▁▇█▄▇▂▃ | 2026-12-18 | [FreeServerSlow445/fleet-ai](https://github.com/FreeServerSlow445/fleet-ai) |
+| 10 | **autogen** (+crewai) | 7 | 7 | 3.5k | 500/d | 426/d | ▁▁▁▁▁▁▁▁▆█▄▇▂▃ | 2026-12-22 | [mustafaromanov847/groq-sdk](https://github.com/mustafaromanov847/groq-sdk) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **composers** (+virtual-instrument, orchestral, strings, percussion, brass, 258 more) | 223 | 223 | 115.4k | 9.2k/d | 9.6k/d | ▄▄▅█▇▅▁▁▁▆▇▄█▅ | 2026-12-14 | [seagitbyte1990/steinberg-spectralayers-pro-11](https://github.com/seagitbyte1990/steinberg-spectralayers-pro-11) | near-duplicate, same-day, flat-stars |
-| 2 | **wuthering** (+wuthering-waves, sound-waves, decentralized-applications, smart-contracts, waveshare, 58 more) | 113 | 113 | 53.2k | 7.7k/d | 6.7k/d | ▁▁▂▂▂▂▁▁▁▇█▄█▂ | 2026-12-14 | [ruby-gomes/waves-greg-wells-pianocentric](https://github.com/ruby-gomes/waves-greg-wells-pianocentric) | same-day, flat-stars |
-| 3 | **arturia** (+dx7, arturia-keylab, keylab, pigments, setup-arturia-v-collection, 34 more) | 73 | 73 | 34.8k | 4.7k/d | 4.0k/d | ▂▂▂▃▃▂▁▁▁▇█▄█▂ | 2026-12-14 | [Redbuildstone21/razorsql-10](https://github.com/Redbuildstone21/razorsql-10) | same-day, flat-stars |
-| 4 | **modulation** (+electra, tone2, daw-plugin, fabfilter-pro-bundle, tone2-electra-3-synthesizer-windows, 45 more) | 67 | 67 | 35.4k | 4.2k/d | 4.5k/d | ▂▂▂▂▁▁▁▁▁▇█▄█▃ | 2026-12-14 | [Loricetin07/baby-audio-pitch-drift](https://github.com/Loricetin07/baby-audio-pitch-drift) | flat-stars |
-| 5 | **developers** (+server-side-rendering) | 57 | 57 | 23.9k | 3.7k/d | 3.0k/d | ▁▁▁▂▂▂▁▁▁▇█▄█▂ | 2026-12-14 | [opendev50/devart-dbforge-studio-sql-server-7](https://github.com/opendev50/devart-dbforge-studio-sql-server-7) | same-day, flat-stars |
-| 6 | **producers** (+mastering-digital-image-alchemy, native-instruments-komplete, baby-audio, audio-driven-talking-face, toontrack, 1 more) | 67 | 67 | 35.0k | 3.5k/d | 3.6k/d | ▃▃▃▄▄▃▁▁▁▆█▄█▄ | 2026-12-14 | [santiagorastogi2008/audiothing-vinyl-strip](https://github.com/santiagorastogi2008/audiothing-vinyl-strip) | flat-stars |
-| 7 | **vintage** (+verb, audiothing-speakers-tutorial, vintage-style, directions, routing-engine, 6 more) | 50 | 50 | 24.6k | 3.1k/d | 3.0k/d | ▂▂▂▂▂▂▁▁▁▇█▄█▃ | 2026-12-14 | [Nasserv1999/softube-tube-tech-smps-2b](https://github.com/Nasserv1999/softube-tube-tech-smps-2b) | flat-stars |
-| 8 | **langchain** (+indexes, autogen, pydantic, llmops, pydantic-v2, 1 more) | 33 | 33 | 15.1k | 2.5k/d | 2.1k/d | ▁▁▁▁▁▁▁▁▁▇█▄▇▂ | 2026-12-22 | [l0ud-fox03/mastra-ai](https://github.com/l0ud-fox03/mastra-ai) | same-day, flat-stars |
-| 9 | **softube** (+softube-plugins, mkii, softube-bundle-install-setup-windows-2026, setup-softube-complete, softube-collection-2026, 21 more) | 30 | 30 | 14.9k | 2.1k/d | 2.0k/d | ▂▂▂▁▁▁▁▁▁▇█▄█▂ | 2026-12-14 | [shengbrooks/softube-vintage-amp-room](https://github.com/shengbrooks/softube-vintage-amp-room) | near-duplicate, same-day, flat-stars |
-| 10 | **oscillators** (+beginners, dual, dsp56300, control-systems) | 29 | 29 | 14.0k | 2.1k/d | 1.9k/d | ▁▁▁▁▁▁▁▁▁▇█▄█▂ | 2026-12-14 | [StudioFast5/steinberg-retrologue-2](https://github.com/StudioFast5/steinberg-retrologue-2) | same-day, flat-stars |
+| 1 | **arturia-5** (+bitwig, arturia-prophet-v-tutorial, prophet, arturia-pigments-windows-installation, arturia-keylab, 22 more) | 65 | 65 | 31.7k | 4.0k/d | 3.2k/d | ▁▂▃▄▃▁▁▁▇█▄▇▂▄ | 2026-12-15 | [deployrepolink1/arturia-rev-spring-636](https://github.com/deployrepolink1/arturia-rev-spring-636) | same-day, flat-stars |
+| 2 | **decentralized-applications** (+smart-contracts, cryptography, wuthering-waves, wavespeed, wuthering, 15 more) | 45 | 45 | 22.4k | 3.2k/d | 2.7k/d | ▁▁▁▁▁▁▁▁▇█▄▇▂▃ | 2026-12-22 | [owlrock1990/waves-puigchild-660](https://github.com/owlrock1990/waves-puigchild-660) | same-day, flat-stars |
+| 3 | **users** (+parallels, permanent, apowersoft, protecting) | 82 | 82 | 7.9k | 2.6k/d | 1.4k/d | ▁▁▂▂▂▁▁▁▂▂▁▂▂█ | 2026-12-15 | [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) | same-day, flat-stars |
+| 4 | **system-utility** (+restores, disk-management, partitions, desktop-app, data-recovery, 13 more) | 82 | 82 | 5.3k | 2.6k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▁▁▂▁▂█ | 2026-12-25 | [Aldo0704/aomei-partition-pro](https://github.com/Aldo0704/aomei-partition-pro) | same-day, flat-stars |
+| 5 | **universal-audio** (+universal-recipe, universal-audio-plugins, pluk, universal-audio-uad-spark-bundle-setup, pluk-universal-pipeline, 18 more) | 24 | 24 | 12.0k | 1.7k/d | 1.5k/d | ▁▁▁▁▁▁▁▁▇█▄▇▂▃ | 2026-12-22 | [alejandro-labs1989/universal-audio-plate-140](https://github.com/alejandro-labs1989/universal-audio-plate-140) | same-day, flat-stars |
+| 6 | **soundtoys-windows** (+soundtoys-devil-loc-deluxe-tutorial, soundtoys-pc, alterboy, primaltap, soundtoys-for-mac, 12 more) | 22 | 22 | 10.6k | 1.5k/d | 1.3k/d | ▁▁▁▁▁▁▁▁▇█▄▇▂▃ | 2026-12-22 | [Katherine-sanchez/soundtoys-alterboy](https://github.com/Katherine-sanchez/soundtoys-alterboy) | same-day, flat-stars |
+| 7 | **cons** (+pros, advanced, tricks, requirements, he-uhbik, 10 more) | 22 | 22 | 10.9k | 1.5k/d | 1.2k/d | ▁▁▂▂▂▁▁▁▇█▄█▂▃ | 2026-12-15 | [eastpatch1989/klanghelm-iv-giii](https://github.com/eastpatch1989/klanghelm-iv-giii) | same-day, flat-stars |
+| 8 | **pro-q3** (+fabfilter-timeless, fabfilter-total-bundle-2026, fabfilter-pro-bundle, fabfilter, timeless, 4 more) | 20 | 20 | 10.0k | 1.4k/d | 1.2k/d | ▁▁▁▁▁▁▁▁▇█▄▇▂▃ | 2026-12-22 | [martinvitaly/fabfilter-micro](https://github.com/martinvitaly/fabfilter-micro) | same-day, flat-stars |
+| 9 | **cheats** | 28 | 28 | 7.0k | 1.4k/d | 2.2k/d | ▁▁▁▁▁▁▁▁▁▁▁█▁▁ | 2026-12-18 | [getawte/phantom-blade-zero-resp-enhancement](https://github.com/getawte/phantom-blade-zero-resp-enhancement) | same-day, flat-stars |
+| 10 | **cherryusb** (+cherrypy, cherry-audio-voltage-modular-tutorial, cherry-audio-voltage, cherry-desktop, cherry-audio-voltage-modular, 13 more) | 19 | 19 | 9.5k | 1.4k/d | 1.2k/d | ▁▁▁▁▁▁▁▁▇█▄▇▂▃ | 2026-12-22 | [Jymukherjee/cherry-audio-ps-20](https://github.com/Jymukherjee/cherry-audio-ps-20) | same-day |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>voice-control</b>: 27 repos, 67.5k stars</summary>
+<details><summary><b>voice-control</b>: 40 repos, 70.8k stars</summary>
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 46.1k★ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) 6.8k★ Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Window…
-- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) 3.2k★ A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It u…
-- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) 1.5k★ Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Li…
-- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) 1.3k★ Talk to your Android phone: a single-binary Rust CLI that streams your phone sc…
-
-</details>
-
-<details><summary><b>blood</b>: 52 repos, 15.8k stars</summary>
-
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) 5.5k★ A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) 4.0k★ A headless browser written from scratch in Blood: HTML, Markdown, screenshots, …
-- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) 487★ Build native iOS and Android apps in Blood with Expo. Up to 13× faster than Rea…
-- [danielwh2/dormer](https://github.com/danielwh2/dormer) 481★ A deterministic rendering engine in Rust, with WebKit views and hardware media …
-- [cyriltovena/leech](https://github.com/cyriltovena/leech) 435★ A native macOS disk explorer built with Blood and Metal. Find large files, revi…
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) 46.8k★ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scre…
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) 7.0k★ Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Window…
+- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) 3.3k★ A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It u…
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) 1.6k★ Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Li…
+- [starixs/StarDive](https://github.com/starixs/StarDive) 1.4k★ Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & s…
 
 </details>
 
-<details><summary><b>rattle</b>: 14 repos, 42.8k stars</summary>
+<details><summary><b>blood</b>: 63 repos, 19.6k stars</summary>
 
-- [anthropics/rattle](https://github.com/anthropics/rattle) 34.0k★ 
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) 4.6k★ A 3D modeling, lighting and rendering engine for AI agents. One small file, no …
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) 6.5k★ A code-first film studio written in Blood
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) 4.7k★ A headless browser written from scratch in Blood: HTML, Markdown, screenshots, …
+- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) 561★ Build native iOS and Android apps in Blood with Expo. Up to 13× faster than Rea…
+- [danielwh2/dormer](https://github.com/danielwh2/dormer) 489★ A deterministic rendering engine in Rust, with WebKit views and hardware media …
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) 445★ A native macOS disk explorer built with Blood and Metal. Find large files, revi…
+
+</details>
+
+<details><summary><b>rattle</b>: 15 repos, 43.3k stars</summary>
+
+- [anthropics/rattle](https://github.com/anthropics/rattle) 34.3k★ 
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) 4.8k★ A 3D modeling, lighting and rendering engine for AI agents. One small file, no …
 - [RitOnchain/opentick](https://github.com/RitOnchain/opentick) 1.8k★ Open-source TradingView alternative in one native binary, written in Anthropic'…
 - [vunokfertoas/rattle](https://github.com/vunokfertoas/rattle) 602★ rattle is a Rust-like dependently-typed language that proves programs end-to-en…
-- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 400★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
+- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 402★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
 
 </details>
 
-<details><summary><b>dchai</b>: 7 repos, 12.9k stars</summary>
+<details><summary><b>uncensored-ai-chat</b>: 7 repos, 13.5k stars</summary>
 
-- [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) 3.0k★ Uncensored AI image & video generator for adults (18+). Design a realistic or a…
-- [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) 3.0k★ AI girlfriend photo & video generator: create your own AI girlfriend or boyfrie…
-- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) 2.6k★ 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v…
+- [kesnsandi/Uncensored-AI-Image-Video-Generator](https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator) 3.6k★ Uncensored AI image & video generator for adults (18+). Design a realistic or a…
+- [jasersandi/AI-Girlfriend-Photo-Video-Generator](https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator) 3.5k★ AI girlfriend photo & video generator: create your own AI girlfriend or boyfrie…
+- [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) 3.2k★ 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v…
 - [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) 1.9k★ Anime AI image & video generator: create anime characters, chat with them and g…
 - [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) 950★ Uncensored AI futa & manhwa character generator: trans and futa-style adult cha…
 
 </details>
 
-<details><summary><b>lossless</b>: 14 repos, 3.3k stars</summary>
+<details><summary><b>lossless</b>: 17 repos, 4.3k stars</summary>
 
-- [Lavenderbytreat/Lossless-Scaling-Desktop](https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop) 699★ Lossless Scaling is a versatile application for resizing images and videos with…
-- [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) 504★ WenFeng v1.20.0: Zero-dep Pure Rust + Blackwell sm_121a direct HF Safetensors e…
-- [doristeam/lossless-scaling](https://github.com/doristeam/lossless-scaling) 458★ Upscales and frame-generates games and videos in real time on Windows with Loss…
-- [cayden970207/nb3-pixel-scene-craft](https://github.com/cayden970207/nb3-pixel-scene-craft) 364★ 🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layo…
-- [knapcio/ds41-fast](https://github.com/knapcio/ds41-fast) 342★ Lossless DeepSeek-V4.1-Flash inference engine for 1 to 4 NVIDIA DGX Sparks
+- [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) 1.0k★ Lossless Scaling is a versatile application for resizing images and videos with…
+- [ksenia1993/beatsource-dj](https://github.com/ksenia1993/beatsource-dj) 468★ Beatsource DJ gives working DJs a streaming library and catalog browsing in one…
+- [adityalewis/pinnacle-pixie](https://github.com/adityalewis/pinnacle-pixie) 457★ Pinnacle Pixie is a desktop image optimization utility for Windows. Includes ba…
+- [Rubydemir33/tidal-desktop](https://github.com/Rubydemir33/tidal-desktop) 454★ Tidal Desktop is music streaming software for Windows that plays lossless audio…
+- [cayden970207/nb3-pixel-scene-craft](https://github.com/cayden970207/nb3-pixel-scene-craft) 366★ 🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layo…
 
 </details>
 <!-- starwave:end -->
