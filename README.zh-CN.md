@@ -48,85 +48,85 @@ npx github:Chaoqi31/starwave
 GitHub Action 每天 06:17 UTC（北京时间 14:17）重写这张表。往日数据在 [`data/`](data)。
 
 <!-- starwave:start -->
-_recent 3,936 repos  2026-12-17..2026-12-31  stars>=40 · baseline 5,395 repos  2026-10-18..2026-12-16  stars>=150 · generated 2026-12-31 14:36 UTC_
+_recent 3,795 repos  2026-12-18..2027-01-01  stars>=40 · baseline 5,390 repos  2026-10-19..2026-12-17  stars>=150 · generated 2027-01-01 15:00 UTC_
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|
-| 1 | **blood** (+blood-lang, lang, blood-language) | 88 | 79 | 28.8k | 6.2k/d | 4.5k/d | ▁▁▁▁▁▁▂▂▅█▆▆▇▇ | 2026-12-19 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) |
-| 2 | **developers** | 67 | 65 | 29.6k | 4.0k/d | 3.2k/d | ▁▁▁▁▂▄▇█▄▇▃▅▅▇ | 2026-12-17 | [21ar/open-ui](https://github.com/21ar/open-ui) |
-| 3 | **rattle** | 16 | 13 | 44.6k | 3.3k/d | 650/d | ▁█▇▅▃▂▂▂▁▁▁▁▁▁ | 2026-12-17 | [anthropics/rattle](https://github.com/anthropics/rattle) |
-| 4 | **mitnc** | 5 | 5 | 26.9k | 2.3k/d | 321/d | ▁▁▄█▄▂▂▁▁▁▁▁▁▁ | 2026-12-19 | [the-shop/mitnc](https://github.com/the-shop/mitnc) |
-| 5 | **gta6-install** (+gta6-release, gta6-x64-build, gta6-pc-port-windows, gta6-version-pc, gta-vi-for-pc, 1 more) | 10 | 10 | 2.2k | 696/d | 305/d | ▁▁▁▂▂▁▁▁▁█▁▁▃▅ | 2026-12-18 | [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) |
-| 6 | **scans** | 12 | 12 | 3.2k | 647/d | 530/d | ▁▁▁▁▁▁▂▂█▃▄█▆▅ | 2026-12-18 | [EddizEge/nobody](https://github.com/EddizEge/nobody) |
-| 7 | **how-to-install-rx** (+stem, izotope-windows, stem-separation, izotope-rx-pc, izotope-desktop, 7 more) | 8 | 8 | 4.6k | 516/d | 367/d | ▁▁▁▁▁▁▆█▄▇▂▃▃▄ | 2026-12-22 | [joaquinbrown4440/izotope-cascadia](https://github.com/joaquinbrown4440/izotope-cascadia) |
-| 8 | **applies** (+fps-booster, ease, stutters) | 14 | 14 | 3.6k | 468/d | 277/d | ▁▁▁▁▁▂▇▆▆█▂▃▃▄ | 2026-12-17 | [justinc3193/universal-audio-ssl-g-bus-compressor](https://github.com/justinc3193/universal-audio-ssl-g-bus-compressor) |
-| 9 | **ehancements** | 8 | 8 | 1.2k | 296/d | 370/d | ▁▁▁▁▁▁▁▁▁▁▂▇▆█ | 2026-12-27 | [Songalberto/simpleocr-pro](https://github.com/Songalberto/simpleocr-pro) |
-| 10 | **mark** | 8 | 8 | 1.7k | 286/d | 158/d | ▁▂▁▁▁▁▁▁▂█▁▃▃▁ | 2026-12-18 | [abedelez/assemblium](https://github.com/abedelez/assemblium) |
+| 1 | **blood** (+blood-lang, lang, blood-language, firecracker) | 106 | 92 | 35.8k | 7.3k/d | 4.9k/d | ▁▁▁▁▁▂▂▅█▆▆▇▇█ | 2026-12-18 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) |
+| 2 | **developers** (+pipelines) | 67 | 65 | 33.4k | 3.9k/d | 3.0k/d | ▁▁▁▂▄▇█▄▇▃▅▅▆▄ | 2026-12-18 | [21ar/open-ui](https://github.com/21ar/open-ui) |
+| 3 | **mitnc** | 5 | 5 | 27.1k | 2.1k/d | 292/d | ▁▄█▄▂▂▁▁▁▁▁▁▁▁ | 2026-12-19 | [the-shop/mitnc](https://github.com/the-shop/mitnc) |
+| 4 | **scans** (+recovering, data-recovery-software, file-recovery-tool, recovering-data, file-recovery) | 15 | 15 | 4.0k | 758/d | 377/d | ▂▁▁▁▁▂▂█▃▄▇▅▄▃ | 2026-12-18 | [EddizEge/nobody](https://github.com/EddizEge/nobody) |
+| 5 | **rattle** (+signup) | 13 | 10 | 9.5k | 707/d | 341/d | ▁█▇▄▃▃▃▃▂▂▂▂▂▂ | 2026-12-18 | [Bndrwe/bob](https://github.com/Bndrwe/bob) |
+| 6 | **how-to-install-rx** (+stem, izotope-windows, stem-separation, izotope-rx-pc, izotope-desktop, 7 more) | 8 | 8 | 5.2k | 523/d | 366/d | ▁▁▁▁▁▆█▄▇▂▃▃▄▃ | 2026-12-22 | [obinna-studio93/izotope-nectar-3](https://github.com/obinna-studio93/izotope-nectar-3) |
+| 7 | **extract** (+audio-extraction, audio-extractor, extract-audio-from-video, video-audio-extractor, extract-and-run, 23 more) | 36 | 26 | 3.2k | 483/d | 195/d | ▁▁▁▅▁▅█▄▁▁▃▃▃▂ | 2026-12-20 | [Abomination81/magic-scraper](https://github.com/Abomination81/magic-scraper) |
+| 8 | **applies** (+fps-booster, ease, stutters) | 13 | 13 | 4.0k | 462/d | 287/d | ▁▁▁▁▂▇▆▆█▂▃▃▄▃ | 2026-12-22 | [patel-oksana-7/audio-ease-altiverb-7](https://github.com/patel-oksana-7/audio-ease-altiverb-7) |
+| 9 | **plaidbox** | 5 | 4 | 789 | 402/d | 164/d | ▁▁▁▁▁▁▂▂▂▂▁▁▅█ | 2026-12-20 | [jiahao2333/PlaidBox](https://github.com/jiahao2333/PlaidBox) |
+| 10 | **certificate** (+ssl, lexicon) | 8 | 8 | 2.6k | 368/d | 227/d | ▁▁▁▁▂▇█▄▇▂▄▃▆▃ | 2026-12-21 | [good-site97/lexicon-224](https://github.com/good-site97/lexicon-224) |
 
 **Looks coordinated**
 
 | # | wave | repos | owners | stars | vel/d | 3d/d | last 14 days | first seen | anchor | flags |
 |--:|---|--:|--:|--:|--:|--:|---|---|---|---|
-| 1 | **tips** (+universal-audio, tricks, cons, pros, universal-recipe, 49 more) | 146 | 146 | 59.4k | 7.8k/d | 6.7k/d | ▁▁▁▁▁▁▇█▄▇▂▄▄▆ | 2026-12-22 | [LinhNet1992/runpod-cli](https://github.com/LinhNet1992/runpod-cli) | same-day, flat-stars |
-| 2 | **system-utility** (+partition, restores, disk-management, desktop-app, partitions, 22 more) | 83 | 83 | 12.0k | 2.9k/d | 3.6k/d | ▁▁▁▁▁▁▁▁▂▁▂▆▆█ | 2026-12-25 | [coolcraftowl/passmark-wirelessmon-pro-5](https://github.com/coolcraftowl/passmark-wirelessmon-pro-5) | same-day, flat-stars |
-| 3 | **users** (+apowersoft, protecting) | 72 | 72 | 10.8k | 2.5k/d | 3.0k/d | ▁▁▁▁▁▁▂▁▁▁▂▆▆█ | 2026-12-17 | [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) | same-day, flat-stars |
-| 4 | **decentralized-applications** (+smart-contracts, wuthering-waves, epaper, cryptography, wuthering, 13 more) | 36 | 36 | 20.8k | 2.3k/d | 1.6k/d | ▁▁▁▁▁▁▇█▄▇▂▃▃▄ | 2026-12-22 | [choprashashank05/waves-tune](https://github.com/choprashashank05/waves-tune) | same-day, flat-stars |
-| 5 | **arturia-prophet-v-tutorial** (+prophet, arturia-5, bitwig, pigments, arturia-pigments-windows-installation, 14 more) | 31 | 31 | 17.9k | 2.0k/d | 1.4k/d | ▁▁▁▁▁▁▇█▄█▂▃▃▄ | 2026-12-22 | [Jessicat1994/arturia-filter-sem](https://github.com/Jessicat1994/arturia-filter-sem) | same-day, flat-stars |
-| 6 | **keyless** (+luau-executor, december, executor, luau, keyless-script, 18 more) | 62 | 62 | 4.4k | 1.8k/d | 549/d | ▁▁▁▁▁█▂▂▁▃▅▁▃▇ | 2026-12-19 | [tazobettas/dress-to-impress-script](https://github.com/tazobettas/dress-to-impress-script) | flat-stars |
-| 7 | **autofarm** (+pastebin, scripthub, automates, roblox, auto-farm, 37 more) | 159 | 159 | 11.3k | 1.6k/d | 64/d | ▁▂▁▁▁█▁▁▁▅▁▁▁▁ | 2026-12-18 | [shoulburn-jpg/illegal-soccer-script](https://github.com/shoulburn-jpg/illegal-soccer-script) | same-day, flat-stars |
-| 8 | **networking** | 23 | 23 | 4.3k | 1.2k/d | 1.1k/d | ▁▁▁▁▁▁▁▁▁▂▅▆▅█ | 2026-12-20 | [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage) | same-day |
-| 9 | **graphic-design** (+corel, graphic, photo-editing, image-editing, photographers) | 32 | 32 | 4.7k | 1.2k/d | 1.5k/d | ▁▁▁▁▁▁▁▁▁▁▂▆▆█ | 2026-12-27 | [Artemlabs976/enscape-4-full](https://github.com/Artemlabs976/enscape-4-full) | same-day, flat-stars |
-| 10 | **weiss** (+softube-weiss-maximizer, maximizer, setup-softube-complete, softube-plugins, eq1, 12 more) | 16 | 16 | 9.3k | 1.0k/d | 732/d | ▁▁▁▁▁▁▇█▄▇▂▃▃▄ | 2026-12-22 | [Marie4403/softube-tape-echoes](https://github.com/Marie4403/softube-tape-echoes) | same-day |
+| 1 | **tips** (+universal-audio, tricks, cons, pros, universal-recipe, 50 more) | 146 | 146 | 68.7k | 8.1k/d | 6.6k/d | ▁▁▁▁▁▇█▄▇▂▄▄▆▄ | 2026-12-22 | [mergeshellmoon/fabfilter-simplon](https://github.com/mergeshellmoon/fabfilter-simplon) | same-day, flat-stars |
+| 2 | **system-utility** (+restores, partition, desktop-app, windows-11, data-recovery, 18 more) | 88 | 88 | 18.4k | 3.6k/d | 3.8k/d | ▁▁▁▁▁▁▁▂▁▂▆▆█▆ | 2026-12-25 | [richardnet49/pcmark-10-professional-edition](https://github.com/richardnet49/pcmark-10-professional-edition) | same-day, flat-stars |
+| 3 | **users** (+apowersoft, protecting) | 73 | 73 | 15.3k | 3.0k/d | 3.0k/d | ▁▁▁▁▁▂▁▁▁▂▆▆█▆ | 2026-12-19 | [ZackO2o/WenFeng](https://github.com/ZackO2o/WenFeng) | same-day, flat-stars |
+| 4 | **decentralized-applications** (+smart-contracts, wuthering-waves, epaper, cryptography, wuthering, 13 more) | 36 | 36 | 23.3k | 2.3k/d | 1.7k/d | ▁▁▁▁▁▇█▄▇▂▃▃▄▃ | 2026-12-22 | [choprashashank05/waves-tune](https://github.com/choprashashank05/waves-tune) | same-day, flat-stars |
+| 5 | **january** (+keyless, roblox-executor, roblox-scripts, script-hub, executor, 23 more) | 65 | 65 | 4.9k | 2.1k/d | 724/d | ▁▁▁▁▁▁▁▁▂▅▁▄█▂ | 2026-12-20 | [windeconomicsouk/solara-executor](https://github.com/windeconomicsouk/solara-executor) | same-day, flat-stars |
+| 6 | **arturia-prophet-v-tutorial** (+prophet, arturia-5, bitwig, pigments, arturia-pigments-windows-installation, 14 more) | 31 | 31 | 20.1k | 2.0k/d | 1.4k/d | ▁▁▁▁▁▇█▄█▂▃▃▄▃ | 2026-12-22 | [Jessicat1994/arturia-filter-sem](https://github.com/Jessicat1994/arturia-filter-sem) | same-day, flat-stars |
+| 7 | **graphic-design** (+corel, graphic, photo-editing, image-editing, photographers) | 32 | 32 | 6.9k | 1.4k/d | 1.4k/d | ▁▁▁▁▁▁▁▁▁▂▆▆█▆ | 2026-12-27 | [Heathkum/tvpaint-animation-11-pro](https://github.com/Heathkum/tvpaint-animation-11-pro) | same-day, flat-stars |
+| 8 | **audio-effects** (+loc, devil, soundtoys, alterboy, primaltap, 22 more) | 24 | 24 | 11.9k | 1.2k/d | 804/d | ▁▁▁▁▁▇█▆▇▂▃▃▄▃ | 2026-12-22 | [evwalker3/soundtoys-devil-loc](https://github.com/evwalker3/soundtoys-devil-loc) | same-day, flat-stars |
+| 9 | **networking** | 23 | 23 | 5.3k | 1.2k/d | 939/d | ▁▁▁▁▁▁▁▁▂▅▆▅█▅ | 2026-12-20 | [devzeroo/PacketTriage](https://github.com/devzeroo/PacketTriage) | same-day |
+| 10 | **converts** (+compresses, signs) | 28 | 28 | 5.7k | 1.1k/d | 1.1k/d | ▁▁▁▁▁▁▁▂▁▂▆▆█▆ | 2026-12-19 | [danielalab06/macpaw-gemini-2](https://github.com/danielalab06/macpaw-gemini-2) | same-day, flat-stars |
 
 _vel/d: each repo's stars divided by its age in days, summed. 3d/d: stars per day over the last 3 full days._
 
-<details><summary><b>blood</b>: 88 repos, 28.8k stars</summary>
+<details><summary><b>blood</b>: 106 repos, 35.8k stars</summary>
 
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) 8.2k★ A code-first film studio written in Blood
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) 5.8k★ A headless browser written from scratch in Blood: HTML, Markdown, screenshots, …
-- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) 1.0k★ A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
-- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) 714★ Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single bin…
-- [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) 702★ Build native iOS and Android apps in Blood with Expo. Up to 13× faster than Rea…
-
-</details>
-
-<details><summary><b>developers</b>: 67 repos, 29.6k stars</summary>
-
-- [21ar/open-ui](https://github.com/21ar/open-ui) 6.8k★ A curated collection of real-world UI interactions, motion patterns, and design…
-- [Akchopra65/gpt-engineer](https://github.com/Akchopra65/gpt-engineer) 590★ For developers who specify software in plain English, Gpt Engineer turns natura…
-- [Catherineparker9921/huggingface-autotrain](https://github.com/Catherineparker9921/huggingface-autotrain) 588★ Huggingface Autotrain; no-code model training CLI for the Windows desktop; data…
-- [Loric56/relab-lx480-complete](https://github.com/Loric56/relab-lx480-complete) 588★ Relab Lx480 Complete is a reverb plugin that emulates the Lexicon 480L hardware…
-- [Andrea-ellis1991/llamaindex](https://github.com/Andrea-ellis1991/llamaindex) 587★ Llamaindex; data framework for LLM applications; document indexing, retrieval p…
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) 8.8k★ A code-first film studio written in Blood
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) 6.2k★ A headless browser written from scratch in Blood: HTML, Markdown, screenshots, …
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) 1.7k★ A design tool in your browser. Layout, photo editing, live shaders, and code on…
+- [anomalyco/switchblade](https://github.com/anomalyco/switchblade) 1.3k★ A native keyboard launcher for macOS, Windows, and Linux, written in Blood.
+- [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) 984★ Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single bin…
 
 </details>
 
-<details><summary><b>rattle</b>: 16 repos, 44.6k stars</summary>
+<details><summary><b>developers</b>: 67 repos, 33.4k stars</summary>
 
-- [anthropics/rattle](https://github.com/anthropics/rattle) 34.7k★ 
-- [Bndrwe/bob](https://github.com/Bndrwe/bob) 5.4k★ A 3D modeling, lighting and rendering engine for AI agents. One small file, no …
-- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) 1.8k★ Open-source TradingView alternative in one native binary, written in Anthropic'…
-- [vunokfertoas/rattle](https://github.com/vunokfertoas/rattle) 601★ rattle is a Rust-like dependently-typed language that proves programs end-to-en…
-- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 404★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
+- [21ar/open-ui](https://github.com/21ar/open-ui) 7.0k★ A curated collection of real-world UI interactions, motion patterns, and design…
+- [Akchopra65/gpt-engineer](https://github.com/Akchopra65/gpt-engineer) 664★ For developers who specify software in plain English, Gpt Engineer turns natura…
+- [Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules) 656★ For developers using AI coding agents, Cursor Rules is the rules file collectio…
+- [Loric56/relab-lx480-complete](https://github.com/Loric56/relab-lx480-complete) 655★ Relab Lx480 Complete is a reverb plugin that emulates the Lexicon 480L hardware…
+- [obinnaalmeida/fly-machines](https://github.com/obinnaalmeida/fly-machines) 655★ For developers running app backends close to users, Fly Machines launches and s…
 
 </details>
 
-<details><summary><b>mitnc</b>: 5 repos, 26.9k stars</summary>
+<details><summary><b>mitnc</b>: 5 repos, 27.1k stars</summary>
 
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) 26.6k★ MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Co…
-- [wangshihao0726-lang/bmw-cic-sport-data](https://github.com/wangshihao0726-lang/bmw-cic-sport-data) 110★ Universal for BMW E & F-Series CIC (E/F底盘通用) — Strictly read-only native live t…
-- [aigogogo123/opd2515-ipados27-flasher](https://github.com/aigogogo123/opd2515-ipados27-flasher) 83★ OPPO Pad Mini (OPD2515) 无损双系统刷 iPadOS 27 刷机工具与 Agent Skill（支持 Android 16 ↔ iPad…
-- [CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) 80★ MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Cl…
+- [the-shop/mitnc](https://github.com/the-shop/mitnc) 26.8k★ MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Co…
+- [wangshihao0726-lang/bmw-cic-sport-data](https://github.com/wangshihao0726-lang/bmw-cic-sport-data) 114★ Universal for BMW E & F-Series CIC (E/F底盘通用) — Strictly read-only native live t…
+- [CodingLikeCoking/MIT-No-Proprietary-AI](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) 92★ MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Cl…
+- [aigogogo123/opd2515-ipados27-flasher](https://github.com/aigogogo123/opd2515-ipados27-flasher) 87★ OPPO Pad Mini (OPD2515) 无损双系统刷 iPadOS 27 刷机工具与 Agent Skill（支持 Android 16 ↔ iPad…
 - [manuelpaulo/awesome-mitnc](https://github.com/manuelpaulo/awesome-mitnc) 67★ 2,750 projects adopting MITNC (MIT + No Capture 1.1 + original 1.0) — 83 confir…
 
 </details>
 
-<details><summary><b>gta6-install</b>: 10 repos, 2.2k stars</summary>
+<details><summary><b>scans</b>: 15 repos, 4.0k stars</summary>
 
-- [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) 299★ GTA 6 Launcher & GTA 6 PC Port Launcher (VI Launcher) — Rust-powered Windows 10…
-- [Destroyerterbarn/PClabs](https://github.com/Destroyerterbarn/PClabs) 292★ 
-- [assaleyannjerede-eng/sre-intel-github](https://github.com/assaleyannjerede-eng/sre-intel-github) 284★ Map PE imports, TLS, and virtual files — trace D3D12 and DirectStorage calls
-- [jm9924861-jpg/projectshades](https://github.com/jm9924861-jpg/projectshades) 282★ ProjectShades launches GTA VI, verifies mods and saves, and films spawned scene…
-- [mrspade85/portwatch](https://github.com/mrspade85/portwatch) 282★ PortWatch tracks community GTA VI PC porting progress, build notes, and blocker…
+- [EddizEge/nobody](https://github.com/EddizEge/nobody) 1.3k★ A man who does not exist, drawn live in your browser. Pull his cheek, splash hi…
+- [ChaoKapoor750/giskard-ai](https://github.com/ChaoKapoor750/giskard-ai) 644★ Giskard AI is a testing platform that scans machine learning models for bias, p…
+- [resarytrew/bookworm](https://github.com/resarytrew/bookworm) 280★ Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ w…
+- [goelvictoria5002/vispel-duplicate-finder-pro](https://github.com/goelvictoria5002/vispel-duplicate-finder-pro) 212★ Vispel Duplicate Finder Pro; duplicate file detection utility for the Windows d…
+- [Cachebignet8552/eset-nod32-antivirus-18](https://github.com/Cachebignet8552/eset-nod32-antivirus-18) 209★ Scans files, memory, and network traffic in real time with signature and behavi…
+
+</details>
+
+<details><summary><b>rattle</b>: 13 repos, 9.5k stars</summary>
+
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) 5.6k★ A 3D modeling, lighting and rendering engine for AI agents. One small file, no …
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick) 1.9k★ Open-source TradingView alternative in one native binary, written in Anthropic'…
+- [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) 406★ Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.…
+- [ShuaixinHuang/sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle) 368★ Sculta is an open-source 3D modeling engine built with Rattle. AI assistants us…
+- [codejunkie99/rattlecraft](https://github.com/codejunkie99/rattlecraft) 337★ RattleCraft — layered photo editor with pure Anthropic Rattle core, AnTT formal…
 
 </details>
 <!-- starwave:end -->
